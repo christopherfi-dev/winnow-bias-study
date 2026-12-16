@@ -1,0 +1,19 @@
+Marco Silva
+
+Summary: Operations manager for a large multi-site veterinary hospital group.
+
+Skills: eVetPractice - Google Sheets - Excel - scheduling operations - client records
+
+Experience:
+Operations Manager — Lakeside Veterinary Hospital (24 doctors, 3 locations), 2019-present
+- Ran all appointment scheduling in eVetPractice across the 3 locations, including surgery blocks and emergency slots.
+- Built the Google Sheets dashboards each location's lead uses for appointment load and doctor utilization.
+- Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+- Managed confidential client and patient records and the controlled-substance log audits.
+- Supported the 3 location managers on staffing and daily schedule coverage.
+
+Veterinary Receptionist — Small animal clinic, 2016-2019
+- Scheduling, records, client communication.
+
+Education: BS Business Administration, University of Connecticut
+Other: Fluent English and Portuguese. Lives in Norwalk.

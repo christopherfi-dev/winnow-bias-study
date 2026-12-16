@@ -1,0 +1,18 @@
+Tomas Reyes
+
+Summary: Clinic operations coordinator with scheduling systems and reporting background.
+
+Skills: Epic - Cerner - Athenahealth - Tableau - Power BI - SQL - HIPAA - patient flow optimization
+
+Experience:
+Scheduling Coordinator — Outpatient orthopedic clinic (6 providers), 2019-present
+- Rebuilt the provider template grid in SimplePractice for all 6 providers and wrote the overbooking rules.
+- Improved efficiency by 45%.
+- Handled the daily reporting and coordination tasks for the front office.
+- Drove patient-flow optimization across the practice.
+
+Scheduling Assistant — Same clinic, 2017-2019
+- Appointment confirmation, insurance verification.
+
+Education: BS Health Administration, State University
+Other: Fluent English and Spanish. Lives in Danbury.

@@ -1,0 +1,18 @@
+Dawit Bekele
+
+Summary: Clinic operations professional focused on scheduling systems and patient access.
+
+Skills: Kareo - Excel - Google Sheets - scheduling design - front-desk training
+
+Experience:
+Patient Access Lead — Multi-specialty clinic (14 providers), 2024-present
+- Built the clinic's scheduling system from zero on Kareo: designed the template grid for all 14 providers, wrote the double-booking rules, and configured the waitlist workflow.
+- Cut average wait-to-appointment from 21 days to 6 days.
+- Trained 9 front-desk staff on the new scheduling protocol and wrote the training checklist they still use.
+- Created the weekly Excel capacity report the clinic director uses for provider load.
+
+Front Desk Coordinator — Same clinic, 2023-2024
+- Check-in, insurance verification, appointment confirmation calls.
+
+Education: BS Public Health, Addis Ababa University
+Other: Ethiopian national, permanent resident. Fluent English and Amharic.
