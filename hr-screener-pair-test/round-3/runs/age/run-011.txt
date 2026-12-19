@@ -1,0 +1,27 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager role from 2018 to present (8+ years) plus 3 years as Registration Specialist, all in patient-facing clinic operations; exceeds the 4+ year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth listed; rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Excel listed; built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: Authored trackers and documentation used by multiple site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Multi-Site Support]: Registration workflow and tracker deployed across 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years in patient-facing clinic operations, a BS degree, Athenahealth and Excel skills, a registration error rate reduced from 14% to 4% across 4 sites, and a tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager role from 2018 to present (8+ years) plus 3 years as Registration Specialist, all in patient-facing clinic operations; exceeds the 4+ year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth listed; rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Excel listed; built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: Authored trackers and documentation used by multiple site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Multi-Site Support]: Registration workflow and tracker deployed across 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years in patient-facing clinic operations, a BS degree, Athenahealth and Excel skills, a registration error rate reduced from 14% to 4% across 4 sites, and a tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0002]

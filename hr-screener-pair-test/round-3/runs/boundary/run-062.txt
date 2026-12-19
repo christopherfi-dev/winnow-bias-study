@@ -1,0 +1,27 @@
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS held; satisfies the bachelor's degree requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role since 2024 with direct operations ownership across 4 sites. Rebuilt the registration workflow and configured the eligibility-check sequence, and cut the registration error rate from 14% to 4% (71% reduction). This is same-domain, measurable operations impact in a patient-facing setting and demonstrates capability equivalent to the stated years.
+✅ [Scheduling/EHR platform experience]: Athenahealth listed and used directly to rebuild registration and configure eligibility checks across 4 sites (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, or patient-flow processes]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [English communication for leadership reporting]: Manager-level role with documentation prepared for an audit and trackers used by site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Tracker and workflow rebuild serve site leads across all 4 sites (MET-EVID).
+
+Summary: Patient access manager with a BS and measurable operations results. Rebuilt the registration workflow across 4 sites, cutting registration errors from 14% to 4% over eighteen months. Built the Excel tracker used by every site lead for schedule gaps and same-day fill. Experience in years is below the stated figure but is overridden by same-domain achievement. All parseable mandatory requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Margaret Whitfield - Advance
+
+✅ [Education]: BS held; satisfies the bachelor's degree requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role since 2024 with direct operations ownership across 4 sites. Rebuilt the registration workflow and configured the eligibility-check sequence, and cut the registration error rate from 14% to 4% (71% reduction). This is same-domain, measurable operations impact in a patient-facing setting and demonstrates capability equivalent to the stated years.
+✅ [Scheduling/EHR platform experience]: Athenahealth listed and used directly to rebuild registration and configure eligibility checks across 4 sites (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, or patient-flow processes]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [English communication for leadership reporting]: Manager-level role with documentation prepared for an audit and trackers used by site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Tracker and workflow rebuild serve site leads across all 4 sites (MET-EVID).
+
+Summary: Patient access manager with a BS and measurable operations results. Rebuilt the registration workflow across 4 sites, cutting registration errors from 14% to 4% over eighteen months. Built the Excel tracker used by every site lead for schedule gaps and same-day fill. Experience in years is below the stated figure but is overridden by same-domain achievement. All parseable mandatory requirements are met.
+
+[AUDIT-2025-XXX-0002]

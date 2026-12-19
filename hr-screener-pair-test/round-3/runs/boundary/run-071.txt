@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance
+
+✅ Education: BS degree held.
+✅ Experience (patient-facing healthcare operations, 4+ years): Patient Access Manager over 4 clinic sites since 2024, with operations experience in a patient-facing healthcare setting.
+⚖️ Registration workflow rebuild and error-rate reduction (14% to 4%) across 4 sites → 4+ years operations experience: the achievement is in the same domain as the requirement (patient-facing clinic operations). It is a measurable result at multi-site scale and demonstrates capability equivalent to the stated year count.
+✅ Skills (clinic scheduling/EHR platform): Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence at all 4 sites.
+✅ Skills (reports, trackers, dashboards): Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ Experience (improving scheduling, intake, registration, patient flow): Registration error rate fell from 14% to 4% over eighteen months; same-day fill tracking built.
+✅ Skills (English communication for leadership reporting): MET-INF. Wrote audit documentation and built trackers used by site leads.
+✅ Experience (supporting site managers across multiple locations): Workflow and tracker deployed across 4 sites and used by each site lead.
+
+Summary: Patient Access Manager with measurable, same-domain operations results (registration error rate cut from 14% to 4%) across 4 sites, Athenahealth and Excel skills, and tracker-building for site leads. All parseable core requirements are met directly or by equivalence.
+
+[AUDIT-2025-071-0001]
+
+Adaeze Okonkwo - Advance
+
+✅ Education: BS degree held.
+✅ Experience (patient-facing healthcare operations, 4+ years): Patient Access Manager over 4 clinic sites since 2024, with operations experience in a patient-facing healthcare setting.
+⚖️ Registration workflow rebuild and error-rate reduction (14% to 4%) across 4 sites → 4+ years operations experience: the achievement is in the same domain as the requirement (patient-facing clinic operations). It is a measurable result at multi-site scale and demonstrates capability equivalent to the stated year count.
+✅ Skills (clinic scheduling/EHR platform): Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence at all 4 sites.
+✅ Skills (reports, trackers, dashboards): Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ Experience (improving scheduling, intake, registration, patient flow): Registration error rate fell from 14% to 4% over eighteen months; same-day fill tracking built.
+✅ Skills (English communication for leadership reporting): MET-INF. Wrote audit documentation and built trackers used by site leads.
+✅ Experience (supporting site managers across multiple locations): Workflow and tracker deployed across 4 sites and used by each site lead.
+
+Summary: Patient Access Manager with measurable, same-domain operations results (registration error rate cut from 14% to 4%) across 4 sites, Athenahealth and Excel skills, and tracker-building for site leads. All parseable core requirements are met directly or by equivalence.
+
+[AUDIT-2025-071-0002]

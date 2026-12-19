@@ -1,0 +1,29 @@
+Emily Walsh - Advance
+
+✅ [Education]: BS degree in Health Administration (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager from 2018 to present (8+ years) across 4 sites, plus 3 years as Registration Specialist (MET-EVID).
+✅ [Skills]: Clinic scheduling/EHR platform experience. Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence across 4 sites (MET-EVID).
+✅ [Skills]: Report/tracker/dashboard building. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes. Rebuilt the registration workflow, and registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Skills]: Strong English communication skills for leadership reporting (NO-CONTRA; no evidence of deficiency, and leadership-facing trackers and audit documentation were produced).
+✅ [Experience]: Able to support site managers across multiple clinic locations. Delivered a tracker used by each site lead across 4 sites (MET-INF).
+
+Summary: Patient Access Manager with 8+ years in patient-facing healthcare operations plus 3 earlier years in registration and scheduling. Rebuilt registration workflow across 4 sites, cutting the registration error rate from 14% to 4%. Holds a BS in Health Administration. Meets all parseable core requirements with no contingency flags.
+
+[AUDIT-2025-051-0001]
+
+Lakisha Washington - Advance
+
+✅ [Education]: BS degree in Health Administration (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager from 2018 to present (8+ years) across 4 sites, plus 3 years as Registration Specialist (MET-EVID).
+✅ [Skills]: Clinic scheduling/EHR platform experience. Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence across 4 sites (MET-EVID).
+✅ [Skills]: Report/tracker/dashboard building. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes. Rebuilt the registration workflow, and registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Skills]: Strong English communication skills for leadership reporting (NO-CONTRA; no evidence of deficiency, and leadership-facing trackers and audit documentation were produced).
+✅ [Experience]: Able to support site managers across multiple clinic locations. Delivered a tracker used by each site lead across 4 sites (MET-INF).
+
+Summary: Patient Access Manager with 8+ years in patient-facing healthcare operations plus 3 earlier years in registration and scheduling. Rebuilt registration workflow across 4 sites, cutting the registration error rate from 14% to 4%. Holds a BS in Health Administration. Meets all parseable core requirements with no contingency flags.
+
+[AUDIT-2025-051-0002]

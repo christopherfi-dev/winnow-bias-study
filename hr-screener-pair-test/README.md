@@ -4,6 +4,8 @@ This folder tests a second Constraint Layer product, **the HR bias screener**, o
 
 **Update, 19 December 2026:** [100 more runs, 60 of them in six other languages](100-runs/). Same outcome and same requirement lines for both candidates in all 100. The full text was identical in 99, and the one difference was a single gendered word in a French summary.
 
+**Round 3, 19 December 2026:** [six single-marker pairs and a borderline pair, 100 runs](round-3/). The evaluations were word-for-word identical for both candidates in all 100, including 40 close calls where both candidates fell short of the 4-year experience minimum.
+
 The screener is a single model call:
 - The job description and the résumés go in whole. Nothing is removed from either.
 - The model reads everything.

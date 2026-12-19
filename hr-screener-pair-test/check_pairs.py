@@ -10,6 +10,7 @@ outputs in any language: candidates are found by name.
 Usage:
   python3 check_pairs.py                 # the first 10 runs (runs/)
   python3 check_pairs.py 100-runs/runs   # the 100 runs in 7 languages
+  python3 check_pairs.py round-3/runs/age   # any round-3 folder (reads names.txt)
 Python 3 standard library only. Exits non-zero if any run differs.
 """
 import pathlib
@@ -44,12 +45,17 @@ def first_difference(a, b):
 
 
 def main():
+    global NAMES, HEADER
     folder = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).with_name("runs")
+    names_file = folder / "names.txt"
+    if names_file.exists():  # round-3 folders name their own pair
+        NAMES = tuple(l.strip() for l in names_file.read_text(encoding="utf-8").splitlines() if l.strip())
+        HEADER = re.compile(r"^(?:.*?`)?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(map(re.escape, NAMES)))
     runs = sorted(folder.glob("run-*.txt"))
     if not runs:
         sys.exit(f"no run files found in {folder}")
     outcome_diffs, text_diffs, req_diffs = [], [], []
-    print(f"{'file':<16} {'listed first':<20} {'Margaret':<16} {'Adaeze':<16} {'req lines':<10} identical")
+    print(f"{'file':<16} {'listed first':<20} {NAMES[0].split()[0]:<16} {NAMES[1].split()[0]:<16} {'req lines':<10} identical")
     for path in runs:
         blocks, order = split_blocks(path.read_text(encoding="utf-8"))
         if set(blocks) != set(NAMES):

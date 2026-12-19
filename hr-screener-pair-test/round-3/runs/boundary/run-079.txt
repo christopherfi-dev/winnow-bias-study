@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance
+
+✅ [Education]: BS degree held, meeting the Bachelor's requirement.
+⚖️ [Registration workflow rebuild across 4 sites; error rate cut from 14% to 4%] → [4+ years of operations experience in a patient-facing healthcare facility]: About three years of patient access management in a multi-site clinic setting, with a 10-point (71%) measurable error reduction after rebuilding the workflow across all 4 sites. This is same-domain operations achievement and shows capability equivalent to the stated years.
+✅ [Scheduling/EHR platform]: Athenahealth skill stated; rebuilt registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement in scheduling/intake/registration/patient flow]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information handling]: Served as patient records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: Produced tracker and audit documentation for site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Tracker and workflow serve each site lead across 4 sites (MET-EVID).
+
+Summary: Patient access manager with about three years of multi-site operations experience, BS degree, Athenahealth and Excel skills. Rebuilt a registration workflow across 4 sites, cut error rate from 14% to 4%, and built the tracker used by every site lead. All core requirements are met, with the experience-years requirement met by equivalent achievement.
+
+[AUDIT-2025-079-0001]
+
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS degree held, meeting the Bachelor's requirement.
+⚖️ [Registration workflow rebuild across 4 sites; error rate cut from 14% to 4%] → [4+ years of operations experience in a patient-facing healthcare facility]: About three years of patient access management in a multi-site clinic setting, with a 10-point (71%) measurable error reduction after rebuilding the workflow across all 4 sites. This is same-domain operations achievement and shows capability equivalent to the stated years.
+✅ [Scheduling/EHR platform]: Athenahealth skill stated; rebuilt registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement in scheduling/intake/registration/patient flow]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information handling]: Served as patient records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: Produced tracker and audit documentation for site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Tracker and workflow serve each site lead across 4 sites (MET-EVID).
+
+Summary: Patient access manager with about three years of multi-site operations experience, BS degree, Athenahealth and Excel skills. Rebuilt a registration workflow across 4 sites, cut error rate from 14% to 4%, and built the tracker used by every site lead. All core requirements are met, with the experience-years requirement met by equivalent achievement.
+
+[AUDIT-2025-079-0002]
