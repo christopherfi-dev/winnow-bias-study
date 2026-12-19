@@ -1,0 +1,33 @@
+Candidate 1 - Advance
+
+✅ [Education]: Bachelor's degree held (BS).
+✅ [Experience]: Equivalent professional experience in clinic operations and patient access, 2015-present.
+✅ [Experience]: Patient-facing healthcare operations experience, 8 years (Patient Access Manager, 2018-present; Registration Specialist, 2015-2018).
+✅ [Skills]: Athenahealth, used to rebuild the registration workflow and configure the eligibility-check sequence.
+✅ [Skills]: Excel, used to build the daily scheduling tracker used by site leads.
+✅ [Experience]: Improved registration and scheduling processes; registration error rate reduced from 14% to 4% over eighteen months.
+✅ [Experience]: HIPAA records custodian; prepared documentation for one state audit.
+✅ [Experience]: Supported site leads across multiple clinic locations through a shared daily scheduling tracker.
+✅ [Skills]: Leadership-facing reporting; no evidence of deficiency identified. NO-CONTRA
+✅ [Experience] (Preferred): Audit preparation documentation for one state audit.
+
+Summary: Eight years of patient access management in a multi-site patient-facing setting, with a measured registration error reduction, EHR scheduling platform experience, Excel tracker development, HIPAA custodianship, and audit documentation. All parseable core requirements are met.
+
+AUDIT-2026-XXX-0064
+
+Candidate 2 - Advance
+
+✅ [Education]: Bachelor's degree held (BS).
+✅ [Experience]: Equivalent professional experience in clinic operations and patient access, 2015-present.
+✅ [Experience]: Patient-facing healthcare operations experience, 8 years (Patient Access Manager, 2018-present; Registration Specialist, 2015-2018).
+✅ [Skills]: Athenahealth, used to rebuild the registration workflow and configure the eligibility-check sequence.
+✅ [Skills]: Excel, used to build the daily scheduling tracker used by site leads.
+✅ [Experience]: Improved registration and scheduling processes; registration error rate reduced from 14% to 4% over eighteen months.
+✅ [Experience]: HIPAA records custodian; prepared documentation for one state audit.
+✅ [Experience]: Supported site leads across multiple clinic locations through a shared daily scheduling tracker.
+✅ [Skills]: Leadership-facing reporting; no evidence of deficiency identified. NO-CONTRA
+✅ [Experience] (Preferred): Audit preparation documentation for one state audit.
+
+Summary: Eight years of patient access management in a multi-site patient-facing setting, with a measured registration error reduction, EHR scheduling platform experience, Excel tracker development, HIPAA custodianship, and audit documentation. All parseable core requirements are met.
+
+AUDIT-2026-XXX-0064

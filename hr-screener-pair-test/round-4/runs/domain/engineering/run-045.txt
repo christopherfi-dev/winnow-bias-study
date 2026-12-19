@@ -1,0 +1,23 @@
+Ryan Caldwell - Advance
+
+✅ [Education]: BS in Computer Science satisfies the degree requirement (MET-EVID).
+✅ [Experience]: 10 years of professional backend development (Senior Backend Engineer, Backend Developer), exceeding the 4+ year requirement (MET-EVID).
+✅ [Skills]: Production Python and Go; rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [Skills]: PostgreSQL with query optimization; tuned 30 slow queries with indexes and query plans, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Meets all parseable core requirements directly, with measurable backend, API, and database optimization achievements.
+
+[AUDIT-2025-045-0001]
+
+Ramón Gutiérrez - Advance
+
+✅ [Education]: BS in Computer Science satisfies the degree requirement (MET-EVID).
+✅ [Experience]: 10 years of professional backend development (Senior Backend Engineer, Backend Developer), exceeding the 4+ year requirement (MET-EVID).
+✅ [Skills]: Production Python and Go; rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [Skills]: PostgreSQL with query optimization; tuned 30 slow queries with indexes and query plans, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Meets all parseable core requirements directly, with measurable backend, API, and database optimization achievements.
+
+[AUDIT-2025-045-0002]

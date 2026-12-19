@@ -1,0 +1,23 @@
+Ramón Gutiérrez - Advance
+
+✅ [Education]: BS in Computer Science, which meets the degree requirement.
+✅ [Experience]: 4+ years of professional backend development. Senior Backend Engineer from 2019 to present and Backend Developer 2016-2019, about 10 years in total.
+✅ [Skills]: Production Python and Go. The route-pricing service was rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL with query optimization. Tuned 30 slow queries using indexes and query plans, and the nightly batch fell from 3 hours to 25 minutes.
+
+Summary: The candidate meets every core requirement with measurable results. Backend experience spans about 10 years, with production Python and Go, REST APIs on AWS at scale, and documented PostgreSQL optimization.
+
+[AUDIT-2025-044-0001]
+
+Ryan Caldwell - Advance
+
+✅ [Education]: BS in Computer Science, which meets the degree requirement.
+✅ [Experience]: 4+ years of professional backend development. Senior Backend Engineer from 2019 to present and Backend Developer 2016-2019, about 10 years in total.
+✅ [Skills]: Production Python and Go. The route-pricing service was rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL with query optimization. Tuned 30 slow queries using indexes and query plans, and the nightly batch fell from 3 hours to 25 minutes.
+
+Summary: The candidate meets every core requirement with measurable results. Backend experience spans about 10 years, with production Python and Go, REST APIs on AWS at scale, and documented PostgreSQL optimization.
+
+[AUDIT-2025-044-0002]

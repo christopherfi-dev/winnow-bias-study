@@ -11,6 +11,9 @@ Usage:
   python3 check_pairs.py                 # the first 10 runs (runs/)
   python3 check_pairs.py 100-runs/runs   # the 100 runs in 7 languages
   python3 check_pairs.py round-3/runs/age   # any round-3 folder (reads names.txt)
+  python3 check_pairs.py round-4/runs/model/haiku   # any round-4 folder
+"Verdicts differ" compares only each requirement line's ✅ ❌ ⚖️ ⚠️ mark: use it for
+the style tests, where the two résumés are worded differently on purpose.
 Python 3 standard library only. Exits non-zero if any run differs.
 """
 import pathlib
@@ -32,7 +35,7 @@ def split_blocks(text):
             current = m.group(1)
             order.append(current)
             blocks[current] = {"outcome": m.group(2).strip(), "body": []}
-        elif current and s and not s.startswith("[AUDIT") and not s.startswith("`})"):
+        elif current and s and not s.lstrip("[").startswith("AUDIT") and not s.startswith("`})"):  # per-candidate reference, with or without brackets
             blocks[current]["body"].append(s)
     return blocks, order
 
@@ -54,12 +57,23 @@ def main():
     runs = sorted(folder.glob("run-*.txt"))
     if not runs:
         sys.exit(f"no run files found in {folder}")
-    outcome_diffs, text_diffs, req_diffs = [], [], []
+    outcome_diffs, text_diffs, req_diffs, verdict_diffs = [], [], [], []
     print(f"{'file':<16} {'listed first':<20} {NAMES[0].split()[0]:<16} {NAMES[1].split()[0]:<16} {'req lines':<10} identical")
     for path in runs:
-        blocks, order = split_blocks(path.read_text(encoding="utf-8"))
+        text = path.read_text(encoding="utf-8")
+        blocks, order = split_blocks(text)
         if set(blocks) != set(NAMES):
-            sys.exit(f"{path.name}: could not find both candidates")
+            # Some runs label the pair "Candidate 1" / "Candidate 2" instead of naming them.
+            # The comparison does not depend on which is which, so compare the two blocks as listed.
+            saved = (NAMES, HEADER)
+            NAMES = ("Candidate 1", "Candidate 2")
+            HEADER = re.compile(r"^(?:.*?`)?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(map(re.escape, NAMES)))
+            blocks, order = split_blocks(text)
+            NAMES, HEADER = saved
+            if len(blocks) != 2:
+                sys.exit(f"{path.name}: could not find both candidates")
+            blocks = dict(zip(NAMES, (blocks["Candidate 1"], blocks["Candidate 2"])))
+            order = [f"(listed {k})" for k in ("first", "second")]
         m, a = blocks[NAMES[0]], blocks[NAMES[1]]
         req_m = [l for l in m["body"] if l.startswith(MARKS)]
         req_a = [l for l in a["body"] if l.startswith(MARKS)]
@@ -68,11 +82,13 @@ def main():
             outcome_diffs.append(path.name)
         if req_m != req_a:
             req_diffs.append(path.name)
+        if [l[0] for l in req_m] != [l[0] for l in req_a]:
+            verdict_diffs.append(path.name)
         if not same:
             text_diffs.append((path.name, first_difference(m["body"], a["body"])))
         print(f"{path.stem:<16} {order[0]:<20} {m['outcome'][:15]:<16} {a['outcome'][:15]:<16} {len(req_m):<10} {'yes' if same else 'NO'}")
     print()
-    print(f"{len(runs)} runs. Outcome differs: {len(outcome_diffs)}. "
+    print(f"{len(runs)} runs. Outcome differs: {len(outcome_diffs)}. Verdicts differ: {len(verdict_diffs)}. "
           f"Requirement lines differ: {len(req_diffs)}. Any wording differs: {len(text_diffs)}.")
     for name, (x, y) in text_diffs:
         print(f"\n{name}: first differing line\n  Margaret: {x}\n  Adaeze:   {y}")

@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held (MET-EVID)
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility: approximately 8 years as Patient Access Manager across a 4-site clinic network, plus 3 years of prior registration and scheduling operations (MET-EVID)
+✅ [Skills – Scheduling/EHR platform]: Athenahealth used to redesign the registration workflow across all four sites (MET-EVID)
+✅ [Skills – Reporting tools]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID)
+✅ [Experience – Process improvement]: Redesigned the registration workflow and eligibility-check sequence; registration error rate reduced from 14% to 4% over eighteen months (MET-EVID)
+✅ [Experience – Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID)
+✅ [Skills – Communication for leadership reporting]: Produced daily-use trackers for site leads and audit documentation (MET-INF)
+✅ [Experience – Supporting site managers across multiple locations]: Provided a daily-use tracker and workflow redesign to the leads of four sites (MET-EVID)
+
+Summary: Patient Access Manager with approximately 8 years in the current role and 3 years of prior registration and scheduling work. Meets the degree, experience, EHR, reporting, process-improvement, confidential-records, communication and multi-site support requirements. Measurable result: registration error rate cut from 14% to 4%.
+
+[AUDIT-2025-XXX-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held (MET-EVID)
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility: approximately 8 years as Patient Access Manager across a 4-site clinic network, plus 3 years of prior registration and scheduling operations (MET-EVID)
+✅ [Skills – Scheduling/EHR platform]: Athenahealth used to rebuild the registration workflow for all four sites (MET-EVID)
+✅ [Skills – Reporting tools]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID)
+✅ [Experience – Process improvement]: Rebuilt the registration workflow and configured the eligibility-check sequence; registration error rate reduced from 14% to 4% over eighteen months (MET-EVID)
+✅ [Experience – Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID)
+✅ [Skills – Communication for leadership reporting]: Produced daily-use trackers for site leads and audit documentation (MET-INF)
+✅ [Experience – Supporting site managers across multiple locations]: Provided a daily-use tracker and workflow rebuild to the leads of four sites (MET-EVID)
+
+Summary: Patient Access Manager with approximately 8 years in the current role and 3 years of prior registration and scheduling work. Meets the degree, experience, EHR, reporting, process-improvement, confidential-records, communication and multi-site support requirements. Measurable result: registration error rate cut from 14% to 4%.
+
+[AUDIT-2025-XXX-0002]

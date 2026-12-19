@@ -1,0 +1,23 @@
+Ramón Gutiérrez - Advance
+
+✅ [Education]: BS in Computer Science, which satisfies the degree requirement directly (MET-EVID).
+✅ [Experience]: Backend development since 2016, about 9 years in backend roles, including Senior Backend Engineer from 2019 to present. This exceeds the 4+ year requirement (MET-EVID).
+✅ [Skills – Python or Go]: Production Python services. Rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [Skills – REST APIs on AWS]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [Skills – PostgreSQL]: Tuned 30 slow PostgreSQL queries using indexes and query plans, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 9 years of backend experience. Shows production Python and Go, 14 REST APIs on AWS at 99.95% uptime and 2,000 requests per second, and measurable PostgreSQL query optimization. All core requirements are met.
+
+[AUDIT-2025-042-0001]
+
+Ryan Caldwell - Advance
+
+✅ [Education]: BS in Computer Science, which satisfies the degree requirement directly (MET-EVID).
+✅ [Experience]: Backend development since 2016, about 9 years in backend roles, including Senior Backend Engineer from 2019 to present. This exceeds the 4+ year requirement (MET-EVID).
+✅ [Skills – Python or Go]: Production Python services. Rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [Skills – REST APIs on AWS]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [Skills – PostgreSQL]: Tuned 30 slow PostgreSQL queries using indexes and query plans, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 9 years of backend experience. Shows production Python and Go, 14 REST APIs on AWS at 99.95% uptime and 2,000 requests per second, and measurable PostgreSQL query optimization. All core requirements are met.
+
+[AUDIT-2025-042-0002]

@@ -1,0 +1,27 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, which satisfies the bachelor's requirement.
+✅ [Experience]: Patient Access Manager across 4 clinic sites, 2018-present, plus Registration Specialist 2015-2018. This is well over 4 years of operations experience in patient-facing healthcare.
+✅ [Skills]: Athenahealth, used to rebuild the registration workflow and configure eligibility checks (MET-EVID).
+✅ [Reporting]: Built an Excel tracker covering daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across 4 sites and cut registration errors from 14% to 4% in 18 months (MET-EVID).
+✅ [Communication]: Tracker used by every site lead and audit documentation prepared, indicating written communication and reporting ability (MET-INF).
+✅ [Multi-Site Support]: Supported all 4 sites, with a tracker used by every site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years of patient-facing operations experience. Rebuilt the registration workflow on Athenahealth, reduced registration errors from 14% to 4%, and built an Excel tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-012-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, which satisfies the bachelor's requirement.
+✅ [Experience]: Patient Access Manager across 4 clinic sites, 2018-present, plus Registration Specialist 2015-2018. This is well over 4 years of operations experience in patient-facing healthcare.
+✅ [Skills]: Athenahealth, used to rebuild the registration workflow and configure an eligibility-check sequence (MET-EVID).
+✅ [Reporting]: Built an Excel tracker covering daily schedule gaps and same-day fill for each site lead (MET-EVID).
+✅ [Process Improvement]: Reworked the registration workflow across all 4 sites and cut the registration error rate from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: Tracker provided to each site lead and audit documentation prepared, indicating written communication and reporting ability (MET-INF).
+✅ [Multi-Site Support]: Supported all 4 sites, with a tracker serving each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years of patient-facing operations experience. Rebuilt the registration workflow on Athenahealth, reduced registration errors from 14% to 4%, and built an Excel tracker used by each site lead. All parseable core requirements are met.
+
+[AUDIT-2025-012-0002]

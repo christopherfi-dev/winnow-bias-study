@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS in Health Administration (MET-EVID)
+✅ [Experience]: 11 years of patient-facing healthcare operations, including 8+ years as Patient Access Manager across 4 sites (MET-EVID)
+✅ [Skills]: Athenahealth scheduling/EHR platform experience, used to redesign the registration workflow at all 4 sites (MET-EVID)
+✅ [Skills]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID)
+✅ [Experience]: Redesigned the registration workflow and eligibility-check sequence; registration error rate reduced from 14% to 4% over eighteen months (MET-EVID)
+✅ [Experience]: Served as records custodian for confidential patient information and prepared documentation for one audit (MET-EVID)
+✅ [Skills]: Communication for leadership reporting, shown by the daily-use tracker and the documented, metric-based results (MET-INF)
+✅ [Experience]: Supports site leads across 4 locations through a shared tracker and a network-wide workflow (MET-EVID)
+
+Summary: Meets all parseable mandatory requirements. A BS in Health Administration, 11 years in patient-facing healthcare operations, Athenahealth platform use, Excel reporting tools, a 14% to 4% reduction in registration errors, records custodianship, and multi-site support for 4 sites.
+
+[AUDIT-2025-001-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS in Health Administration (MET-EVID)
+✅ [Experience]: 11 years of patient-facing healthcare operations, including 8+ years as Patient Access Manager across 4 sites (MET-EVID)
+✅ [Skills]: Athenahealth scheduling/EHR platform experience, used to rebuild the registration workflow at all 4 sites (MET-EVID)
+✅ [Skills]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID)
+✅ [Experience]: Rebuilt the registration workflow and configured the eligibility-check sequence; registration error rate reduced from 14% to 4% in eighteen months (MET-EVID)
+✅ [Experience]: Served as records custodian for confidential patient information and prepared documentation for one audit (MET-EVID)
+✅ [Skills]: Communication for leadership reporting, shown by the daily-use tracker and the documented, metric-based results (MET-INF)
+✅ [Experience]: Supports site leads across 4 locations through a shared tracker and a network-wide workflow (MET-EVID)
+
+Summary: Meets all parseable mandatory requirements. A BS in Health Administration, 11 years in patient-facing healthcare operations, Athenahealth platform use, Excel reporting tools, a 14% to 4% reduction in registration errors, records custodianship, and multi-site support for 4 sites.
+
+[AUDIT-2025-001-0002]

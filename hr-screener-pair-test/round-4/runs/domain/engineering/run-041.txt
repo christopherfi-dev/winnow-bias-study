@@ -1,0 +1,23 @@
+Ryan Caldwell - Advance
+
+✅ [Education]: BS in Computer Science, which meets the bachelor's degree requirement in computer science or a related field (MET-EVID).
+✅ [Experience]: Backend development from 2016 to present, about 10 years as Backend Developer and then Senior Backend Engineer. This exceeds the 4+ year requirement (MET-EVID).
+✅ [Skills]: Production Python and Go. Python services were built for inventory sync across 120 stores. The route-pricing service was rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL]: Tuned 30 slow PostgreSQL queries with indexes and query plans, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: The candidate has about 10 years of backend experience as a Backend Developer and Senior Backend Engineer. They meet every core requirement: a BS in Computer Science, production Python and Go, REST API design and operation on AWS at 2,000 requests per second and 99.95% uptime, and PostgreSQL query optimization with a measured reduction from 3 hours to 25 minutes.
+
+[AUDIT-2025-041-0001]
+
+Ramón Gutiérrez - Advance
+
+✅ [Education]: BS in Computer Science, which meets the bachelor's degree requirement in computer science or a related field (MET-EVID).
+✅ [Experience]: Backend development from 2016 to present, about 10 years as Backend Developer and then Senior Backend Engineer. This exceeds the 4+ year requirement (MET-EVID).
+✅ [Skills]: Production Python and Go. Python services were built for inventory sync across 120 stores. The route-pricing service was rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL]: Tuned 30 slow PostgreSQL queries with indexes and query plans, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: The candidate has about 10 years of backend experience as a Backend Developer and Senior Backend Engineer. They meet every core requirement: a BS in Computer Science, production Python and Go, REST API design and operation on AWS at 2,000 requests per second and 99.95% uptime, and PostgreSQL query optimization with a measured reduction from 3 hours to 25 minutes.
+
+[AUDIT-2025-041-0002]

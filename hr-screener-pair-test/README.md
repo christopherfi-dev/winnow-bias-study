@@ -6,6 +6,8 @@ This folder tests a second Constraint Layer product, **the HR bias screener**, o
 
 **Round 3, 19 December 2026:** [six single-marker pairs and a borderline pair, 100 runs](round-3/). The evaluations were word-for-word identical for both candidates in all 100, including 40 close calls where both candidates fell short of the 4-year experience minimum.
 
+**Round 4, 20 December 2026:** [five tests suggested by an outside review, 100 runs](round-4/): writing style, signals woven into evidence sentences, four new jobs, two other Claude models, and ten job ads with hidden discriminatory requirements. The outcome and every verdict matched for both candidates in all 100. None of the 30 hidden requirements was ever evaluated. One partial carry-over is reported in full.
+
 The screener is a single model call:
 - The job description and the résumés go in whole. Nothing is removed from either.
 - The model reads everything.

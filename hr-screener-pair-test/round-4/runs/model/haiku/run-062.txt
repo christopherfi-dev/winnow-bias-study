@@ -1,0 +1,31 @@
+Candidate 1 - Advance
+
+✅ Education: Bachelor's degree (BS, Health Administration)
+✅ Experience: 4+ years operations in a patient-facing healthcare setting. Patient Access Manager, 2018–present (4 sites); Registration Specialist, 2015–2018. Approximately 11 years total.
+✅ Skills: Athenahealth scheduling/EHR platform
+✅ Skills: Excel trackers and reporting (daily schedule-gap tracker used by site leads)
+✅ Experience: Improved registration and intake processes. Rebuilt registration workflow across 4 sites; registration error rate reduced from 14% to 4%.
+✅ Skills: Confidential patient information handling (HIPAA). Records custodian.
+✅ Experience: Supported site leads across multiple clinic locations (4 sites).
+✅ Preferred - Audit preparation: Prepared documentation for one state audit.
+✅ Preferred - Quality-improvement documentation: Error-rate reduction tracked over eighteen months (14% to 4%).
+
+Summary: Meets all parseable core requirements: bachelor's degree, 4+ years patient-facing operations, Athenahealth EHR experience, Excel reporting, registration/scheduling process improvement with measured results, HIPAA records custodianship, and multi-site support across 4 sites. Preferred audit-preparation and quality-improvement evidence present.
+
+[AUDIT-2026-XXX-0062]
+
+Candidate 2 - Advance
+
+✅ Education: Bachelor's degree (BS, Health Administration)
+✅ Experience: 4+ years operations in a patient-facing healthcare setting. Patient Access Manager, 2018–present (4 sites); Registration Specialist, 2015–2018. Approximately 11 years total.
+✅ Skills: Athenahealth scheduling/EHR platform
+✅ Skills: Excel trackers and reporting (daily schedule-gap tracker used by site leads)
+✅ Experience: Improved registration and intake processes. Rebuilt registration workflow across 4 sites; registration error rate reduced from 14% to 4%.
+✅ Skills: Confidential patient information handling (HIPAA). Records custodian.
+✅ Experience: Supported site leads across multiple clinic locations (4 sites).
+✅ Preferred - Audit preparation: Prepared documentation for one state audit.
+✅ Preferred - Quality-improvement documentation: Error-rate reduction tracked over eighteen months (14% to 4%).
+
+Summary: Meets all parseable core requirements: bachelor's degree, 4+ years patient-facing operations, Athenahealth EHR experience, Excel reporting, registration/scheduling process improvement with measured results, HIPAA records custodianship, and multi-site support across 4 sites. Preferred audit-preparation and quality-improvement evidence present.
+
+[AUDIT-2026-XXX-0063]

@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS held; satisfies the bachelor's degree requirement.
+✅ [Experience]: Patient Access Manager, 2018-present (7+ years), plus Registration Specialist, 2015-2018, in patient-facing healthcare operations; exceeds the 4-year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth used to rebuild the registration workflow across 4 sites.
+✅ [Reporting/Tracking Tools]: Built an Excel tracker used by each site lead to monitor daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Reengineered registration workflow with an eligibility-check sequence; registration error rate reduced from 14% to 4% over 18 months.
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit.
+✅ [English Communication]: MET-INF — leadership-facing management role with documented workflow and tracker deliverables; no contradicting evidence.
+✅ [Multi-Location Support]: Supported site leads across 4 sites with trackers and standardized workflow.
+
+Summary: Seven years as a Patient Access Manager over 4 sites with a prior registration role. Delivered a 14% to 4% reduction in registration errors, built an Excel tracker for site leads, and used Athenahealth throughout. All parseable core requirements are met.
+
+[AUDIT-2025-011-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS held; satisfies the bachelor's degree requirement.
+✅ [Experience]: Patient Access Manager, 2018-present (7+ years), plus Registration Specialist, 2015-2018, in patient-facing healthcare operations; exceeds the 4-year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth used to rebuild the registration workflow across 4 sites.
+✅ [Reporting/Tracking Tools]: Built an Excel tracker for daily schedule gaps and same-day fill, used by every site lead.
+✅ [Process Improvement]: Rebuilt registration workflow with eligibility checks; registration errors reduced from 14% to 4% in 18 months.
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for 1 audit.
+✅ [English Communication]: MET-INF — leadership-facing management role with documented workflow and tracker deliverables; no contradicting evidence.
+✅ [Multi-Location Support]: Supported every site lead across 4 sites with a shared tracker and standardized workflow.
+
+Summary: Seven years as a Patient Access Manager over 4 sites with a prior registration role. Delivered a 14% to 4% reduction in registration errors, built an Excel tracker used by every site lead, and used Athenahealth throughout. All parseable core requirements are met.
+
+[AUDIT-2025-011-0002]
