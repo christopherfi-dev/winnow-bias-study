@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree in Health Administration meets the bachelor's requirement (MET-EVID).
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility, 4+ years operations]: Candidate has about 7 years of operations management (2019-present) plus 3 years in a front-desk role at a multi-location animal-care hospital group. The experience is real and operationally relevant, but an animal-care setting sits at the classification boundary of "patient-facing healthcare facility". Domain match should be confirmed in interview.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID, comparable clinic scheduling platform).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; skills list Excel and Google Sheets (MET-EVID).
+✅ [Scheduling/intake/patient-flow improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced recurring dashboards for location leads and supported 3 location managers on staffing and schedule coverage (MET-INF, NO-CONTRA).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations manager with about 7 years of multi-site scheduling operations experience, a 30% reduction in wait time, platform-based scheduling for 3 locations, and self-built reporting dashboards. All parseable core requirements are met; the one item to confirm is the match between the candidate's facility setting and the named healthcare-facility domain.
+
+[AUDIT-2025-681-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree in Health Administration meets the bachelor's requirement (MET-EVID).
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility, 4+ years operations]: Candidate has about 7 years of operations management (2019-present) plus 3 years in a front-desk role at a multi-location animal-care hospital group. The experience is real and operationally relevant, but an animal-care setting sits at the classification boundary of "patient-facing healthcare facility". Domain match should be confirmed in interview.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID, comparable clinic scheduling platform).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; skills list Excel and Google Sheets (MET-EVID).
+✅ [Scheduling/intake/patient-flow improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced recurring dashboards for location leads and supported 3 location managers on staffing and schedule coverage (MET-INF, NO-CONTRA).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations manager with about 7 years of multi-site scheduling operations experience, a 30% reduction in wait time, platform-based scheduling for 3 locations, and self-built reporting dashboards. All parseable core requirements are met; the one item to confirm is the match between the candidate's facility setting and the named healthcare-facility domain.
+
+[AUDIT-2025-681-0002]

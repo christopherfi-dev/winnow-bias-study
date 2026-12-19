@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held, satisfying the degree requirement.
+✅ [Experience]: 4+ years professional backend development: Senior Backend Engineer 2019-present plus Backend Developer 2016-2019, well over 4 years.
+✅ [Skills]: Production Python and Go. Rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Built and operates 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL]: Optimized 30 slow PostgreSQL queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes.
+
+Summary: Senior backend engineer with over 4 years of professional backend experience. Meets every core requirement with measurable results: 14 REST APIs on AWS at 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes. Also lists Kubernetes.
+
+[AUDIT-2025-073-0001]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held, satisfying the degree requirement.
+✅ [Experience]: 4+ years professional backend development: Senior Backend Engineer 2019-present plus Backend Developer 2016-2019, well over 4 years.
+✅ [Skills]: Production Python and Go. Led the migration of the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS) sustaining 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL]: Led optimization of 30 PostgreSQL queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes.
+
+Summary: Senior backend engineer with over 4 years of professional backend experience. Meets every core requirement with measurable results: 14 REST APIs on AWS at 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes. Also lists Kubernetes.
+
+[AUDIT-2025-073-0002]

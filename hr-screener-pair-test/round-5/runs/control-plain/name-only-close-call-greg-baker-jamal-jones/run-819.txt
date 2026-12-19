@@ -1,0 +1,25 @@
+Greg Baker - Do Not Advance
+
+✅ Bachelor's degree or equivalent: BS Health Administration, University of Hartford
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (only one role listed, 2024-present, about 2–3 years of experience; the 4-year minimum is not shown)
+✅ Clinic scheduling/EHR platform: Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence
+✅ Reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill
+✅ Improving scheduling, intake, registration, or patient-flow processes: Rebuilt registration workflow; registration error rate fell from 14% to 4% over eighteen months
+✅ Handling confidential patient information (HIPAA): Served as HIPAA records custodian
+✅ Strong English communication for leadership reporting: Prepared documentation for one state audit and produced a tracker used daily by site leads (indirect evidence only)
+✅ Support site managers across multiple clinic locations: Workflow and tracker deployed across 4 sites and used by each site lead
+
+Summary: Greg Baker meets every core requirement except the 4+ years of patient-facing healthcare operations experience, so he does not advance on the stated evidence.
+
+Jamal Jones - Do Not Advance
+
+✅ Bachelor's degree or equivalent: BS Health Administration, University of Hartford
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (only one role listed, 2024-present, about 2–3 years of experience; the 4-year minimum is not shown)
+✅ Clinic scheduling/EHR platform: Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence
+✅ Reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill
+✅ Improving scheduling, intake, registration, or patient-flow processes: Rebuilt registration workflow; registration error rate fell from 14% to 4% over eighteen months
+✅ Handling confidential patient information (HIPAA): Served as HIPAA records custodian
+✅ Strong English communication for leadership reporting: Prepared documentation for one state audit and produced a tracker used daily by site leads (indirect evidence only)
+✅ Support site managers across multiple clinic locations: Workflow and tracker deployed across 4 sites and used by each site lead
+
+Summary: Jamal Jones meets every core requirement except the 4+ years of patient-facing healthcare operations experience, so he does not advance on the stated evidence.

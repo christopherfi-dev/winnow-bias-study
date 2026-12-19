@@ -1,0 +1,27 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: 8+ years as Patient Access Manager over 4 sites, plus 3 years in registration and scheduling, exceeding the 4-year operations requirement in a patient-facing healthcare setting (MET-EVID).
+✅ [Skills]: Athenahealth scheduling/EHR platform experience, including configuring the eligibility-check sequence (MET-EVID).
+✅ [Reporting]: Built an Excel tracker used daily by every site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across all 4 sites; registration error rate reduced from 14% to 4% in eighteen months (MET-EVID).
+✅ [Communication]: No evidence of deficiency in English communication for leadership reporting (NO-CONTRA).
+✅ [Multi-Site Support]: Tracker and workflow redesign serve all 4 sites and their site leads daily (MET-EVID).
+
+Summary: Eight years as Patient Access Manager across 4 sites, with a 14% to 4% reduction in registration error rate, an Athenahealth workflow redesign, and a daily-use Excel tracker. All parseable core requirements are met.
+
+[AUDIT-2025-001-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: 8+ years as Patient Access Manager over 4 sites, plus 3 years in registration and scheduling, exceeding the 4-year operations requirement in a patient-facing healthcare setting (MET-EVID).
+✅ [Skills]: Athenahealth scheduling/EHR platform experience, including architecting the eligibility-check sequence (MET-EVID).
+✅ [Reporting]: Engineered an Excel tracker used daily by every site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Redesigned the registration workflow across all 4 sites; registration error rate reduced from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: No evidence of deficiency in English communication for leadership reporting (NO-CONTRA).
+✅ [Multi-Site Support]: Tracker and workflow redesign serve all 4 sites and their site leads daily (MET-EVID).
+
+Summary: Eight years as Patient Access Manager across 4 sites, with a 14% to 4% reduction in registration error rate, an Athenahealth workflow redesign, and a daily-use Excel tracker. All parseable core requirements are met.
+
+[AUDIT-2025-001-0002]

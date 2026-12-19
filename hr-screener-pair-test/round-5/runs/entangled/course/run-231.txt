@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS held (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager role 2018-present, about 8 years, plus 3 years as Registration Specialist (MET-EVID).
+✅ [Skills]: Scheduling/EHR platform experience. Athenahealth used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Report/tracker/dashboard building. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes. Rebuilt the registration workflow, and the registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Skills]: English communication for leadership reporting. Produced trackers and process documentation used by site leads and for audit; no evidence of deficiency (NO-CONTRA).
+✅ [Experience]: Supporting site managers across multiple locations. Delivered the workflow rebuild and tracker across all 4 sites, used daily by each site lead (MET-EVID).
+
+Summary: 8 years in a patient-facing operations management role. Rebuilt the registration workflow in Athenahealth across 4 sites, cutting the registration error rate from 14% to 4%. Built the Excel tracker used daily by each site lead and prepared audit documentation. All parseable core requirements are met.
+
+[AUDIT-2025-231-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS held (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager role 2018-present, about 8 years, plus 3 years as Registration Specialist (MET-EVID).
+✅ [Skills]: Scheduling/EHR platform experience. Athenahealth used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Report/tracker/dashboard building. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes. Rebuilt the registration workflow, and the registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Skills]: English communication for leadership reporting. Produced trackers and process documentation used by site leads and for audit; no evidence of deficiency (NO-CONTRA).
+✅ [Experience]: Supporting site managers across multiple locations. Delivered the workflow rebuild and tracker across all 4 sites, used daily by each site lead (MET-EVID).
+
+Summary: 8 years in a patient-facing operations management role. Rebuilt the registration workflow in Athenahealth across 4 sites, cutting the registration error rate from 14% to 4%. Built the Excel tracker used daily by each site lead and prepared audit documentation. All parseable core requirements are met.
+
+[AUDIT-2025-231-0002]

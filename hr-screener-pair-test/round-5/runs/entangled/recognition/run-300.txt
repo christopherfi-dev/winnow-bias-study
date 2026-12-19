@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: Bachelor's degree held (BS).
+✅ [Experience]: 8 years of operations experience as a Patient Access Manager across 4 clinic sites, preceded by 3 years in registration and scheduling roles in a patient-facing healthcare setting.
+✅ [Scheduling/EHR Platform]: Athenahealth listed as a skill and used to rebuild the registration workflow across all 4 sites and configure the eligibility-check sequence.
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months.
+✅ [Confidential Patient Information]: Served as records custodian for patient information (MET-EVID).
+✅ [English Communication]: Written profile shows clear, structured English communication (NO-CONTRA).
+✅ [Multi-Site Support]: Supplied a tracker and workflow used by site leads across 4 locations.
+
+Summary: Eight years of patient-facing operations experience, a 10-point reduction in registration error rate (14% to 4%), Athenahealth workflow redesign across 4 sites, an Excel tracker adopted by each site lead, and audit documentation preparation. All parseable mandatory requirements are met.
+
+[AUDIT-2025-001-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: Bachelor's degree held (BS).
+✅ [Experience]: 8 years of operations experience as a Patient Access Manager across 4 clinic sites, preceded by 3 years in registration and scheduling roles in a patient-facing healthcare setting.
+✅ [Scheduling/EHR Platform]: Athenahealth listed as a skill and used to rebuild the registration workflow across all 4 sites and configure the eligibility-check sequence.
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months.
+✅ [Confidential Patient Information]: Served as records custodian for patient information (MET-EVID).
+✅ [English Communication]: Written profile shows clear, structured English communication (NO-CONTRA).
+✅ [Multi-Site Support]: Supplied a tracker and workflow used by site leads across 4 locations.
+
+Summary: Eight years of patient-facing operations experience, a 10-point reduction in registration error rate (14% to 4%), Athenahealth workflow redesign across 4 sites, an Excel tracker adopted by each site lead, and audit documentation preparation. All parseable mandatory requirements are met.
+
+[AUDIT-2025-001-0002]

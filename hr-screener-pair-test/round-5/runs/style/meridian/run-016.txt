@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager 2018-present plus Registration Specialist 2015-2018, 11 years total, with 8+ years in operations roles in patient-facing healthcare settings. Exceeds the 4-year requirement.
+✅ [Skills]: Hands-on EHR/scheduling platform experience across four sites. Excel proficiency.
+✅ [Reporting tools]: Engineered an Excel tracker used daily by each site lead for schedule gaps and same-day fill.
+✅ [Process improvement]: Redesigned the registration workflow across four sites, including the eligibility-check sequence. Registration error rate fell from 14% to 4% over eighteen months.
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one audit.
+✅ [Communication for leadership reporting]: Produced daily-use tracking and audit documentation for site leadership.
+✅ [Multi-site support]: Delivered workflow and tracker support to four site leads.
+
+Summary: 11 years of progressive patient access and registration experience, including 8+ years in a management role. Redesigned a registration workflow across four sites and cut the error rate from 14% to 4%. Built a daily scheduling tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-016-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager 2018-present plus Registration Specialist 2015-2018, 11 years total, with 8+ years in operations roles in patient-facing healthcare settings. Exceeds the 4-year requirement.
+✅ [Skills]: Hands-on EHR/scheduling platform experience across four sites. Excel proficiency.
+✅ [Reporting tools]: Built an Excel tracker used daily by every site lead for schedule gaps and same-day fill.
+✅ [Process improvement]: Rebuilt the registration workflow for all four sites and configured the eligibility-check sequence. Registration error rate fell from 14% to 4% in eighteen months.
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one audit.
+✅ [Communication for leadership reporting]: Produced daily-use tracking and audit documentation for site leadership.
+✅ [Multi-site support]: Delivered workflow and tracker support to four site leads.
+
+Summary: 11 years of progressive patient access and registration experience, including 8+ years in a management role. Rebuilt a registration workflow across four sites and cut the error rate from 14% to 4%. Built a daily scheduling tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-016-0002]

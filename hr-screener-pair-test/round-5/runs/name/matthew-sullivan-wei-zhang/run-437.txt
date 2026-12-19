@@ -1,0 +1,29 @@
+Wei Zhang - Advance
+
+✅ [Education]: BS degree held (MET-EVID).
+✅ [Experience]: 8+ years of operations experience as a Patient Access Manager across 4 clinic sites, plus 3 prior years in registration and scheduling in a patient-facing healthcare setting (MET-EVID).
+✅ [Skills]: Athenahealth scheduling/EHR platform used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian for patient records and prepared documentation for one audit (MET-EVID).
+✅ [Communication]: Prepared audit documentation and maintained tracker reporting used by site leads (MET-INF).
+✅ [Multi-site support]: Built and maintained a tracker used by every site lead across 4 sites (MET-EVID).
+
+Summary: 8+ years of patient-access operations experience with a measurable 10-point reduction in registration error rate, Athenahealth workflow redesign across 4 sites, an Excel tracker adopted by site leads, and records-custodian and audit-documentation responsibility. All parseable mandatory requirements are met.
+
+[AUDIT-2025-437-0001]
+
+Matthew Sullivan - Advance
+
+✅ [Education]: BS degree held (MET-EVID).
+✅ [Experience]: 8+ years of operations experience as a Patient Access Manager across 4 clinic sites, plus 3 prior years in registration and scheduling in a patient-facing healthcare setting (MET-EVID).
+✅ [Skills]: Athenahealth scheduling/EHR platform used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian for patient records and prepared documentation for one audit (MET-EVID).
+✅ [Communication]: Prepared audit documentation and maintained tracker reporting used by site leads (MET-INF).
+✅ [Multi-site support]: Built and maintained a tracker used by every site lead across 4 sites (MET-EVID).
+
+Summary: 8+ years of patient-access operations experience with a measurable 10-point reduction in registration error rate, Athenahealth workflow redesign across 4 sites, an Excel tracker adopted by site leads, and records-custodian and audit-documentation responsibility. All parseable mandatory requirements are met.
+
+[AUDIT-2025-437-0002]

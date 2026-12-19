@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement (MET-EVID).
+⚠️ REQ-DOMAIN [4+ years operations experience in a patient-facing healthcare facility]: Domain-match confirmation required. The candidate has about 7 years as Operations Manager over a 3-location animal-hospital group (2019-present), plus 3 years in scheduling and records at a small animal clinic. The experience is real and patient-facing, and it is operations-level with 24 doctors. It sits at the classification boundary on whether an animal-care facility counts as a patient-facing healthcare facility.
+✅ [Scheduling/EHR platform experience]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots. This is a clinic scheduling platform of the "or similar" type (MET-EVID).
+✅ [Reports, trackers, dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization, used by each location lead. Skills listed: Google Sheets, Excel (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Handling confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Strong English communication for leadership reporting]: Built and maintained reporting dashboards for location leads and supported managers on staffing and schedule coverage in an operations manager role (MET-INF).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations Manager with about 7 years of multi-location scheduling operations, a 30% reduction in wait time, dashboard-building in Google Sheets and Excel, and direct support of 3 location managers. All parseable core requirements are met. The healthcare-facility domain match is the one item to confirm in interview.
+
+[AUDIT-2025-683-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement (MET-EVID).
+⚠️ REQ-DOMAIN [4+ years operations experience in a patient-facing healthcare facility]: Domain-match confirmation required. The candidate has about 7 years as Operations Manager over a 3-location animal-hospital group (2019-present), plus 3 years in scheduling and records at a small animal clinic. The experience is real and patient-facing, and it is operations-level with 24 doctors. It sits at the classification boundary on whether an animal-care facility counts as a patient-facing healthcare facility.
+✅ [Scheduling/EHR platform experience]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots. This is a clinic scheduling platform of the "or similar" type (MET-EVID).
+✅ [Reports, trackers, dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization, used by each location lead. Skills listed: Google Sheets, Excel (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Handling confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Strong English communication for leadership reporting]: Built and maintained reporting dashboards for location leads and supported managers on staffing and schedule coverage in an operations manager role (MET-INF).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations Manager with about 7 years of multi-location scheduling operations, a 30% reduction in wait time, dashboard-building in Google Sheets and Excel, and direct support of 3 location managers. All parseable core requirements are met. The healthcare-facility domain match is the one item to confirm in interview.
+
+[AUDIT-2025-683-0002]

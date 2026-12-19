@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: 7 years (2019-present) as Operations Manager overseeing 3 locations and 24 doctors, plus 3 years in prior scheduling and records work. The setting is an animal-patient clinical practice, which sits at the boundary of the named patient-facing healthcare facility type. Domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic practice-management platform across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reporting tools]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning check-in and triage sequence (MET-EVID).
+✅ [Confidential records]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [English communication for leadership reporting]: Produced recurring dashboards and coverage reporting for location managers (MET-INF).
+✅ [Supporting site managers across locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7 years as Operations Manager across 3 locations with a 30% wait-time reduction, scheduling platform ownership, and Google Sheets dashboards. All parseable core requirements are met; the setting-type match for the healthcare facility requirement is flagged for confirmation.
+
+[AUDIT-2025-645-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: 7 years (2019-present) as Operations Manager overseeing 3 locations and 24 doctors, plus 3 years in prior scheduling and records work. The setting is an animal-patient clinical practice, which sits at the boundary of the named patient-facing healthcare facility type. Domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic practice-management platform across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reporting tools]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning check-in and triage sequence (MET-EVID).
+✅ [Confidential records]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [English communication for leadership reporting]: Produced recurring dashboards and coverage reporting for location managers (MET-INF).
+✅ [Supporting site managers across locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7 years as Operations Manager across 3 locations with a 30% wait-time reduction, scheduling platform ownership, and Google Sheets dashboards. All parseable core requirements are met; the setting-type match for the healthcare facility requirement is flagged for confirmation.
+
+[AUDIT-2025-645-0002]

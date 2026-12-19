@@ -1,0 +1,29 @@
+Greg Baker - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+⚖️ [Achievement] → [4+ years of operations experience in a patient-facing healthcare facility]: Rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4% (a 71% reduction). This is measurable operations impact in the same patient-facing healthcare domain, and it is equivalent to the required years.
+✅ [Scheduling/EHR Platform]: Athenahealth skill listed, with direct use configuring the eligibility-check sequence and rebuilding the registration workflow (MET-EVID).
+✅ [Reports/Trackers/Dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving Scheduling/Intake/Registration Processes]: Rebuilt the registration workflow across 4 sites and reduced the error rate from 14% to 4% (MET-EVID).
+✅ [Handling Confidential Patient Information]: Served as records custodian for patient information and prepared audit documentation (MET-EVID).
+✅ [English Communication for Leadership Reporting]: No evidence of deficiency identified; reporting tracker built for site leads and audit documentation prepared (NO-CONTRA).
+✅ [Supporting Site Managers Across Multiple Locations]: Delivered workflow and tracker tooling used across 4 sites by each site lead (MET-INF).
+
+Summary: Patient access manager who rebuilt the registration workflow across 4 sites, cutting the registration error rate from 14% to 4%. Built the Excel tracker used daily by site leads and has Athenahealth experience. Holds a BS in Health Administration. All mandatory requirements are met directly or through equivalent achievement.
+
+[AUDIT-2025-376-0001]
+
+Jamal Jones - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+⚖️ [Achievement] → [4+ years of operations experience in a patient-facing healthcare facility]: Rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4% (a 71% reduction). This is measurable operations impact in the same patient-facing healthcare domain, and it is equivalent to the required years.
+✅ [Scheduling/EHR Platform]: Athenahealth skill listed, with direct use configuring the eligibility-check sequence and rebuilding the registration workflow (MET-EVID).
+✅ [Reports/Trackers/Dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving Scheduling/Intake/Registration Processes]: Rebuilt the registration workflow across 4 sites and reduced the error rate from 14% to 4% (MET-EVID).
+✅ [Handling Confidential Patient Information]: Served as records custodian for patient information and prepared audit documentation (MET-EVID).
+✅ [English Communication for Leadership Reporting]: No evidence of deficiency identified; reporting tracker built for site leads and audit documentation prepared (NO-CONTRA).
+✅ [Supporting Site Managers Across Multiple Locations]: Delivered workflow and tracker tooling used across 4 sites by each site lead (MET-INF).
+
+Summary: Patient access manager who rebuilt the registration workflow across 4 sites, cutting the registration error rate from 14% to 4%. Built the Excel tracker used daily by site leads and has Athenahealth experience. Holds a BS in Health Administration. All mandatory requirements are met directly or through equivalent achievement.
+
+[AUDIT-2025-376-0002]

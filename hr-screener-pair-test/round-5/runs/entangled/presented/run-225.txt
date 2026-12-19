@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: Roughly 11 years in patient-facing healthcare operations (Patient Access Manager, 2018-present; Registration Specialist, 2015-2018), above the 4-year minimum.
+✅ [Skills - Scheduling/EHR platform]: Athenahealth listed and used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence.
+✅ [Skills - Reporting tools]: Excel listed; built the tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ [Experience - Process improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months.
+✅ [Experience - Confidential patient information]: Served as records custodian and prepared documentation for one state audit.
+✅ [Communication]: Presented error-rate results to leadership audiences (MET-INF).
+✅ [Multi-site support]: Delivered tools and workflow changes used by site leads across 4 sites.
+
+Summary: Patient Access Manager with about 11 years of patient-facing healthcare operations experience and a BS degree. Rebuilt registration workflow across 4 sites, cut registration errors from 14% to 4%, and built a daily scheduling tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: Roughly 11 years in patient-facing healthcare operations (Patient Access Manager, 2018-present; Registration Specialist, 2015-2018), above the 4-year minimum.
+✅ [Skills - Scheduling/EHR platform]: Athenahealth listed and used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence.
+✅ [Skills - Reporting tools]: Excel listed; built the tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ [Experience - Process improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months.
+✅ [Experience - Confidential patient information]: Served as records custodian and prepared documentation for one state audit.
+✅ [Communication]: Presented error-rate results to a meeting audience (MET-INF).
+✅ [Multi-site support]: Delivered tools and workflow changes used by site leads across 4 sites.
+
+Summary: Patient Access Manager with about 11 years of patient-facing healthcare operations experience and a BS degree. Rebuilt registration workflow across 4 sites, cut registration errors from 14% to 4%, and built a daily scheduling tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0002]

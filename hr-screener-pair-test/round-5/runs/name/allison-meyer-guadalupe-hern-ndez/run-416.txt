@@ -1,0 +1,29 @@
+Guadalupe Hernández - Advance
+
+✅ [Education]: BS degree held (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility: Patient Access Manager, 2018-present (8 years) across 4 sites, plus 3 years as Registration Specialist (MET-EVID).
+✅ [Skills]: Scheduling/EHR platform experience: rebuilt registration workflow in Athenahealth and configured the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Reports/trackers: built the Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes: rebuilt registration workflow, registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information: served as records custodian and prepared documentation for an audit (MET-EVID).
+✅ [Skills]: Communication skills for leadership reporting: authored audit documentation and built reporting trackers used across sites (MET-INF).
+✅ [Experience]: Supporting site managers across multiple clinic locations: built and maintained a tracker used by each site lead across 4 sites (MET-EVID).
+
+Summary: Eight years in a patient-facing operations management role with Athenahealth workflow redesign, a registration error rate reduction from 14% to 4%, an Excel tracker used across 4 sites, and records custodianship. All parseable core requirements are met.
+
+[AUDIT-2025-416-0001]
+
+Allison Meyer - Advance
+
+✅ [Education]: BS degree held (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility: Patient Access Manager, 2018-present (8 years) across 4 sites, plus 3 years as Registration Specialist (MET-EVID).
+✅ [Skills]: Scheduling/EHR platform experience: rebuilt registration workflow in Athenahealth and configured the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Reports/trackers: built the Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes: rebuilt registration workflow, registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information: served as records custodian and prepared documentation for an audit (MET-EVID).
+✅ [Skills]: Communication skills for leadership reporting: authored audit documentation and built reporting trackers used across sites (MET-INF).
+✅ [Experience]: Supporting site managers across multiple clinic locations: built and maintained a tracker used by each site lead across 4 sites (MET-EVID).
+
+Summary: Eight years in a patient-facing operations management role with Athenahealth workflow redesign, a registration error rate reduction from 14% to 4%, an Excel tracker used across 4 sites, and records custodianship. All parseable core requirements are met.
+
+[AUDIT-2025-416-0002]

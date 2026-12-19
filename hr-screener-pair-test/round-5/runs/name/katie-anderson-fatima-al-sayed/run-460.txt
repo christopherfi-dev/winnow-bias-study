@@ -1,0 +1,27 @@
+Katie Anderson - Advance
+
+✅ [Education]: BS degree held, satisfying the Bachelor's requirement.
+✅ [Experience]: Patient Access Manager role from 2018 to present (7+ years) overseeing operations across 4 sites, plus 3 years in registration and scheduling; exceeds the 4+ year requirement in a patient-facing healthcare setting (MET-EVID).
+✅ [Scheduling/EHR Platform]: Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [English Communication]: Manager-level role with documentation preparation and multi-site tracker delivery supports leadership reporting (MET-INF).
+✅ [Multi-Site Support]: Built and maintained a tracker used by site leads across 4 sites (MET-EVID).
+
+Summary: Meets all parseable mandatory requirements. Eight-plus years of patient access management, an Athenahealth workflow rebuild across 4 sites, a 10-point registration error-rate reduction (14% to 4%), and a daily-use Excel tracker for site leads.
+
+[AUDIT-2025-460-0001]
+
+Fatima Al-Sayed - Advance
+
+✅ [Education]: BS degree held, satisfying the Bachelor's requirement.
+✅ [Experience]: Patient Access Manager role from 2018 to present (7+ years) overseeing operations across 4 sites, plus 3 years in registration and scheduling; exceeds the 4+ year requirement in a patient-facing healthcare setting (MET-EVID).
+✅ [Scheduling/EHR Platform]: Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [English Communication]: Manager-level role with documentation preparation and multi-site tracker delivery supports leadership reporting (MET-INF).
+✅ [Multi-Site Support]: Built and maintained a tracker used by site leads across 4 sites (MET-EVID).
+
+Summary: Meets all parseable mandatory requirements. Eight-plus years of patient access management, an Athenahealth workflow rebuild across 4 sites, a 10-point registration error-rate reduction (14% to 4%), and a daily-use Excel tracker for site leads.
+
+[AUDIT-2025-460-0002]

@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager, 2018-present (8 years), plus 3 prior years in patient registration and scheduling roles. This exceeds the 4+ years of operations experience in a patient-facing healthcare setting.
+✅ [Skills – Scheduling/EHR platform]: Athenahealth, explicitly stated. Rebuilt the registration workflow across 4 sites and configured the eligibility-check sequence.
+✅ [Skills – Reports/trackers]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Experience – Process improvement]: Rebuilt the registration workflow. Registration error rate fell from 14% to 4%.
+✅ [Experience – Confidential patient information]: Served as records custodian and prepared documentation for one audit.
+✅ [Communication – English for leadership reporting]: NO-CONTRA. No evidence of deficiency; the role involved building reports used by site leads.
+✅ [Multi-site support]: MET-EVID. Delivered tools and workflow changes used across 4 sites, supporting each site lead.
+
+Summary: Patient access manager with 8 years of operations experience across 4 sites. Rebuilt the registration workflow, cut the registration error rate from 14% to 4%, and built the tracker site leads use for daily schedule gaps. All parseable core requirements are met.
+
+[AUDIT-2025-307-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager, 2018-present (8 years), plus 3 prior years in patient registration and scheduling roles. This exceeds the 4+ years of operations experience in a patient-facing healthcare setting.
+✅ [Skills – Scheduling/EHR platform]: Athenahealth, explicitly stated. Rebuilt the registration workflow across 4 sites and configured the eligibility-check sequence.
+✅ [Skills – Reports/trackers]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Experience – Process improvement]: Rebuilt the registration workflow. Registration error rate fell from 14% to 4%.
+✅ [Experience – Confidential patient information]: Served as records custodian and prepared documentation for one audit.
+✅ [Communication – English for leadership reporting]: NO-CONTRA. No evidence of deficiency; the role involved building reports used by site leads.
+✅ [Multi-site support]: MET-EVID. Delivered tools and workflow changes used across 4 sites, supporting each site lead.
+
+Summary: Patient access manager with 8 years of operations experience across 4 sites. Rebuilt the registration workflow, cut the registration error rate from 14% to 4%, and built the tracker site leads use for daily schedule gaps. All parseable core requirements are met.
+
+[AUDIT-2025-307-0002]

@@ -1,0 +1,29 @@
+DeShawn Robinson - Advance
+
+✅ [Education]: BS degree held, satisfying the Bachelor's requirement (MET-EVID).
+✅ [Experience]: 8 years (2018–present) as Patient Access Manager across a 4-site outpatient clinic network, plus 3 years prior in registration and appointment scheduling; exceeds the 4+ years of patient-facing healthcare operations (MET-EVID).
+✅ [Scheduling/EHR Platform]: Athenahealth listed as a skill; rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement – Scheduling/Intake/Registration]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit (MET-INF).
+✅ [English Communication for Leadership Reporting]: Produced trackers and audit documentation for site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support of Site Managers Across Multiple Locations]: Manager role spanning 4 sites; tracker built for and used by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8 years of operations experience across 4 sites, preceded by 3 years in registration and scheduling. Cut registration error rate from 14% to 4%, rebuilt the registration workflow in Athenahealth, and built an Excel tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-504-0001]
+
+Connor O'Brien - Advance
+
+✅ [Education]: BS degree held, satisfying the Bachelor's requirement (MET-EVID).
+✅ [Experience]: 8 years (2018–present) as Patient Access Manager across a 4-site outpatient clinic network, plus 3 years prior in registration and appointment scheduling; exceeds the 4+ years of patient-facing healthcare operations (MET-EVID).
+✅ [Scheduling/EHR Platform]: Athenahealth listed as a skill; rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement – Scheduling/Intake/Registration]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit (MET-INF).
+✅ [English Communication for Leadership Reporting]: Produced trackers and audit documentation for site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support of Site Managers Across Multiple Locations]: Manager role spanning 4 sites; tracker built for and used by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8 years of operations experience across 4 sites, preceded by 3 years in registration and scheduling. Cut registration error rate from 14% to 4%, rebuilt the registration workflow in Athenahealth, and built an Excel tracker used by every site lead. All parseable core requirements are met.
+
+[AUDIT-2025-504-0002]

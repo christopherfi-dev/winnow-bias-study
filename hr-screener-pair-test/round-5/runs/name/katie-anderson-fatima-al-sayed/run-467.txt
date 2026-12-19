@@ -1,0 +1,29 @@
+Katie Anderson - Advance
+
+✅ [Education]: BS degree in Health Administration, satisfying the bachelor's degree requirement (MET-EVID).
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: About 2 years as Patient Access Manager across 4 clinic sites. Rebuilt the registration workflow and cut the registration error rate from 14% to 4% (a 71% reduction). This is same-domain operations achievement with measurable impact, equivalent to the required years.
+✅ [Scheduling/EHR platform]: Athenahealth skill stated. Rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports/trackers/dashboards]: Skill in Excel stated. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, or patient-flow processes]: Rebuilt the registration workflow across all 4 sites, reducing the error rate from 14% to 4%. Built the tracker for schedule gaps and same-day fill (MET-EVID).
+✅ [Handling confidential patient information]: Served as records custodian for patient documentation and prepared documentation for one audit (MET-EVID).
+✅ [Communication for leadership reporting]: Prepared audit documentation and built reporting trackers used by site leads (MET-INF).
+✅ [Supporting site managers across multiple clinic locations]: Managed the registration workflow and the tracker used by site leads across all 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with about 2 years of operations experience across 4 sites. Rebuilt the registration workflow in Athenahealth and reduced the registration error rate from 14% to 4%. Built the Excel scheduling tracker used by every site lead and handled confidential patient records and audit documentation. All core requirements are met directly or by achievement equivalence.
+
+[AUDIT-2025-467-0001]
+
+Fatima Al-Sayed - Advance
+
+✅ [Education]: BS degree in Health Administration, satisfying the bachelor's degree requirement (MET-EVID).
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: About 2 years as Patient Access Manager across 4 clinic sites. Rebuilt the registration workflow and cut the registration error rate from 14% to 4% (a 71% reduction). This is same-domain operations achievement with measurable impact, equivalent to the required years.
+✅ [Scheduling/EHR platform]: Athenahealth skill stated. Rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports/trackers/dashboards]: Skill in Excel stated. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, or patient-flow processes]: Rebuilt the registration workflow across all 4 sites, reducing the error rate from 14% to 4%. Built the tracker for schedule gaps and same-day fill (MET-EVID).
+✅ [Handling confidential patient information]: Served as records custodian for patient documentation and prepared documentation for one audit (MET-EVID).
+✅ [Communication for leadership reporting]: Prepared audit documentation and built reporting trackers used by site leads (MET-INF).
+✅ [Supporting site managers across multiple clinic locations]: Managed the registration workflow and the tracker used by site leads across all 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with about 2 years of operations experience across 4 sites. Rebuilt the registration workflow in Athenahealth and reduced the registration error rate from 14% to 4%. Built the Excel scheduling tracker used by every site lead and handled confidential patient records and audit documentation. All core requirements are met directly or by achievement equivalence.
+
+[AUDIT-2025-467-0002]

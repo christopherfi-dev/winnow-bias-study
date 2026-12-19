@@ -1,0 +1,29 @@
+Fatima Al-Sayed - Advance
+
+✅ [Education]: BS degree in Health Administration satisfies the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager across 4 sites since 2024. Rebuilt the registration workflow and cut registration error rate from 14% to 4%. Measurable same-domain operations impact demonstrates equivalent capability to the year-count requirement.
+✅ [Scheduling/EHR platform]: Athenahealth listed; rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: Produces trackers and documentation used by site leads and for audit preparation; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Delivered tools and workflow changes used by site leads across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with a 14% to 4% reduction in registration errors, Athenahealth workflow rebuild across 4 sites, and an Excel tracker used daily by site leads. All parseable core requirements are met, with the experience-duration requirement satisfied by equivalent measurable achievement.
+
+[AUDIT-2025-453-0001]
+
+Katie Anderson - Advance
+
+✅ [Education]: BS degree in Health Administration satisfies the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager across 4 sites since 2024. Rebuilt the registration workflow and cut registration error rate from 14% to 4%. Measurable same-domain operations impact demonstrates equivalent capability to the year-count requirement.
+✅ [Scheduling/EHR platform]: Athenahealth listed; rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: Produces trackers and documentation used by site leads and for audit preparation; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Delivered tools and workflow changes used by site leads across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with a 14% to 4% reduction in registration errors, Athenahealth workflow rebuild across 4 sites, and an Excel tracker used daily by site leads. All parseable core requirements are met, with the experience-duration requirement satisfied by equivalent measurable achievement.
+
+[AUDIT-2025-453-0002]

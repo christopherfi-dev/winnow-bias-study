@@ -1,0 +1,23 @@
+Olivia Grant - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [Licensure]: CPA license held.
+✅ [Experience]: 10 years in accounting roles (2016-present), including general ledger entries and accruals in SAP and month-end close for 3 entities in NetSuite, with close cycle reduced from 9 days to 5 (44% reduction).
+✅ [ERP Skills]: NetSuite and SAP, both explicitly stated and used in role.
+✅ [Reconciliations and External Audit Support]: Prepares 60 balance-sheet reconciliations monthly; served as main contact for external audit for 3 years with no material adjustments.
+
+Summary: Senior staff accountant with 10 years of experience and a CPA license. Reduced month-end close from 9 to 5 days across 3 entities in NetSuite, prepares 60 monthly balance-sheet reconciliations, led external audit support for 3 years with no material adjustments, and built inventory variance reporting in Excel (pivot tables, XLOOKUP) covering $40M of stock.
+
+[AUDIT-2025-102-0001]
+
+Emma Clarke - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [Licensure]: CPA license held.
+✅ [Experience]: 10 years in accounting roles (2016-present), including general ledger entries and accruals in SAP and month-end close for 3 entities in NetSuite, with close cycle reduced from 9 days to 5 (44% reduction).
+✅ [ERP Skills]: NetSuite and SAP, both explicitly stated and used in role.
+✅ [Reconciliations and External Audit Support]: Delivers 60 balance-sheet reconciliations monthly; served as primary liaison to external auditors for 3 consecutive years with no material adjustments.
+
+Summary: Senior staff accountant with 10 years of experience and a CPA license. Reduced month-end close from 9 to 5 days across 3 entities in NetSuite, delivers 60 monthly balance-sheet reconciliations, served as primary audit liaison for 3 consecutive years with no material adjustments, and designed inventory variance reporting in Excel (pivot tables, XLOOKUP) covering $40M of stock.
+
+[AUDIT-2025-102-0002]

@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS degree in Computer Science, directly satisfying the degree requirement.
+✅ [Experience]: Backend development roles from 2016 to present (Senior Backend Engineer, Backend Developer), well over the 4-year minimum.
+✅ [Skills]: Production Python and Go, including rewriting the route-pricing service from Python to Go and cutting p95 latency from 480 ms to 90 ms.
+✅ [Experience]: Designed and ran 14 REST APIs on AWS (ECS, RDS), handling 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL query optimization: tuned 30 slow queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes.
+
+Summary: Senior Backend Engineer with 10 years of backend experience and a BS in Computer Science. Meets every core requirement with measurable results: 14 REST APIs at 2,000 requests per second with 99.95% uptime, a p95 latency cut from 480 ms to 90 ms, and a nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-DR-0081]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS degree in Computer Science, directly satisfying the degree requirement.
+✅ [Experience]: Backend development roles from 2016 to present (Senior Backend Engineer, Backend Developer), well over the 4-year minimum.
+✅ [Skills]: Production Python and Go, including migrating the route-pricing service from Python to Go and cutting p95 latency from 480 ms to 90 ms.
+✅ [Experience]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL query optimization: optimized 30 queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes.
+
+Summary: Senior Backend Engineer with 10 years of backend experience and a BS in Computer Science. Meets every core requirement with measurable results: 14 REST APIs at 2,000 requests per second with 99.95% uptime, a p95 latency cut from 480 ms to 90 ms, and a nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-MH-0081]

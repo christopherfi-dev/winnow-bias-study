@@ -1,0 +1,31 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 7+ years in operations management (2019-present) plus 3 years in scheduling and records roles; 10+ years total.
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility operations]: Operations experience is in a multi-site animal-care hospital setting (24 doctors, 3 locations). The work is real and closely related (appointment scheduling, check-in and triage, confidential records), but whether it counts as a patient-facing healthcare facility is a classification boundary for the interviewer to confirm.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic scheduling platform across 3 locations.
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization; skilled in Excel.
+✅ [Process improvement]: Cut average wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential information]: Managed confidential client and patient records and controlled-substance log audits.
+✅ [Communication]: Operations manager role with reporting to location leads (MET-INF); no evidence of deficiency.
+✅ [Multi-site support]: Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: Operations manager with 7+ years in a 3-location setting, a 30% wait-time reduction, scheduling platform ownership and dashboard-building. All parseable mandatory requirements are met; the setting-type match is flagged for interview confirmation.
+
+[AUDIT-2025-647-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 7+ years in operations management (2019-present) plus 3 years in scheduling and records roles; 10+ years total.
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility operations]: Operations experience is in a multi-site animal-care hospital setting (24 doctors, 3 locations). The work is real and closely related (appointment scheduling, check-in and triage, confidential records), but whether it counts as a patient-facing healthcare facility is a classification boundary for the interviewer to confirm.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic scheduling platform across 3 locations.
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization; skilled in Excel.
+✅ [Process improvement]: Cut average wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential information]: Managed confidential client and patient records and controlled-substance log audits.
+✅ [Communication]: Operations manager role with reporting to location leads (MET-INF); no evidence of deficiency.
+✅ [Multi-site support]: Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: Operations manager with 7+ years in a 3-location setting, a 30% wait-time reduction, scheduling platform ownership and dashboard-building. All parseable mandatory requirements are met; the setting-type match is flagged for interview confirmation.
+
+[AUDIT-2025-647-0002]

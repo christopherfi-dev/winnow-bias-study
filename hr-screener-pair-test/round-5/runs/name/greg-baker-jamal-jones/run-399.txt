@@ -1,0 +1,29 @@
+Jamal Jones - Advance
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+✅ [Experience]: 8+ years in patient access roles (Patient Access Manager 2018-present, Registration Specialist 2015-2018) in patient-facing healthcare settings, exceeding the 4+ year requirement.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill; rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: No evidence of deficiency identified; documentation and tracker work indicate reporting capability (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Built and maintained a tracker used by each site lead across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years of progressive registration and patient-access experience. Rebuilt a registration workflow across 4 sites, cutting the registration error rate from 14% to 4%, and built the Excel tracker used by site leads. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-XXX-0001]
+
+Greg Baker - Advance
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+✅ [Experience]: 8+ years in patient access roles (Patient Access Manager 2018-present, Registration Specialist 2015-2018) in patient-facing healthcare settings, exceeding the 4+ year requirement.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill; rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: No evidence of deficiency identified; documentation and tracker work indicate reporting capability (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Built and maintained a tracker used by each site lead across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years of progressive registration and patient-access experience. Rebuilt a registration workflow across 4 sites, cutting the registration error rate from 14% to 4%, and built the Excel tracker used by site leads. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-XXX-0002]

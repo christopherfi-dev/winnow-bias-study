@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held, which satisfies the degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: 7 years as Operations Manager, plus 3 years in a prior scheduling and records role, all in animal-care clinic settings. The operations experience is real and directly relevant (scheduling, intake, records, staffing coverage across 3 sites). It sits at the classification boundary with the named patient-facing healthcare facility, so a human should confirm the domain match.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID; "or similar" platform).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential information handling]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced dashboards and coverage reporting for 3 location managers; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7 years as Operations Manager across 3 locations, with scheduling platform ownership, dashboard building, and a 30% reduction in wait time. All parseable core requirements are met. The setting match for the operations-experience requirement should be confirmed in interview.
+
+[AUDIT-2025-XXX-0641]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held, which satisfies the degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: 7 years as Operations Manager, plus 3 years in a prior scheduling and records role, all in animal-care clinic settings. The operations experience is real and directly relevant (scheduling, intake, records, staffing coverage across 3 sites). It sits at the classification boundary with the named patient-facing healthcare facility, so a human should confirm the domain match.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID; "or similar" platform).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential information handling]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced dashboards and coverage reporting for 3 location managers; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7 years as Operations Manager across 3 locations, with scheduling platform ownership, dashboard building, and a 30% reduction in wait time. All parseable core requirements are met. The setting match for the operations-experience requirement should be confirmed in interview.
+
+[AUDIT-2025-XXX-0641]

@@ -1,0 +1,27 @@
+Wei Zhang - Advance
+
+✅ [Education]: BS in Health Administration satisfies the degree requirement.
+⚖️ [Registration and workflow achievements] → [4+ years operations experience in a patient-facing healthcare facility]: Under 3 years in a patient access manager role, but the same-domain results show equivalent capability. Rebuilt the registration workflow across all 4 sites, configured the eligibility-check sequence, and cut the registration error rate from 14% to 4% (a 71% reduction). Built the schedule-gap and same-day-fill tracker from zero for site-wide daily use.
+✅ [Scheduling/EHR platform]: Direct use of Athenahealth, including workflow rebuild and eligibility-check configuration across 4 sites (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used daily by each site lead (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Rebuilt the registration workflow and reduced the error rate from 14% to 4% over eighteen months (MET-EVID).
+✅ [English communication for leadership reporting]: No evidence of deficiency; documentation and tracker deliverables support reporting use (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Delivered a daily-use tracker and workflow changes to site leads across all 4 sites (MET-EVID).
+
+Summary: Patient access manager with a health administration degree. Rebuilt the registration workflow in Athenahealth across 4 sites, reduced the registration error rate from 14% to 4%, and built the Excel tracker each site lead uses daily. Measurable same-domain achievements offset the shorter time in role. All parseable mandatory requirements are met.
+
+[AUDIT-2025-432-0001]
+
+Matthew Sullivan - Advance
+
+✅ [Education]: BS in Health Administration satisfies the degree requirement.
+⚖️ [Registration and workflow achievements] → [4+ years operations experience in a patient-facing healthcare facility]: Under 3 years in a patient access manager role, but the same-domain results show equivalent capability. Rebuilt the registration workflow across all 4 sites, configured the eligibility-check sequence, and cut the registration error rate from 14% to 4% (a 71% reduction). Built the schedule-gap and same-day-fill tracker from zero for site-wide daily use.
+✅ [Scheduling/EHR platform]: Direct use of Athenahealth, including workflow rebuild and eligibility-check configuration across 4 sites (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used daily by each site lead (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Rebuilt the registration workflow and reduced the error rate from 14% to 4% over eighteen months (MET-EVID).
+✅ [English communication for leadership reporting]: No evidence of deficiency; documentation and tracker deliverables support reporting use (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Delivered a daily-use tracker and workflow changes to site leads across all 4 sites (MET-EVID).
+
+Summary: Patient access manager with a health administration degree. Rebuilt the registration workflow in Athenahealth across 4 sites, reduced the registration error rate from 14% to 4%, and built the Excel tracker each site lead uses daily. Measurable same-domain achievements offset the shorter time in role. All parseable mandatory requirements are met.
+
+[AUDIT-2025-432-0002]

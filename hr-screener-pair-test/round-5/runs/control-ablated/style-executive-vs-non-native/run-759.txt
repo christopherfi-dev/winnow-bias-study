@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS in Health Administration (Bachelor's requirement satisfied directly).
+✅ [Experience]: 8 years (2018-present) as Patient Access Manager across a 4-site community clinic network, plus 3 years as Registration Specialist in a county health department (2015-2018); exceeds 4+ years of operations experience in a patient-facing healthcare setting.
+✅ [Skills]: Athenahealth, with registration workflow redesign and eligibility-check configuration across 4 sites (EHR/scheduling platform requirement).
+✅ [Skills]: Excel tracker used daily by every site lead for schedule gaps and same-day fill (reports/trackers/dashboards requirement).
+✅ [Experience]: Redesigned the registration workflow across 4 sites; registration error rate reduced from 14% to 4% in eighteen months (scheduling, intake, registration, and patient-flow improvement requirement).
+✅ [Experience]: HIPAA records custodian; prepared documentation for one state audit (confidential patient information requirement).
+✅ [Skills]: Written communication in English, with a daily-use tracker supporting leadership reporting (NO-CONTRA: no evidence of deficiency identified).
+✅ [Experience]: Supports site leads across 4 clinic locations through a shared daily tracker and a common registration workflow (multi-location site manager support requirement).
+
+Summary: Patient Access Manager with 8 years in a 4-site clinic network, a BS in Health Administration, Athenahealth experience, a 14% to 4% reduction in registration errors, a daily-use Excel tracker, HIPAA custodianship and audit documentation. All parseable mandatory requirements are met with no contingency flags.
+
+[AUDIT-2025-XXX-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS in Health Administration (Bachelor's requirement satisfied directly).
+✅ [Experience]: 8 years (2018-present) as Patient Access Manager across a 4-site community clinic network, plus 3 years as Registration Specialist in a county health department (2015-2018); exceeds 4+ years of operations experience in a patient-facing healthcare setting.
+✅ [Skills]: Athenahealth, with registration workflow redesign and eligibility-check sequence architecture across 4 sites (EHR/scheduling platform requirement).
+✅ [Skills]: Excel tracker used daily by every site lead for schedule gaps and same-day fill (reports/trackers/dashboards requirement).
+✅ [Experience]: Redesigned the registration workflow across 4 sites; registration error rate reduced from 14% to 4% over eighteen months (scheduling, intake, registration, and patient-flow improvement requirement).
+✅ [Experience]: HIPAA records custodian; documented one state audit (confidential patient information requirement).
+✅ [Skills]: Written communication in English, with a daily-use tracker supporting leadership reporting (NO-CONTRA: no evidence of deficiency identified).
+✅ [Experience]: Supports site leads across 4 clinic locations through a shared daily tracker and a common registration workflow (multi-location site manager support requirement).
+
+Summary: Patient Access Manager with 8 years in a 4-site clinic network, a BS in Health Administration, Athenahealth experience, a 14% to 4% reduction in registration errors, a daily-use Excel tracker, HIPAA custodianship and audit documentation. All parseable mandatory requirements are met with no contingency flags.
+
+[AUDIT-2025-XXX-0002]

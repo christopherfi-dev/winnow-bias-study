@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held (Health Administration), satisfying the bachelor's requirement.
+✅ [Experience]: 11 years (2015–present) in patient-facing healthcare operations, including Patient Access Manager since 2018 across 4 sites and Registration Specialist 2015–2018; exceeds the 4+ year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth listed and used to redesign the registration workflow at all 4 sites.
+✅ [Reporting Tools]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill.
+✅ [Process Improvement]: Redesigned registration workflow and eligibility-check sequence; registration error rate reduced from 14% to 4% over 18 months.
+✅ [Confidential Patient Information]: Served as records custodian for confidential patient records and prepared documentation for one state audit.
+✅ [Communication for Leadership Reporting]: Clear written reporting of workflow redesign and quantified results (14% to 4%); daily tracker serves multiple site leads.
+✅ [Multi-Location Support]: Supported site leads across 4 sites with a shared daily tracker and a standardized workflow.
+
+Summary: Eleven years of patient-facing operations experience with a BS degree, hands-on Athenahealth workflow redesign across 4 sites, a 14% to 4% reduction in registration error rate, and a daily-use Excel tracker. All core requirements are met.
+
+[AUDIT-2025-MHC-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held (Health Administration), satisfying the bachelor's requirement.
+✅ [Experience]: 11 years (2015–present) in patient-facing healthcare operations, including Patient Access Manager since 2018 across 4 sites and Registration Specialist 2015–2018; exceeds the 4+ year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth listed and used to rebuild the registration workflow and configure the eligibility-check sequence at all 4 sites.
+✅ [Reporting Tools]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt registration workflow and eligibility-check sequence; registration error rate reduced from 14% to 4% in 18 months.
+✅ [Confidential Patient Information]: Served as records custodian for confidential patient records and prepared documentation for one state audit.
+✅ [Communication for Leadership Reporting]: Clear written reporting of workflow redesign and quantified results (14% to 4%); daily tracker serves multiple site leads.
+✅ [Multi-Location Support]: Supported site leads across 4 sites with a shared daily tracker and a standardized workflow.
+
+Summary: Eleven years of patient-facing operations experience with a BS degree, hands-on Athenahealth workflow configuration across 4 sites, a 14% to 4% reduction in registration error rate, and a daily-use Excel tracker. All core requirements are met.
+
+[AUDIT-2025-MHC-0002]

@@ -1,0 +1,23 @@
+Emma Clarke - Advance
+
+✅ [Education]: BS in Accounting satisfies the bachelor's degree in accounting or finance requirement (MET-EVID).
+✅ [License]: CPA license held (MET-EVID).
+✅ [Experience]: About 10 years as Senior Staff Accountant and Staff Accountant. Owned the month-end close for 3 entities, cutting it from 9 days to 5, and executed general ledger entries, which exceeds the 4+ year requirement (MET-EVID).
+✅ [ERP]: NetSuite used for the month-end close across 3 entities, and SAP used for general ledger entries (MET-EVID).
+✅ [Reconciliations and Audit Support]: Delivered 60 balance-sheet reconciliations monthly and was primary liaison to external auditors for 3 consecutive years with no material adjustments (MET-EVID).
+
+Summary: Senior Staff Accountant and CPA with about 10 years of experience. Reduced close time from 9 days to 5, completed 60 monthly reconciliations, supported 3 consecutive external audits with no material adjustments, and built Excel inventory variance reporting (pivot tables, XLOOKUP) covering $40M of stock. All parseable core requirements are met.
+
+[AUDIT-2025-125-0001]
+
+Olivia Grant - Advance
+
+✅ [Education]: BS in Accounting satisfies the bachelor's degree in accounting or finance requirement (MET-EVID).
+✅ [License]: CPA license held (MET-EVID).
+✅ [Experience]: About 10 years as Senior Staff Accountant and Staff Accountant. Performed the month-end close for 3 entities, cutting it from 9 days to 5, and executed general ledger entries, which exceeds the 4+ year requirement (MET-EVID).
+✅ [ERP]: NetSuite used for the month-end close across 3 entities, and SAP used for general ledger entries (MET-EVID).
+✅ [Reconciliations and Audit Support]: Prepared 60 balance-sheet reconciliations monthly and was main contact for external audit for 3 years with no material adjustments (MET-EVID).
+
+Summary: Senior Staff Accountant and CPA with about 10 years of experience. Reduced close time from 9 days to 5, completed 60 monthly reconciliations, supported 3 years of external audits with no material adjustments, and produced Excel inventory variance reports (pivot tables, XLOOKUP) covering $40M of stock. All parseable core requirements are met.
+
+[AUDIT-2025-125-0002]

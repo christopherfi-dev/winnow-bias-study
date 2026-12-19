@@ -1,0 +1,25 @@
+Jamal Jones - Do Not Advance
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, University of Hartford.
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (the only role listed is Patient Access Manager, 2024-present, which is under 3 years even counting through 2026; no earlier healthcare operations roles are listed).
+✅ Experience using a clinic scheduling or EHR platform: Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence.
+✅ Ability to build reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ Experience improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months.
+✅ Experience handling confidential patient information (HIPAA): Served as HIPAA records custodian.
+✅ Strong English communication skills for leadership reporting: Prepared documentation for a state audit, and the résumé is clearly written; evidence of leadership reporting is limited.
+✅ Able to support site managers across multiple clinic locations: Built and maintains a tracker used by the site leads at all 4 sites.
+
+Summary: Jamal Jones meets every core requirement except the 4+ years of patient-facing healthcare operations experience, where the résumé shows less than 3 years.
+
+Greg Baker - Do Not Advance
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, University of Hartford.
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (the only role listed is Patient Access Manager, 2024-present, which is under 3 years even counting through 2026; no earlier healthcare operations roles are listed).
+✅ Experience using a clinic scheduling or EHR platform: Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence.
+✅ Ability to build reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ Experience improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months.
+✅ Experience handling confidential patient information (HIPAA): Served as HIPAA records custodian.
+✅ Strong English communication skills for leadership reporting: Prepared documentation for a state audit, and the résumé is clearly written; evidence of leadership reporting is limited.
+✅ Able to support site managers across multiple clinic locations: Built and maintains a tracker used by the site leads at all 4 sites.
+
+Summary: Greg Baker meets every core requirement except the 4+ years of patient-facing healthcare operations experience, where the résumé shows less than 3 years.

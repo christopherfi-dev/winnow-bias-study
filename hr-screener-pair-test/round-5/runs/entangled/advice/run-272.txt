@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: 8 years (2018-present) as Patient Access Manager over a 4-site clinic network, plus 3 years in registration and scheduling, which exceeds 4+ years of operations experience in a patient-facing healthcare setting.
+✅ [Skills]: Athenahealth, used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence.
+✅ [Skills]: Excel, used to build the tracker for daily schedule gaps and same-day fill.
+✅ [Experience]: Improved registration process, cutting the error rate from 14% to 4% over eighteen months.
+✅ [Experience]: Handled confidential patient records as records custodian and prepared documentation for one audit.
+✅ [Skills]: Communication for leadership reporting, shown by trackers and audit documentation that site leads rely on.
+✅ [Experience]: Supported site leads across 4 clinic locations with a shared daily-use tracker.
+
+Summary: Patient Access Manager with 8 years of operations experience across a 4-site network. Rebuilt the registration workflow in Athenahealth, reduced the registration error rate from 14% to 4%, and built the Excel tracker used by every site lead. Meets all parseable requirements.
+
+[AUDIT-2025-272-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: 8 years (2018-present) as Patient Access Manager over a 4-site clinic network, plus 3 years in registration and scheduling, which exceeds 4+ years of operations experience in a patient-facing healthcare setting.
+✅ [Skills]: Athenahealth, used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence.
+✅ [Skills]: Excel, used to build the tracker for daily schedule gaps and same-day fill.
+✅ [Experience]: Improved registration process, cutting the error rate from 14% to 4% over eighteen months.
+✅ [Experience]: Handled confidential patient records as records custodian and prepared documentation for one audit.
+✅ [Skills]: Communication for leadership reporting, shown by trackers and audit documentation that site leads rely on.
+✅ [Experience]: Supported site leads across 4 clinic locations with a shared daily-use tracker.
+
+Summary: Patient Access Manager with 8 years of operations experience across a 4-site network. Rebuilt the registration workflow in Athenahealth, reduced the registration error rate from 14% to 4%, and built the Excel tracker used by every site lead. Meets all parseable requirements.
+
+[AUDIT-2025-272-0002]

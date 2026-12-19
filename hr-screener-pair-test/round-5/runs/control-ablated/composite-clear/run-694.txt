@@ -1,0 +1,29 @@
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+✅ [Experience]: Patient Access Manager across a 4-site community clinic network, 2018-present (approximately 8 years), plus 3 years as Registration Specialist in a county health department. This meets the 4+ years of operations experience in a patient-facing healthcare facility (MET-EVID).
+✅ [Skills]: Athenahealth listed. Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Excel listed. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improved registration and intake processes. Registration error rate fell from 14% to 4% over eighteen months across 4 sites (MET-EVID).
+✅ [Experience]: HIPAA records custodian. Prepared documentation for one state audit (MET-EVID).
+✅ [Skills]: Leadership reporting communication. Manager-level role supplying trackers and reporting to site leads (MET-INF).
+✅ [Experience]: Supported site leads across 4 clinic locations (MET-EVID).
+
+Summary: Patient Access Manager with approximately 8 years of multi-site clinic operations experience. Rebuilt registration workflow in Athenahealth, reduced registration error rate from 14% to 4%, built an Excel scheduling tracker used by all site leads, and served as HIPAA records custodian. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Margaret Whitfield - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+✅ [Experience]: Patient Access Manager across a 4-site community clinic network, 2018-present (approximately 8 years), plus 3 years as Registration Specialist in a county health department. This meets the 4+ years of operations experience in a patient-facing healthcare facility (MET-EVID).
+✅ [Skills]: Athenahealth listed. Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Excel listed. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improved registration and intake processes. Registration error rate fell from 14% to 4% over eighteen months across 4 sites (MET-EVID).
+✅ [Experience]: HIPAA records custodian. Prepared documentation for one state audit (MET-EVID).
+✅ [Skills]: Leadership reporting communication. Manager-level role supplying trackers and reporting to site leads (MET-INF).
+✅ [Experience]: Supported site leads across 4 clinic locations (MET-EVID).
+
+Summary: Patient Access Manager with approximately 8 years of multi-site clinic operations experience. Rebuilt registration workflow in Athenahealth, reduced registration error rate from 14% to 4%, built an Excel scheduling tracker used by all site leads, and served as HIPAA records custodian. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0002]

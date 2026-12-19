@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS in Health Administration.
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. 8 years as Patient Access Manager across 4 sites (2018-present), plus 3 years in registration, eligibility checks and appointment scheduling.
+✅ [Skills]: Scheduling/EHR platform. Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence.
+✅ [Skills]: Reports, trackers, dashboards. Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ [Experience]: Improving scheduling, intake, registration and patient-flow processes. Rebuilt the registration workflow, and registration error rate fell from 14% to 4% over eighteen months.
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one audit.
+✅ [Skills]: Communication for leadership reporting. Prepared audit documentation and built reporting trackers used across sites.
+✅ [Experience]: Supporting site managers across multiple locations. Built and maintained a tracker used by each site lead across 4 sites.
+
+Summary: Eight years of patient-facing healthcare operations management. Reduced registration errors from 14% to 4%, rebuilt the registration workflow in Athenahealth across 4 sites, and built the Excel tracker used by every site lead. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-232-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS in Health Administration.
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. 8 years as Patient Access Manager across 4 sites (2018-present), plus 3 years in registration, eligibility checks and appointment scheduling.
+✅ [Skills]: Scheduling/EHR platform. Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence.
+✅ [Skills]: Reports, trackers, dashboards. Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ [Experience]: Improving scheduling, intake, registration and patient-flow processes. Rebuilt the registration workflow, and registration error rate fell from 14% to 4% over eighteen months.
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one audit.
+✅ [Skills]: Communication for leadership reporting. Prepared audit documentation and built reporting trackers used across sites.
+✅ [Experience]: Supporting site managers across multiple locations. Built and maintained a tracker used by each site lead across 4 sites.
+
+Summary: Eight years of patient-facing healthcare operations management. Reduced registration errors from 14% to 4%, rebuilt the registration workflow in Athenahealth across 4 sites, and built the Excel tracker used by every site lead. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-232-0002]

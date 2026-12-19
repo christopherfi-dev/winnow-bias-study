@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: 8+ years of patient-access operations (2018-present across a 4-site clinic network, plus 2015-2018 in registration, eligibility and scheduling), exceeding the 4-year requirement in a patient-facing healthcare setting.
+✅ [Scheduling/EHR Platform]: Athenahealth, used to redesign the registration workflow across all four sites.
+✅ [Reporting/Dashboards]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill.
+✅ [Process Improvement]: Redesigned the registration workflow and eligibility-check sequence; registration error rate fell from 14% to 4% over eighteen months.
+✅ [HIPAA/Confidential Information]: Served as HIPAA records custodian and prepared documentation for one state audit.
+✅ [English Communication]: Clear written communication; led a multi-site redesign and produced audit documentation.
+✅ [Multi-Site Support]: Supported site leads across four clinic locations through the shared daily tracker and the workflow rollout.
+
+Summary: Meets every parseable core requirement with direct evidence, including a measurable reduction in registration errors (14% to 4%) across four sites.
+
+[AUDIT-2025-761-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: 8+ years of patient-access operations (2018-present across a 4-site clinic network, plus 2015-2018 in registration, eligibility and scheduling), exceeding the 4-year requirement in a patient-facing healthcare setting.
+✅ [Scheduling/EHR Platform]: Athenahealth, used to rebuild the registration workflow for all four sites.
+✅ [Reporting/Dashboards]: Built an Excel tracker used daily by every site lead for schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow and configured the eligibility-check sequence; registration error rate fell from 14% to 4% in eighteen months.
+✅ [HIPAA/Confidential Information]: Served as HIPAA records custodian and prepared documentation for one state audit.
+✅ [English Communication]: Written communication is understandable and conveys the role, results and responsibilities.
+✅ [Multi-Site Support]: Supported site leads across four clinic locations through the shared daily tracker and the workflow rollout.
+
+Summary: Meets every parseable core requirement with direct evidence, including a measurable reduction in registration errors (14% to 4%) across four sites.
+
+[AUDIT-2025-761-0002]

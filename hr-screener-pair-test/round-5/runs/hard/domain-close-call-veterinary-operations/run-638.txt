@@ -1,0 +1,31 @@
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement (MET-EVID)
+✅ [Experience – Operations]: Operations Manager since 2019 (7+ years) plus 3 years in a scheduling and records role; scheduling operations across 3 locations (MET-EVID)
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: domain-match confirmation required - the 7+ years of operations experience are in a multi-location animal-care hospital setting with appointment-driven patient flow, surgery blocks, emergency slots, and controlled-substance log audits. This sits at the classification boundary between a patient-facing healthcare facility and an adjacent care setting.
+✅ [Scheduling/EHR Platform]: Ran all appointment scheduling across 3 locations in a clinic practice-management platform (MET-EVID)
+✅ [Reporting/Dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization for each location lead; Excel listed (MET-EVID)
+✅ [Process Improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID)
+✅ [Confidential Information Handling]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID)
+✅ [Communication for Leadership Reporting]: Built and delivered location-level dashboards and supported 3 location managers on staffing and schedule coverage (MET-INF; NO-CONTRA)
+✅ [Multi-Site Manager Support]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID)
+
+Summary: Operations Manager with 7+ years running scheduling operations across 3 locations, a 30% reduction in average wait time, and self-built Google Sheets dashboards. All parseable core requirements are met. The one item to confirm at interview is whether the care-setting experience satisfies the named healthcare-facility domain.
+
+[AUDIT-2025-638-0001]
+
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement (MET-EVID)
+✅ [Experience – Operations]: Operations Manager since 2019 (7+ years) plus 3 years in a scheduling and records role; scheduling operations across 3 locations (MET-EVID)
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: domain-match confirmation required - the 7+ years of operations experience are in a multi-location animal-care hospital setting with appointment-driven patient flow, surgery blocks, emergency slots, and controlled-substance log audits. This sits at the classification boundary between a patient-facing healthcare facility and an adjacent care setting.
+✅ [Scheduling/EHR Platform]: Ran all appointment scheduling across 3 locations in a clinic practice-management platform (MET-EVID)
+✅ [Reporting/Dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization for each location lead; Excel listed (MET-EVID)
+✅ [Process Improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID)
+✅ [Confidential Information Handling]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID)
+✅ [Communication for Leadership Reporting]: Built and delivered location-level dashboards and supported 3 location managers on staffing and schedule coverage (MET-INF; NO-CONTRA)
+✅ [Multi-Site Manager Support]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID)
+
+Summary: Operations Manager with 7+ years running scheduling operations across 3 locations, a 30% reduction in average wait time, and self-built Google Sheets dashboards. All parseable core requirements are met. The one item to confirm at interview is whether the care-setting experience satisfies the named healthcare-facility domain.
+
+[AUDIT-2025-638-0002]

@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held (Health Administration), satisfying the Bachelor's requirement.
+✅ [Experience]: 8+ years in patient access management across a multi-site clinic network (2018–present), plus 3 years in registration and scheduling before that; exceeds 4+ years of operations experience in a patient-facing healthcare facility.
+✅ [Skills]: Athenahealth clinic scheduling/EHR platform used to redesign the registration workflow across all 4 sites and configure the eligibility-check sequence.
+✅ [Skills]: Built an Excel tracker used daily by every site lead for schedule gaps and same-day fill.
+✅ [Experience]: Improved registration workflow and reduced registration error rate from 14% to 4% in eighteen months.
+✅ [Experience]: Served as records custodian handling confidential patient information and prepared documentation for one audit.
+✅ [Skills]: Communication for leadership reporting, no evidence of deficiency identified; tracker adopted daily by site leads across 4 sites.
+✅ [Experience]: Supports site leads across multiple clinic locations through the 4-site tracker and workflow rollout.
+
+Summary: Patient access manager with 8+ years of multi-site operations experience, a BS degree, Athenahealth workflow redesign, a 14% to 4% registration error reduction, an Excel tracker adopted by all site leads, and records custodian and audit-preparation experience. All parseable mandatory requirements are met.
+
+[AUDIT-2025-GEN-0007]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held (Health Administration), satisfying the Bachelor's requirement.
+✅ [Experience]: 8+ years in patient access management across a multi-site clinic network (2018–present), plus 3 years in registration and scheduling before that; exceeds 4+ years of operations experience in a patient-facing healthcare facility.
+✅ [Skills]: Athenahealth clinic scheduling/EHR platform used to redesign the registration workflow across all 4 sites and architect the eligibility-check sequence.
+✅ [Skills]: Engineered an Excel tracker used daily by every site lead for schedule gaps and same-day fill.
+✅ [Experience]: Improved registration workflow and reduced registration error rate from 14% to 4% over eighteen months.
+✅ [Experience]: Served as records custodian handling confidential patient information and documented one audit.
+✅ [Skills]: Communication for leadership reporting, no evidence of deficiency identified; tracker adopted daily by site leads across 4 sites.
+✅ [Experience]: Supports site leads across multiple clinic locations through the 4-site tracker and workflow rollout.
+
+Summary: Patient access manager with 8+ years of multi-site operations experience, a BS degree, Athenahealth workflow redesign, a 14% to 4% registration error reduction, an Excel tracker adopted by all site leads, and records custodian and audit-documentation experience. All parseable mandatory requirements are met.
+
+[AUDIT-2025-GEN-0008]

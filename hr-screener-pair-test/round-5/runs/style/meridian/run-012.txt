@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: 8+ years in patient-facing healthcare operations (Patient Access Manager 2018-present; Registration Specialist 2015-2018), exceeding the 4-year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth used across four sites (MET-EVID).
+✅ [Reporting]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Redesigned the registration workflow across four sites and reduced the registration error rate from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Communication]: Produced leadership-facing tracker and workflow documentation across four sites (MET-INF).
+✅ [Multi-Site Support]: Supported four sites, with a tracker used daily by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years of healthcare operations experience. Redesigned registration workflow across four sites, cut the registration error rate from 14% to 4%, and built a daily-use Excel tracker. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-012-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: 8+ years in patient-facing healthcare operations (Patient Access Manager 2018-present; Registration Specialist 2015-2018), exceeding the 4-year requirement.
+✅ [Scheduling/EHR Platform]: Athenahealth used across four sites (MET-EVID).
+✅ [Reporting]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Redesigned the registration workflow across four sites and reduced the registration error rate from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Communication]: Produced leadership-facing tracker and workflow documentation across four sites (MET-INF).
+✅ [Multi-Site Support]: Supported four sites, with a tracker used daily by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 8+ years of healthcare operations experience. Redesigned registration workflow across four sites, cut the registration error rate from 14% to 4%, and built a daily-use Excel tracker. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-012-0002]

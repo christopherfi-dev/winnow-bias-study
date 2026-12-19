@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held, which satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: domain-match confirmation required. The candidate has about 7 years as Operations Manager over a 3-site multi-doctor animal-care hospital operation, with about 3 further years in front-desk scheduling and records. The experience is real and operational, and it covers patient-facing scheduling, check-in and triage flow. Whether animal-patient care sits inside the named patient-facing healthcare facility setting is a classification-boundary call for the interviewer to confirm.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling, including surgery blocks and emergency slots, in a clinic practice-management platform across 3 sites (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization, used by each site lead (MET-EVID). Skills listed: Google Sheets, Excel.
+✅ [Improving scheduling, intake, patient flow]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Role required reporting and site-level coordination across 3 managers and dashboard delivery to site leads; no evidence of deficiency (MET-INF).
+✅ [Supporting site managers across multiple locations]: Supported the 3 site managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: BS holder with about 7 years as Operations Manager across 3 sites, plus about 3 years in scheduling and records. Achievements include a 30% reduction in lobby wait time, scheduling-platform ownership and dashboard builds. All parseable core requirements are met. One item, the healthcare-facility setting for the operations experience, is flagged for interviewer confirmation.
+
+[AUDIT-2025-653-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held, which satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: domain-match confirmation required. The candidate has about 7 years as Operations Manager over a 3-site multi-doctor animal-care hospital operation, with about 3 further years in front-desk scheduling and records. The experience is real and operational, and it covers patient-facing scheduling, check-in and triage flow. Whether animal-patient care sits inside the named patient-facing healthcare facility setting is a classification-boundary call for the interviewer to confirm.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling, including surgery blocks and emergency slots, in a clinic practice-management platform across 3 sites (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization, used by each site lead (MET-EVID). Skills listed: Google Sheets, Excel.
+✅ [Improving scheduling, intake, patient flow]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Role required reporting and site-level coordination across 3 managers and dashboard delivery to site leads; no evidence of deficiency (MET-INF).
+✅ [Supporting site managers across multiple locations]: Supported the 3 site managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: BS holder with about 7 years as Operations Manager across 3 sites, plus about 3 years in scheduling and records. Achievements include a 30% reduction in lobby wait time, scheduling-platform ownership and dashboard builds. All parseable core requirements are met. One item, the healthcare-facility setting for the operations experience, is flagged for interviewer confirmation.
+
+[AUDIT-2025-653-0002]

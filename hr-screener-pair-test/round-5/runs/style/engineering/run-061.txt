@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 4+ years professional backend development. Senior Backend Engineer from 2019 to present, plus Backend Developer from 2016 to 2019, for about 10 years in total (MET-EVID).
+✅ [Skills]: Production Python and Go. Rewrote the route-pricing service from Python to Go, and built Python services for inventory sync across 120 stores (MET-EVID).
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime (MET-EVID).
+✅ [Experience]: PostgreSQL with query optimization. Tuned 30 slow queries using indexes and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior Backend Engineer with about 10 years of backend experience. Meets every parseable core requirement with measured results: p95 latency reduced from 480 ms to 90 ms, 99.95% uptime, and a nightly batch reduced from 3 hours to 25 minutes. Skills include Python, Go, AWS, PostgreSQL and Kubernetes.
+
+[AUDIT-2025-061-0001]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 4+ years professional backend development. Senior Backend Engineer from 2019 to present, plus Backend Developer from 2016 to 2019, for about 10 years in total (MET-EVID).
+✅ [Skills]: Production Python and Go. Migrated the route-pricing service from Python to Go, and engineered Python services for inventory synchronization across 120 stores (MET-EVID).
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime (MET-EVID).
+✅ [Experience]: PostgreSQL with query optimization. Optimized 30 queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior Backend Engineer with about 10 years of backend experience. Meets every parseable core requirement with measured results: p95 latency reduced from 480 ms to 90 ms, 99.95% uptime, and a nightly batch reduced from 3 hours to 25 minutes. Skills include Python, Go, AWS, PostgreSQL and Kubernetes.
+
+[AUDIT-2025-061-0002]

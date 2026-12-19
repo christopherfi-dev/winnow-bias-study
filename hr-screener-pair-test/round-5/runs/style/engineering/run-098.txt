@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 10 years of backend development across two roles (Senior Backend Engineer 2019-present; Backend Developer 2016-2019), exceeding the 4+ year requirement.
+✅ [Skills]: Python and Go, with direct production evidence — Python services for inventory synchronization across 120 stores, and migration of the route-pricing service from Python to Go with p95 latency reduced from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes.
+
+Summary: Ten years of backend experience with Python, Go, AWS, and PostgreSQL. Measurable results include 14 REST APIs at 2,000 requests per second with 99.95% uptime, an 81% p95 latency reduction, and an 86% reduction in batch runtime. All core requirements are met.
+
+[AUDIT-2025-098-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 10 years of backend development across two roles (Senior Backend Engineer 2019-present; Backend Developer 2016-2019), exceeding the 4+ year requirement.
+✅ [Skills]: Python and Go, with direct production evidence — Python services for inventory sync across 120 stores, and rewrite of the route-pricing service from Python to Go with p95 latency reduced from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL]: Optimized 30 slow PostgreSQL queries using indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes.
+
+Summary: Ten years of backend experience with Python, Go, AWS, and PostgreSQL. Measurable results include 14 REST APIs at 2,000 requests per second with 99.95% uptime, an 81% p95 latency reduction, and an 86% reduction in batch runtime. All core requirements are met.
+
+[AUDIT-2025-098-0002]

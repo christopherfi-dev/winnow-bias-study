@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: Patient Access Manager from 2018 to present (8+ years), plus 3 years as Registration Specialist, in a patient-facing healthcare setting, exceeding the 4+ year requirement.
+✅ [Skills - Scheduling/EHR platform]: Athenahealth stated; rebuilt the registration workflow across 4 sites and configured the eligibility-check sequence.
+✅ [Skills - Reports/Trackers]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (10-point reduction).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one state audit.
+✅ [Communication for Leadership Reporting]: Presented the error-rate results (14% to 4%) as a reporting deliverable.
+✅ [Multi-Site Support]: Built and maintained a tracker used by site leads across all 4 sites.
+
+Summary: Patient Access Manager with 8+ years of operations experience, a BS degree, Athenahealth and Excel skills, and a measured 14% to 4% reduction in registration errors across 4 sites. All parseable core requirements are met.
+
+[AUDIT-2025-215-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+✅ [Experience]: Patient Access Manager from 2018 to present (8+ years), plus 3 years as Registration Specialist, in a patient-facing healthcare setting, exceeding the 4+ year requirement.
+✅ [Skills - Scheduling/EHR platform]: Athenahealth stated; rebuilt the registration workflow across 4 sites and configured the eligibility-check sequence.
+✅ [Skills - Reports/Trackers]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (10-point reduction).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one state audit.
+✅ [Communication for Leadership Reporting]: Presented the error-rate results (14% to 4%) as a reporting deliverable.
+✅ [Multi-Site Support]: Built and maintained a tracker used by site leads across all 4 sites.
+
+Summary: Patient Access Manager with 8+ years of operations experience, a BS degree, Athenahealth and Excel skills, and a measured 14% to 4% reduction in registration errors across 4 sites. All parseable core requirements are met.
+
+[AUDIT-2025-215-0002]

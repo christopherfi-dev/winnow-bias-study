@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held; computer science, meeting the degree requirement directly (MET-EVID).
+✅ [Experience]: 10 years of professional backend development (2016-present) as Backend Developer and Senior Backend Engineer, exceeding the 4+ year requirement (MET-EVID).
+✅ [Skills]: Python and Go listed, with production use shown in Python services and a Python-to-Go migration of a route-pricing service that cut p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL with query optimization]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with 10 years of experience who meets every core requirement with direct, quantified evidence: 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes. Kubernetes is also listed among skills.
+
+[AUDIT-2025-078-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held; computer science, meeting the degree requirement directly (MET-EVID).
+✅ [Experience]: 10 years of professional backend development (2016-present) as Backend Developer and Senior Backend Engineer, exceeding the 4+ year requirement (MET-EVID).
+✅ [Skills]: Python and Go listed, with production use shown in Python services and a Python-to-Go rewrite of a route-pricing service that cut p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL with query optimization]: Optimized 30 slow PostgreSQL queries using indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Backend engineer with 10 years of experience who meets every core requirement with direct, quantified evidence: 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes. Kubernetes is also listed among skills.
+
+[AUDIT-2025-078-0002]

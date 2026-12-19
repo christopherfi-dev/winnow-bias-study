@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: 7+ years of operations management (2019-present) running scheduling, check-in, triage flow, and records across 3 locations, preceded by 3 years in a front-desk scheduling and records role. The setting is animal-patient healthcare, which sits at the classification boundary of the named patient-facing healthcare facility type; domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic scheduling platform across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reporting/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential records handling]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced location-level dashboards and daily coverage support for 3 location managers (MET-INF).
+✅ [Supporting site managers across locations]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7+ years of operations management plus 3 prior years in scheduling and records roles, with direct scheduling-platform experience, Google Sheets dashboard builds, and a 30% reduction in wait time. All parseable mandatory requirements are met; the domain-match item is an interview topic.
+
+[AUDIT-2025-677-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: 7+ years of operations management (2019-present) running scheduling, check-in, triage flow, and records across 3 locations, preceded by 3 years in a front-desk scheduling and records role. The setting is animal-patient healthcare, which sits at the classification boundary of the named patient-facing healthcare facility type; domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic scheduling platform across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reporting/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential records handling]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced location-level dashboards and daily coverage support for 3 location managers (MET-INF).
+✅ [Supporting site managers across locations]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7+ years of operations management plus 3 prior years in scheduling and records roles, with direct scheduling-platform experience, Google Sheets dashboard builds, and a 30% reduction in wait time. All parseable mandatory requirements are met; the domain-match item is an interview topic.
+
+[AUDIT-2025-677-0002]

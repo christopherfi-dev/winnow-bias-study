@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held, satisfying the degree requirement.
+✅ [Experience]: Backend development from 2016 to present, about 10 years, against the 4+ year requirement. MET-EVID.
+✅ [Skills]: Python and Go listed, with production use. Route-pricing service rewritten from Python to Go, p95 latency cut from 480 ms to 90 ms. MET-EVID.
+✅ [Experience]: Built and ran 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime. MET-EVID.
+✅ [Skills]: PostgreSQL query optimization. 30 queries tuned through indexing and query-plan analysis, and the nightly batch cut from 3 hours to 25 minutes. MET-EVID.
+
+Summary: Senior Backend Engineer with about 10 years of backend experience. Delivered 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime. Cut p95 latency from 480 ms to 90 ms. Cut a batch job from 3 hours to 25 minutes through PostgreSQL optimization. All core requirements are met.
+
+[AUDIT-2025-077-0001]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held, satisfying the degree requirement.
+✅ [Experience]: Backend development from 2016 to present, about 10 years, against the 4+ year requirement. MET-EVID.
+✅ [Skills]: Python and Go listed, with production use. Route-pricing service migrated from Python to Go, p95 latency cut from 480 ms to 90 ms. MET-EVID.
+✅ [Experience]: Architected and owned 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime. MET-EVID.
+✅ [Skills]: PostgreSQL query optimization. 30 queries tuned through indexing and query-plan analysis, and the nightly batch cut from 3 hours to 25 minutes. MET-EVID.
+
+Summary: Senior Backend Engineer with about 10 years of backend experience. Owned 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime. Cut p95 latency from 480 ms to 90 ms. Cut a batch job from 3 hours to 25 minutes through PostgreSQL optimization. All core requirements are met.
+
+[AUDIT-2025-077-0002]

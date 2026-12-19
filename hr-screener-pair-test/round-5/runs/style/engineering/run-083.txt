@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement (MET-EVID).
+✅ [Experience]: 4+ years professional backend development. Backend roles held continuously from 2016 to present, roughly 10 years (MET-EVID).
+✅ [Skills]: Production Python and Go. Migrated the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS) sustaining 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL, query optimization]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of experience. Meets every core requirement with direct, quantified evidence: 14 REST APIs on AWS at 99.95% uptime, a Python-to-Go migration with p95 latency down from 480 ms to 90 ms, and PostgreSQL work that cut a batch from 3 hours to 25 minutes.
+
+[AUDIT-2025-083-0001]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement (MET-EVID).
+✅ [Experience]: 4+ years professional backend development. Backend roles held continuously from 2016 to present, roughly 10 years (MET-EVID).
+✅ [Skills]: Production Python and Go. Rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Built and ran 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL, query optimization]: Optimized 30 slow PostgreSQL queries using indexes and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of experience. Meets every core requirement with direct, quantified evidence: 14 REST APIs on AWS at 99.95% uptime, a Python-to-Go migration with p95 latency down from 480 ms to 90 ms, and PostgreSQL work that cut a batch from 3 hours to 25 minutes.
+
+[AUDIT-2025-083-0002]

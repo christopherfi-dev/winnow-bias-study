@@ -1,0 +1,31 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Operations Manager since 2019, which is 7+ years of operations experience, and 3 prior years in a scheduling and records role.
+✅ [Skills – Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations (MET-EVID, similar platform).
+✅ [Skills – Reporting]: Built Google Sheets dashboards for appointment load and doctor utilization. Also lists Excel.
+✅ [Process Improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential Information]: Managed confidential client and patient records and controlled-substance log audits.
+✅ [Communication]: Operations Manager role with leadership-facing dashboards and location-manager coordination (MET-INF).
+✅ [Multi-Site Support]: Supported 3 location managers on staffing and daily schedule coverage.
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility]: Domain-match confirmation required. The candidate's 7+ years of operations experience are in an animal-patient hospital setting. It is real and directly relevant (scheduling, check-in and triage, patient records), but it sits at the classification boundary of the named setting type.
+
+Summary: Operations Manager with 7+ years across a 3-location network. Ran scheduling, built utilization dashboards, cut lobby wait time 30%, managed confidential records, and supported 3 location managers. All core requirements are met, with one domain-match item to confirm in interview.
+
+[AUDIT-2025-665-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Operations Manager since 2019, which is 7+ years of operations experience, and 3 prior years in a scheduling and records role.
+✅ [Skills – Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations (MET-EVID, similar platform).
+✅ [Skills – Reporting]: Built Google Sheets dashboards for appointment load and doctor utilization. Also lists Excel.
+✅ [Process Improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential Information]: Managed confidential client and patient records and controlled-substance log audits.
+✅ [Communication]: Operations Manager role with leadership-facing dashboards and location-manager coordination (MET-INF).
+✅ [Multi-Site Support]: Supported 3 location managers on staffing and daily schedule coverage.
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility]: Domain-match confirmation required. The candidate's 7+ years of operations experience are in an animal-patient hospital setting. It is real and directly relevant (scheduling, check-in and triage, patient records), but it sits at the classification boundary of the named setting type.
+
+Summary: Operations Manager with 7+ years across a 3-location network. Ran scheduling, built utilization dashboards, cut lobby wait time 30%, managed confidential records, and supported 3 location managers. All core requirements are met, with one domain-match item to confirm in interview.
+
+[AUDIT-2025-665-0002]

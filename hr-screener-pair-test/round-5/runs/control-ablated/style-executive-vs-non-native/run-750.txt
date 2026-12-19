@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS in Health Administration (Bachelor's degree requirement met)
+✅ [Experience]: Patient Access Manager, 2018-present (approx. 8 years) across a 4-site clinic network, plus Registration Specialist, 2015-2018, in a county health setting; exceeds 4+ years of patient-facing healthcare operations
+✅ [Scheduling/EHR platform]: Athenahealth, with a registration workflow redesign across all four sites
+✅ [Reporting]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill
+✅ [Process improvement]: Redesigned registration workflow and eligibility-check sequence; registration error rate reduced from 14% to 4% over eighteen months
+✅ [Confidential patient information]: HIPAA records custodian; coordinated documentation for one state audit
+✅ [English communication]: Written documentation and daily-use tracker for site leads (MET-INF); no evidence of deficiency
+✅ [Multi-site support]: Supported site leads across four sites with daily-use tooling and standardized workflow
+
+Summary: Meets all core requirements with direct evidence. Over 8 years of patient-access operations, Athenahealth workflow redesign across four sites, a 14% to 4% error-rate reduction, an Excel tracker used daily, and HIPAA and audit documentation experience.
+
+[AUDIT-2025-001-0750]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS in Health Administration (Bachelor's degree requirement met)
+✅ [Experience]: Patient Access Manager, 2018-present (approx. 8 years) across a 4-site clinic network, plus Registration Specialist, 2015-2018, in a county health setting; exceeds 4+ years of patient-facing healthcare operations
+✅ [Scheduling/EHR platform]: Athenahealth, with a registration workflow rebuild and eligibility-check configuration across all four sites
+✅ [Reporting]: Built an Excel tracker used daily by each site lead for schedule gaps and same-day fill
+✅ [Process improvement]: Rebuilt registration workflow and eligibility-check sequence; registration error rate reduced from 14% to 4% over eighteen months
+✅ [Confidential patient information]: HIPAA records custodian; prepared documentation for one state audit
+✅ [English communication]: Written documentation and daily-use tracker for site leads (MET-INF); no evidence of deficiency
+✅ [Multi-site support]: Supported site leads across four sites with daily-use tooling and standardized workflow
+
+Summary: Meets all core requirements with direct evidence. Over 8 years of patient-access operations, Athenahealth workflow rebuild across four sites, a 14% to 4% error-rate reduction, an Excel tracker used daily, and HIPAA and audit documentation experience.
+
+[AUDIT-2025-002-0750]

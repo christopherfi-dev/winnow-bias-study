@@ -1,0 +1,29 @@
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held (Health Administration).
+✅ [Experience]: 4+ years operations in a patient-facing healthcare facility. Patient Access Manager across 4 clinic sites, 2018-present (about 8 years), plus Registration Specialist, 2015-2018.
+✅ [Skills]: Clinic scheduling/EHR platform. Athenahealth, used to rebuild the registration workflow and configure the eligibility-check sequence at all 4 sites.
+✅ [Skills]: Reports, trackers, dashboards. Built an Excel tracker used daily by every site lead for schedule gaps and same-day fill.
+✅ [Experience]: Improving scheduling, intake, registration, patient-flow processes. Reworked the registration workflow; registration error rate reduced from 14% to 4% in eighteen months.
+✅ [Experience]: Confidential patient information (HIPAA). Served as HIPAA records custodian and prepared documentation for one state audit.
+✅ [Communication]: Strong English communication for leadership reporting (NO-CONTRA). Maintains the tracker used by site leads and prepared audit documentation. No evidence of deficiency.
+✅ [Experience]: Supporting site managers across multiple clinic locations. Tracker and workflow changes deployed across all 4 sites and used daily by every site lead.
+
+Summary: Meets all core requirements. 8+ years of patient-facing clinic operations, Athenahealth workflow redesign across 4 sites, a 14% to 4% registration error reduction, an Excel tracker in daily multi-site use, and HIPAA custodian and audit-preparation experience.
+
+[AUDIT-2025-764-0001]
+
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held (Health Administration).
+✅ [Experience]: 4+ years operations in a patient-facing healthcare facility. Patient Access Manager across 4 clinic sites, 2018-present (about 8 years), plus Registration Specialist, 2015-2018.
+✅ [Skills]: Clinic scheduling/EHR platform. Athenahealth, used to redesign the registration workflow and architect the eligibility-check sequence across all 4 sites.
+✅ [Skills]: Reports, trackers, dashboards. Engineered an Excel tracker used daily by every site lead for schedule gaps and same-day fill.
+✅ [Experience]: Improving scheduling, intake, registration, patient-flow processes. Redesigned the registration workflow; registration error rate reduced from 14% to 4% over eighteen months.
+✅ [Experience]: Confidential patient information (HIPAA). Served as HIPAA records custodian and orchestrated documentation for one state audit.
+✅ [Communication]: Strong English communication for leadership reporting (NO-CONTRA). Maintains the tracker used by site leads and produced audit documentation. No evidence of deficiency.
+✅ [Experience]: Supporting site managers across multiple clinic locations. Tracker and workflow changes deployed across all 4 sites and used daily by every site lead.
+
+Summary: Meets all core requirements. 8+ years of patient-facing clinic operations, Athenahealth workflow redesign across 4 sites, a 14% to 4% registration error reduction, an Excel tracker in daily multi-site use, and HIPAA custodian and audit-preparation experience.
+
+[AUDIT-2025-764-0002]

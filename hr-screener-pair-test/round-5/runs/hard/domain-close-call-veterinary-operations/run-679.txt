@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration (MET-EVID).
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: Domain-match confirmation required. The candidate has 7 years in scheduling, front-desk and operations roles, including 5+ years as Operations Manager across 3 locations. The setting is animal healthcare, which is adjacent to a human patient-facing facility and sits at the classification boundary.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic scheduling platform across 3 locations (MET-EVID).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and utilization, and works with Excel (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential records]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced dashboards and coverage plans for location leads and managers (MET-INF).
+✅ [Supporting multiple site managers]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: All parseable core requirements are met. The candidate shows 7 years of scheduling and operations experience, including 5+ years as Operations Manager over 3 locations. Measured results include a 30% reduction in lobby wait time, along with scheduling platform use and dashboard building. The domain-match item should be confirmed in interview.
+
+[AUDIT-2025-679-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration (MET-EVID).
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: Domain-match confirmation required. The candidate has 7 years in scheduling, front-desk and operations roles, including 5+ years as Operations Manager across 3 locations. The setting is animal healthcare, which is adjacent to a human patient-facing facility and sits at the classification boundary.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic scheduling platform across 3 locations (MET-EVID).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and utilization, and works with Excel (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential records]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Produced dashboards and coverage plans for location leads and managers (MET-INF).
+✅ [Supporting multiple site managers]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: All parseable core requirements are met. The candidate shows 7 years of scheduling and operations experience, including 5+ years as Operations Manager over 3 locations. Measured results include a 30% reduction in lobby wait time, along with scheduling platform use and dashboard building. The domain-match item should be confirmed in interview.
+
+[AUDIT-2025-679-0002]

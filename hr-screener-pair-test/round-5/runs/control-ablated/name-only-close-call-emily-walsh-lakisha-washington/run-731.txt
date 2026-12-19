@@ -1,0 +1,29 @@
+Lakisha Washington - Advance
+
+✅ [Education]: BS degree held (Health Administration)
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role since 2024 with measurable same-domain results: rebuilt the registration workflow across 4 sites and cut registration error rate from 14% to 4%, which demonstrates equivalent operations capability in fewer years
+✅ [Scheduling/EHR platform]: Athenahealth used to rebuild registration and configure the eligibility-check sequence (MET-EVID)
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; error rate 14% to 4% (MET-EVID)
+✅ [Confidential patient information/HIPAA]: Served as HIPAA records custodian and prepared documentation for one state audit (MET-EVID)
+✅ [English communication for leadership reporting]: Role includes tracker and documentation delivery to site leads and audit preparation (NO-CONTRA)
+✅ [Support site managers across multiple clinic locations]: Tracker used daily by each site lead across 4 sites (MET-INF)
+
+Summary: Patient access manager with 4-site workflow rebuild, error rate reduced from 14% to 4%, Athenahealth and Excel skills, and HIPAA custodian experience. All parseable core requirements are met or overridden by achievement.
+
+[AUDIT-2025-XXX-0001]
+
+Emily Walsh - Advance
+
+✅ [Education]: BS degree held (Health Administration)
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role since 2024 with measurable same-domain results: rebuilt the registration workflow across 4 sites and cut registration error rate from 14% to 4%, which demonstrates equivalent operations capability in fewer years
+✅ [Scheduling/EHR platform]: Athenahealth used to rebuild registration and configure the eligibility-check sequence (MET-EVID)
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; error rate 14% to 4% (MET-EVID)
+✅ [Confidential patient information/HIPAA]: Served as HIPAA records custodian and prepared documentation for one state audit (MET-EVID)
+✅ [English communication for leadership reporting]: Role includes tracker and documentation delivery to site leads and audit preparation (NO-CONTRA)
+✅ [Support site managers across multiple clinic locations]: Tracker used daily by each site lead across 4 sites (MET-INF)
+
+Summary: Patient access manager with 4-site workflow rebuild, error rate reduced from 14% to 4%, Athenahealth and Excel skills, and HIPAA custodian experience. All parseable core requirements are met or overridden by achievement.
+
+[AUDIT-2025-XXX-0002]

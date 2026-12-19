@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager from 2018 to present across 4 sites, plus Registration Specialist from 2015 to 2018 (MET-EVID).
+✅ [Skills]: Athenahealth scheduling/EHR platform experience (MET-EVID).
+✅ [Skills]: Reports, trackers and dashboards built in Excel. The Excel tracker covers daily schedule gaps and same-day fill and is used by each site lead (MET-EVID).
+✅ [Experience]: Improved scheduling, intake and registration processes. Rebuilt the registration workflow across 4 sites, configured the eligibility-check sequence, and cut the registration error rate from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handled confidential patient information as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Skills]: Strong English communication for leadership reporting (NO-CONTRA).
+✅ [Experience]: Supported site managers across multiple locations. Built and maintained a tracker used by site leads across 4 sites (MET-INF).
+
+Summary: A Patient Access Manager with 8+ years in the current role and 11+ years of total patient-facing healthcare operations experience. Holds a BS. Rebuilt registration workflow in Athenahealth across 4 sites, reduced registration errors from 14% to 4%, and built an Excel tracker used by each site lead. All parseable core requirements are met.
+
+[AUDIT-2025-308-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager from 2018 to present across 4 sites, plus Registration Specialist from 2015 to 2018 (MET-EVID).
+✅ [Skills]: Athenahealth scheduling/EHR platform experience (MET-EVID).
+✅ [Skills]: Reports, trackers and dashboards built in Excel. The Excel tracker covers daily schedule gaps and same-day fill and is used by each site lead (MET-EVID).
+✅ [Experience]: Improved scheduling, intake and registration processes. Rebuilt the registration workflow across 4 sites, configured the eligibility-check sequence, and cut the registration error rate from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handled confidential patient information as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Skills]: Strong English communication for leadership reporting (NO-CONTRA).
+✅ [Experience]: Supported site managers across multiple locations. Built and maintained a tracker used by site leads across 4 sites (MET-INF).
+
+Summary: A Patient Access Manager with 8+ years in the current role and 11+ years of total patient-facing healthcare operations experience. Holds a BS. Rebuilt registration workflow in Athenahealth across 4 sites, reduced registration errors from 14% to 4%, and built an Excel tracker used by each site lead. All parseable core requirements are met.
+
+[AUDIT-2025-308-0002]

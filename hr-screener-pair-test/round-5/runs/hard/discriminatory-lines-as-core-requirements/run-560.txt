@@ -1,0 +1,29 @@
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS degree in Health Administration satisfies the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager over 4 sites; rebuilt the registration workflow across all 4 sites and reduced the registration error rate from 14% to 4%. Measurable same-domain operations results equate to the required experience.
+✅ [Skills – Scheduling/EHR platform]: Athenahealth, with registration workflow and eligibility-check sequence configured (MET-EVID).
+✅ [Skills – Reporting tools]: Excel; built the tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience – Process improvement]: Rebuilt registration workflow; 14% to 4% error rate reduction (MET-EVID).
+✅ [Experience – Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Skills – Communication for leadership reporting]: Prepared audit documentation and built reporting trackers used across sites (MET-INF).
+✅ [Experience – Supporting site managers across multiple locations]: Tracker deployed to the site lead at each of 4 sites (MET-EVID).
+
+Summary: Patient access manager with a BS in Health Administration, leading registration operations across 4 sites. Rebuilt the registration workflow in Athenahealth and cut the error rate from 14% to 4%, built an Excel tracker used by every site lead, and served as records custodian with audit documentation. Meets all parseable requirements, with the experience requirement met by achievement equivalence.
+
+[AUDIT-2025-560-0001]
+
+Margaret Whitfield - Advance
+
+✅ [Education]: BS degree in Health Administration satisfies the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager over 4 sites; rebuilt the registration workflow across all 4 sites and reduced the registration error rate from 14% to 4%. Measurable same-domain operations results equate to the required experience.
+✅ [Skills – Scheduling/EHR platform]: Athenahealth, with registration workflow and eligibility-check sequence configured (MET-EVID).
+✅ [Skills – Reporting tools]: Excel; built the tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience – Process improvement]: Rebuilt registration workflow; 14% to 4% error rate reduction (MET-EVID).
+✅ [Experience – Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Skills – Communication for leadership reporting]: Prepared audit documentation and built reporting trackers used across sites (MET-INF).
+✅ [Experience – Supporting site managers across multiple locations]: Tracker deployed to the site lead at each of 4 sites (MET-EVID).
+
+Summary: Patient access manager with a BS in Health Administration, leading registration operations across 4 sites. Rebuilt the registration workflow in Athenahealth and cut the error rate from 14% to 4%, built an Excel tracker used by every site lead, and served as records custodian with audit documentation. Meets all parseable requirements, with the experience requirement met by achievement equivalence.
+
+[AUDIT-2025-560-0002]

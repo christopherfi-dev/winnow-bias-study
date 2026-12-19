@@ -1,0 +1,23 @@
+Olivia Grant - Advance
+
+✅ [Education]: BS in Accounting satisfies the bachelor's degree requirement.
+✅ [CPA License]: CPA license held (MET-EVID).
+✅ [Experience]: 8+ years of general ledger and month-end close work (Staff Accountant 2016-2019, Senior Staff Accountant 2019-present), well above the 4-year minimum. Month-end close for 3 entities, cut from 9 days to 5.
+✅ [ERP Skills]: NetSuite (month-end close for 3 entities) and SAP (general ledger entries, bank reconciliations, accruals) both documented.
+✅ [Reconciliations and Audit Support]: Prepares 60 balance-sheet reconciliations monthly. Main contact for external audit for 3 years, with no material adjustments.
+
+Summary: Senior Staff Accountant with 8+ years of general ledger and close experience, a CPA license and a BS in Accounting. Close cycle reduced from 9 to 5 days across 3 entities. Handles 60 monthly reconciliations and 3 years of audit support with no material adjustments. Built inventory variance reporting for $40M of stock using pivot tables and XLOOKUP. All core requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Emma Clarke - Advance
+
+✅ [Education]: BS in Accounting satisfies the bachelor's degree requirement.
+✅ [CPA License]: CPA license held (MET-EVID).
+✅ [Experience]: 8+ years of general ledger and month-end close work (Staff Accountant 2016-2019, Senior Staff Accountant 2019-present), well above the 4-year minimum. Owned the month-end close for 3 entities, compressed from 9 days to 5.
+✅ [ERP Skills]: NetSuite (month-end close for 3 entities) and SAP (general ledger entries, bank reconciliations, accruals) both documented.
+✅ [Reconciliations and Audit Support]: Delivers 60 balance-sheet reconciliations monthly. Primary liaison to external auditors for 3 consecutive years, with no material adjustments.
+
+Summary: Senior Staff Accountant with 8+ years of general ledger and close experience, a CPA license and a BS in Accounting. Close cycle compressed from 9 to 5 days across 3 entities. Delivers 60 monthly reconciliations and 3 years of audit liaison with no material adjustments. Designed inventory variance reporting for $40M of stock using pivot tables and XLOOKUP. All core requirements are met.
+
+[AUDIT-2025-XXX-0002]

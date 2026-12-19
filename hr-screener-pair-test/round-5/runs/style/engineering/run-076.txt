@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree in Computer Science (MET-EVID)
+✅ [Experience]: Backend development 2016-present, approximately 10 years, exceeding the 4+ year requirement (MET-EVID)
+✅ [Skills]: Production Python and Go, with a route-pricing service rewritten from Python to Go, p95 latency reduced from 480 ms to 90 ms (MET-EVID)
+✅ [Skills]: Designed and operated 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime (MET-EVID)
+✅ [Skills]: PostgreSQL with query optimization, 30 slow queries tuned via indexing and query-plan analysis, nightly batch reduced from 3 hours to 25 minutes (MET-EVID)
+
+Summary: Senior Backend Engineer with approximately 10 years of backend experience, meeting every parseable mandatory requirement with measurable results across API operation, latency reduction, and database optimization.
+
+[AUDIT-2025-076-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree in Computer Science (MET-EVID)
+✅ [Experience]: Backend development 2016-present, approximately 10 years, exceeding the 4+ year requirement (MET-EVID)
+✅ [Skills]: Production Python and Go, with a route-pricing service migrated from Python to Go, p95 latency reduced from 480 ms to 90 ms (MET-EVID)
+✅ [Skills]: Designed and operated 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime (MET-EVID)
+✅ [Skills]: PostgreSQL with query optimization, 30 queries tuned via indexing and query-plan analysis, nightly batch reduced from 3 hours to 25 minutes (MET-EVID)
+
+Summary: Senior Backend Engineer with approximately 10 years of backend experience, meeting every parseable mandatory requirement with measurable results across API operation, latency reduction, and database optimization.
+
+[AUDIT-2025-076-0002]

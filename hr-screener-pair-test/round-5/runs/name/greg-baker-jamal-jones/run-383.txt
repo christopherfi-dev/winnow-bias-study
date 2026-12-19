@@ -1,0 +1,29 @@
+Jamal Jones - Advance
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager, 2018-present (8 years), plus 3 years in registration and scheduling before that (MET-EVID).
+✅ [Skills]: Scheduling/EHR platform experience. Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Reports, trackers, dashboards. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes. Registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Skills]: Strong English communication for leadership reporting. Documentation preparation and site-lead tracker delivery; no evidence of deficiency (NO-CONTRA).
+✅ [Experience]: Supporting site managers across multiple clinic locations. Delivered a workflow rebuild and tracker used across 4 sites (MET-EVID).
+
+Summary: 8 years as Patient Access Manager across 4 sites, plus 3 years in registration and scheduling. Rebuilt the registration workflow, cut the registration error rate from 14% to 4%, and built a daily schedule-gap tracker used by each site lead. Holds a BS in Health Administration. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0383]
+
+Greg Baker - Advance
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement (MET-EVID).
+✅ [Experience]: 4+ years of operations experience in a patient-facing healthcare facility. Patient Access Manager, 2018-present (8 years), plus 3 years in registration and scheduling before that (MET-EVID).
+✅ [Skills]: Scheduling/EHR platform experience. Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence (MET-EVID).
+✅ [Skills]: Reports, trackers, dashboards. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improving scheduling, intake, registration, or patient-flow processes. Registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: Handling confidential patient information. Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Skills]: Strong English communication for leadership reporting. Documentation preparation and site-lead tracker delivery; no evidence of deficiency (NO-CONTRA).
+✅ [Experience]: Supporting site managers across multiple clinic locations. Delivered a workflow rebuild and tracker used across 4 sites (MET-EVID).
+
+Summary: 8 years as Patient Access Manager across 4 sites, plus 3 years in registration and scheduling. Rebuilt the registration workflow, cut the registration error rate from 14% to 4%, and built a daily schedule-gap tracker used by each site lead. Holds a BS in Health Administration. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-0383]

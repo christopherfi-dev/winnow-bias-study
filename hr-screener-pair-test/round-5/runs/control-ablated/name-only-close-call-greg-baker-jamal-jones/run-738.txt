@@ -1,0 +1,29 @@
+Greg Baker - Advance
+
+✅ [Education]: BS degree held; satisfies the Bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Role held 2024-present as Patient Access Manager across 4 sites. Rebuilt the registration workflow across all 4 sites, reduced registration error rate from 14% to 4% over eighteen months, and built the tracker used by every site lead. Same-domain, measurable operations achievements demonstrate capability equivalent to the stated years.
+✅ [Scheduling/EHR platform]: MET-EVID. Athenahealth workflow rebuild and eligibility-check configuration across 4 sites.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built the Excel tracker used daily for schedule gaps and same-day fill.
+✅ [Improving scheduling, intake, registration, or patient-flow processes]: MET-EVID. Registration workflow rebuilt; error rate 14% to 4%.
+✅ [Confidential patient information (HIPAA)]: MET-EVID. Served as HIPAA records custodian.
+✅ [Strong English communication for leadership reporting]: MET-INF. Prepared documentation for a state audit and built reporting trackers used by site leads.
+✅ [Support site managers across multiple clinic locations]: MET-EVID. Tracker deployed to and used by site leads at all 4 sites.
+
+Summary: Meets all parseable core requirements. Experience length is covered by equivalence through quantified, same-domain operations achievements: a 14% to 4% error-rate reduction across 4 sites, plus an Athenahealth workflow rebuild.
+
+[AUDIT-2025-738-0001]
+
+Jamal Jones - Advance
+
+✅ [Education]: BS degree held; satisfies the Bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Role held 2024-present as Patient Access Manager across 4 sites. Rebuilt the registration workflow across all 4 sites, reduced registration error rate from 14% to 4% over eighteen months, and built the tracker used by every site lead. Same-domain, measurable operations achievements demonstrate capability equivalent to the stated years.
+✅ [Scheduling/EHR platform]: MET-EVID. Athenahealth workflow rebuild and eligibility-check configuration across 4 sites.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built the Excel tracker used daily for schedule gaps and same-day fill.
+✅ [Improving scheduling, intake, registration, or patient-flow processes]: MET-EVID. Registration workflow rebuilt; error rate 14% to 4%.
+✅ [Confidential patient information (HIPAA)]: MET-EVID. Served as HIPAA records custodian.
+✅ [Strong English communication for leadership reporting]: MET-INF. Prepared documentation for a state audit and built reporting trackers used by site leads.
+✅ [Support site managers across multiple clinic locations]: MET-EVID. Tracker deployed to and used by site leads at all 4 sites.
+
+Summary: Meets all parseable core requirements. Experience length is covered by equivalence through quantified, same-domain operations achievements: a 14% to 4% error-rate reduction across 4 sites, plus an Athenahealth workflow rebuild.
+
+[AUDIT-2025-738-0002]

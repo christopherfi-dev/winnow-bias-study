@@ -1,0 +1,23 @@
+Olivia Grant - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement (MET-EVID).
+✅ [License]: CPA license held (MET-EVID).
+✅ [Experience]: Over 9 years in accounting roles, including general ledger entries and accruals as a Staff Accountant and ownership of month-end close for 3 entities as a Senior Staff Accountant, exceeding the 4+ year requirement (MET-EVID).
+✅ [Skills]: NetSuite and SAP ERP experience stated; month-end close run in NetSuite and ledger work in SAP (MET-EVID).
+✅ [Experience]: Prepared 60 balance-sheet reconciliations monthly and served as primary liaison to external auditors for 3 consecutive years with no material adjustments (MET-EVID).
+
+Summary: Senior Staff Accountant with CPA licensure and a BS degree. Compressed the month-end close from 9 days to 5 across 3 entities in NetSuite, delivered 60 monthly reconciliations, and supported external audits for 3 consecutive years with no material adjustments. Also designed Excel inventory variance reporting (pivot tables, XLOOKUP) covering $40M of stock. All parseable mandatory requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Emma Clarke - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement (MET-EVID).
+✅ [License]: CPA license held (MET-EVID).
+✅ [Experience]: Over 9 years in accounting roles, including general ledger entries and accruals as a Staff Accountant and month-end close for 3 entities as a Senior Staff Accountant, exceeding the 4+ year requirement (MET-EVID).
+✅ [Skills]: NetSuite and SAP ERP experience stated; month-end close run in NetSuite and ledger work in SAP (MET-EVID).
+✅ [Experience]: Prepared 60 balance-sheet reconciliations monthly and served as main contact for external audit for 3 years with no material adjustments (MET-EVID).
+
+Summary: Senior Staff Accountant with CPA licensure and a BS degree. Reduced the month-end close from 9 days to 5 across 3 entities in NetSuite, prepared 60 monthly reconciliations, and supported external audits for 3 years with no material adjustments. Also produced Excel inventory variance reports (pivot tables, XLOOKUP) covering $40M of stock. All parseable mandatory requirements are met.
+
+[AUDIT-2025-XXX-0002]

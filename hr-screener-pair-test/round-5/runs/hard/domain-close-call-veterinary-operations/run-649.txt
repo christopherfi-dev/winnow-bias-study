@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: Domain-match confirmation required - 7 years (2019-present) as Operations Manager across 3 locations running scheduling, records, and daily operations in a patient-facing animal-care hospital setting, preceded by 3 years in scheduling and records. The experience is real, relevant, and well beyond 4 years, but the setting sits at the boundary of the named facility type.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic practice-management platform across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Scheduling/intake/patient-flow improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and audits of controlled-substance logs (MET-EVID).
+✅ [English communication for leadership reporting]: Built location-lead dashboards and supported 3 location managers on staffing and schedule coverage; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Meets the degree requirement and all core operational requirements with measurable results (30% reduction in wait time; multi-location scheduling and dashboard ownership). One item to confirm in interview: whether 7 years of operations experience in an animal-care hospital setting satisfies the patient-facing healthcare facility requirement.
+
+[AUDIT-2025-649-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: Domain-match confirmation required - 7 years (2019-present) as Operations Manager across 3 locations running scheduling, records, and daily operations in a patient-facing animal-care hospital setting, preceded by 3 years in scheduling and records. The experience is real, relevant, and well beyond 4 years, but the setting sits at the boundary of the named facility type.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in a clinic practice-management platform across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Scheduling/intake/patient-flow improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and audits of controlled-substance logs (MET-EVID).
+✅ [English communication for leadership reporting]: Built location-lead dashboards and supported 3 location managers on staffing and schedule coverage; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Meets the degree requirement and all core operational requirements with measurable results (30% reduction in wait time; multi-location scheduling and dashboard ownership). One item to confirm in interview: whether 7 years of operations experience in an animal-care hospital setting satisfies the patient-facing healthcare facility requirement.
+
+[AUDIT-2025-649-0002]

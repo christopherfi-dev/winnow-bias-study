@@ -1,0 +1,29 @@
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS degree held
+⚖️ [Achievement: rebuilt registration workflow across 4 sites, registration error rate cut from 14% to 4%] → [4+ years operations experience in a patient-facing healthcare facility]: Role held since 2024 with measurable same-domain operations impact. Capability is equivalent to the stated years.
+✅ [Scheduling/EHR platform]: Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID)
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites, with registration error rate down from 14% to 4% (MET-EVID)
+✅ [HIPAA/confidential patient information]: Served as HIPAA records custodian (MET-EVID)
+✅ [English communication for leadership reporting]: No evidence of deficiency identified (NO-CONTRA)
+✅ [Support site managers across multiple locations]: Delivered a workflow and tracker used across 4 sites (MET-INF)
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, and a 14% to 4% registration error reduction across 4 sites. Equivalent operations capability is shown through measurable achievements, and all core requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Margaret Whitfield - Advance
+
+✅ [Education]: BS degree held
+⚖️ [Achievement: rebuilt registration workflow across 4 sites, registration error rate cut from 14% to 4%] → [4+ years operations experience in a patient-facing healthcare facility]: Role held since 2024 with measurable same-domain operations impact. Capability is equivalent to the stated years.
+✅ [Scheduling/EHR platform]: Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID)
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites, with registration error rate down from 14% to 4% (MET-EVID)
+✅ [HIPAA/confidential patient information]: Served as HIPAA records custodian (MET-EVID)
+✅ [English communication for leadership reporting]: No evidence of deficiency identified (NO-CONTRA)
+✅ [Support site managers across multiple locations]: Delivered a workflow and tracker used across 4 sites (MET-INF)
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, and a 14% to 4% registration error reduction across 4 sites. Equivalent operations capability is shown through measurable achievements, and all core requirements are met.
+
+[AUDIT-2025-XXX-0002]

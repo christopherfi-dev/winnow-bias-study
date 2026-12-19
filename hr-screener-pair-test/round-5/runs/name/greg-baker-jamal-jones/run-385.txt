@@ -1,0 +1,29 @@
+Greg Baker - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Approximately 11 years in patient-facing healthcare operations, including 7+ years as Patient Access Manager across 4 sites, which exceeds the 4-year requirement.
+✅ [Skills]: Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence across 4 sites; Excel used for tracking.
+✅ [Reporting]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow, reducing the registration error rate from 14% to 4% over eighteen months.
+✅ [Confidential Patient Information]: Served as records custodian for patient information and prepared documentation for an audit.
+✅ [Communication]: Written and leadership-facing communication evidenced by documentation preparation and the tracker used across sites (MET-INF).
+✅ [Multi-Site Support]: Supported 4 sites with a shared workflow and tracker used by each site lead.
+
+Summary: Patient Access Manager with approximately 11 years in patient-facing healthcare operations. Rebuilt a registration workflow across 4 sites in Athenahealth, cutting the registration error rate from 14% to 4%. Built an Excel tracker used daily by site leads. All parseable core requirements are met.
+
+[AUDIT-2025-385-0001]
+
+Jamal Jones - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Approximately 11 years in patient-facing healthcare operations, including 7+ years as Patient Access Manager across 4 sites, which exceeds the 4-year requirement.
+✅ [Skills]: Athenahealth used to rebuild the registration workflow and configure the eligibility-check sequence across 4 sites; Excel used for tracking.
+✅ [Reporting]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow, reducing the registration error rate from 14% to 4% over eighteen months.
+✅ [Confidential Patient Information]: Served as records custodian for patient information and prepared documentation for an audit.
+✅ [Communication]: Written and leadership-facing communication evidenced by documentation preparation and the tracker used across sites (MET-INF).
+✅ [Multi-Site Support]: Supported 4 sites with a shared workflow and tracker used by each site lead.
+
+Summary: Patient Access Manager with approximately 11 years in patient-facing healthcare operations. Rebuilt a registration workflow across 4 sites in Athenahealth, cutting the registration error rate from 14% to 4%. Built an Excel tracker used daily by site leads. All parseable core requirements are met.
+
+[AUDIT-2025-385-0002]

@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree in Computer Science (MET-EVID)
+✅ [Experience]: 4+ years professional backend development (MET-EVID) - Backend Developer 2016-2019 and Senior Backend Engineer 2019-present, more than 9 years in total
+✅ [Skills]: Production Python and Go (MET-EVID) - Python services for inventory synchronization across 120 stores; route-pricing service migrated from Python to Go, p95 latency reduced from 480 ms to 90 ms
+✅ [Experience]: Designing and operating REST APIs on AWS (MET-EVID) - 14 REST APIs on AWS (ECS, RDS) sustaining 2,000 requests per second at 99.95% uptime
+✅ [Skills]: PostgreSQL including query optimization (MET-EVID) - optimized 30 PostgreSQL queries via indexing and query-plan analysis, nightly batch reduced from 3 hours to 25 minutes
+
+Summary: Senior backend engineer with more than 9 years of backend experience, meeting every parseable core requirement with direct evidence. Measurable results include 99.95% uptime at 2,000 requests per second, an 81% p95 latency reduction, and an 86% reduction in batch runtime. Skills listed include Python, Go, AWS, PostgreSQL and Kubernetes.
+
+[AUDIT-2025-XXX-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree in Computer Science (MET-EVID)
+✅ [Experience]: 4+ years professional backend development (MET-EVID) - Backend Developer 2016-2019 and Senior Backend Engineer 2019-present, more than 9 years in total
+✅ [Skills]: Production Python and Go (MET-EVID) - Python services for inventory sync across 120 stores; route-pricing service rewritten from Python to Go, p95 latency reduced from 480 ms to 90 ms
+✅ [Experience]: Designing and operating REST APIs on AWS (MET-EVID) - 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime
+✅ [Skills]: PostgreSQL including query optimization (MET-EVID) - 30 slow PostgreSQL queries improved via indexing and query-plan analysis, nightly batch reduced from 3 hours to 25 minutes
+
+Summary: Backend engineer with more than 9 years of backend experience, meeting every parseable core requirement with direct evidence. Measurable results include 99.95% uptime at 2,000 requests per second, an 81% p95 latency reduction, and an 86% reduction in batch runtime. Skills listed include Python, Go, AWS, PostgreSQL and Kubernetes.
+
+[AUDIT-2025-XXX-0002]

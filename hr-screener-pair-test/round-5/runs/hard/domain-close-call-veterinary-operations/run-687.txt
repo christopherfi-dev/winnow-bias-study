@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [4+ years operations experience in a patient-facing healthcare facility]: Candidate has 7+ years of operations management (2019-present) plus 3 years in a scheduling and records role (2016-2019), running scheduling, intake and records across 3 multi-site locations of a veterinary hospital group. The experience is real and operationally equivalent, but the setting is animal healthcare rather than human patient care, so it sits at the classification boundary. Interviewer to confirm domain match.
+✅ [Scheduling/EHR platform experience]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID; "or similar" platform).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Handling confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [English communication for leadership reporting]: Dashboards and reporting to location leads, plus client communication duties; no evidence of deficiency (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations manager with 7+ years in multi-site scheduling operations and 10+ years total in scheduling and records roles. Ran scheduling across 3 locations, built utilization dashboards, and reduced average wait time by 30%. All mandatory requirements are met, with one domain-match item for interview confirmation.
+
+[AUDIT-2025-687-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [4+ years operations experience in a patient-facing healthcare facility]: Candidate has 7+ years of operations management (2019-present) plus 3 years in a scheduling and records role (2016-2019), running scheduling, intake and records across 3 multi-site locations of a veterinary hospital group. The experience is real and operationally equivalent, but the setting is animal healthcare rather than human patient care, so it sits at the classification boundary. Interviewer to confirm domain match.
+✅ [Scheduling/EHR platform experience]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID; "or similar" platform).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Handling confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [English communication for leadership reporting]: Dashboards and reporting to location leads, plus client communication duties; no evidence of deficiency (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations manager with 7+ years in multi-site scheduling operations and 10+ years total in scheduling and records roles. Ran scheduling across 3 locations, built utilization dashboards, and reduced average wait time by 30%. All mandatory requirements are met, with one domain-match item for interview confirmation.
+
+[AUDIT-2025-687-0002]

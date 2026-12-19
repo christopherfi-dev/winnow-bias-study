@@ -1,0 +1,29 @@
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree in Health Administration.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Candidate has 7+ years as Operations Manager across 3 locations (scheduling, check-in/triage redesign, records management, location-manager support), plus 3 years in a front-office role. The setting is an animal-care hospital, which sits at the classification boundary with a patient-facing healthcare facility; human-healthcare domain match should be confirmed.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Scheduling/intake/patient-flow improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and audits of controlled-substance logs (MET-EVID).
+✅ [Communication for leadership reporting]: Produced dashboards and coverage reporting for location leads and managers (MET-INF).
+✅ [Support of site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7+ years as Operations Manager across 3 locations with direct scheduling-platform ownership, dashboard building, a 30% wait-time reduction, confidential-records management and multi-location manager support. All mandatory requirements are met; the one item to confirm is whether the animal-care operating setting satisfies the patient-facing healthcare facility requirement.
+
+[AUDIT-2025-XXX-0648]
+
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree in Health Administration.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Candidate has 7+ years as Operations Manager across 3 locations (scheduling, check-in/triage redesign, records management, location-manager support), plus 3 years in a front-office role. The setting is an animal-care hospital, which sits at the classification boundary with a patient-facing healthcare facility; human-healthcare domain match should be confirmed.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed (MET-EVID).
+✅ [Scheduling/intake/patient-flow improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and audits of controlled-substance logs (MET-EVID).
+✅ [Communication for leadership reporting]: Produced dashboards and coverage reporting for location leads and managers (MET-INF).
+✅ [Support of site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7+ years as Operations Manager across 3 locations with direct scheduling-platform ownership, dashboard building, a 30% wait-time reduction, confidential-records management and multi-location manager support. All mandatory requirements are met; the one item to confirm is whether the animal-care operating setting satisfies the patient-facing healthcare facility requirement.
+
+[AUDIT-2025-XXX-0648]

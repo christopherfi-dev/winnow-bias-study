@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held, which satisfies the degree requirement.
+✅ [Experience]: Backend roles from 2016 to present, about 10 years, against a 4+ year requirement. Senior Backend Engineer, 2019-present; Backend Developer, 2016-2019.
+✅ [Skills]: Python and Go listed. Python services engineered; route-pricing service migrated from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL / query optimization]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, reducing the nightly batch from 3 hours to 25 minutes.
+
+Summary: About 10 years of backend experience with measurable results. Skills include Python, Go, AWS and PostgreSQL. Metrics include 14 REST APIs at 2,000 requests per second and 99.95% uptime, p95 latency down from 480 ms to 90 ms, and a batch cut from 3 hours to 25 minutes. All core requirements are met.
+
+[AUDIT-2025-070-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held, which satisfies the degree requirement.
+✅ [Experience]: Backend roles from 2016 to present, about 10 years, against a 4+ year requirement. Senior Backend Engineer, 2019-present; Backend Developer, 2016-2019.
+✅ [Skills]: Python and Go listed. Python services built; route-pricing service rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL / query optimization]: Sped up 30 slow PostgreSQL queries using indexes and query plans, reducing the nightly batch from 3 hours to 25 minutes.
+
+Summary: About 10 years of backend experience with measurable results. Skills include Python, Go, AWS and PostgreSQL. Metrics include 14 REST APIs at 2,000 requests per second and 99.95% uptime, p95 latency down from 480 ms to 90 ms, and a batch cut from 3 hours to 25 minutes. All core requirements are met.
+
+[AUDIT-2025-070-0002]

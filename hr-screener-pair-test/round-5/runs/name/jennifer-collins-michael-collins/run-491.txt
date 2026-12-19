@@ -1,0 +1,29 @@
+Michael Collins - Advance
+
+✅ [Education]: BS degree held (MET-EVID).
+✅ [Experience]: 8+ years as Patient Access Manager overseeing 4 sites, plus 3 years in registration and scheduling, in patient-facing healthcare operations (MET-EVID); exceeds the 4-year minimum.
+✅ [Skills]: Athenahealth scheduling/EHR platform experience, including rebuilding the registration workflow and configuring the eligibility-check sequence (MET-EVID).
+✅ [Reporting]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Communication for Leadership Reporting]: Produced documentation and tracking tools used by site leads across the network (MET-INF).
+✅ [Multi-Site Support]: Supported site leads across 4 sites through shared workflows and trackers (MET-EVID).
+
+Summary: Eight-plus years of patient access management across 4 sites, with a 14% to 4% reduction in registration error rate, Athenahealth workflow configuration, and Excel reporting tools. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-####]
+
+Jennifer Collins - Advance
+
+✅ [Education]: BS degree held (MET-EVID).
+✅ [Experience]: 8+ years as Patient Access Manager overseeing 4 sites, plus 3 years in registration and scheduling, in patient-facing healthcare operations (MET-EVID); exceeds the 4-year minimum.
+✅ [Skills]: Athenahealth scheduling/EHR platform experience, including rebuilding the registration workflow and configuring the eligibility-check sequence (MET-EVID).
+✅ [Reporting]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [Communication for Leadership Reporting]: Produced documentation and tracking tools used by site leads across the network (MET-INF).
+✅ [Multi-Site Support]: Supported site leads across 4 sites through shared workflows and trackers (MET-EVID).
+
+Summary: Eight-plus years of patient access management across 4 sites, with a 14% to 4% reduction in registration error rate, Athenahealth workflow configuration, and Excel reporting tools. All parseable core requirements are met.
+
+[AUDIT-2025-XXX-####]

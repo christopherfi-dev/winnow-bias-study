@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS in Computer Science, satisfying the bachelor's degree requirement in computer science or a related field.
+✅ [Experience]: Backend engineering experience from 2016 to present, roughly 10 years (MET-EVID), which exceeds the 4+ year requirement.
+✅ [Skills]: Production Python and Go. Rewrote the route-pricing service from Python to Go and cut p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL]: Optimized 30 slow PostgreSQL queries using indexes and query-plan analysis, cutting a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of backend experience. Meets every core requirement with direct evidence: Python and Go in production, 14 REST APIs on AWS at 99.95% uptime, and PostgreSQL query optimization that reduced batch time from 3 hours to 25 minutes.
+
+[AUDIT-2025-085-0001]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS in Computer Science, satisfying the bachelor's degree requirement in computer science or a related field.
+✅ [Experience]: Backend engineering experience from 2016 to present, roughly 10 years (MET-EVID), which exceeds the 4+ year requirement.
+✅ [Skills]: Production Python and Go. Migrated the route-pricing service from Python to Go and cut p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS) sustaining 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, compressing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of backend experience. Meets every core requirement with direct evidence: Python and Go in production, 14 REST APIs on AWS at 99.95% uptime, and PostgreSQL query optimization that reduced batch time from 3 hours to 25 minutes.
+
+[AUDIT-2025-085-0002]

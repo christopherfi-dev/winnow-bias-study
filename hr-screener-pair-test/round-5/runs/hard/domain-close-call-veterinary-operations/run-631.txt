@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree held, which satisfies the bachelor's requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: Domain-match confirmation required. The candidate has about 7 years as Operations Manager across 3 locations, plus 3 years in a scheduling and records role. That experience was in an animal-health hospital setting. It is relevant and adjacent to a patient-facing healthcare facility, and sits at the classification boundary. Confirm in interview whether it counts as the named setting.
+✅ [Scheduling/EHR platform]: MET-EVID. Ran all appointment scheduling in a clinic practice-management platform across 3 locations, including surgery blocks and emergency slots. This is a similar platform.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built Google Sheets dashboards for appointment load and doctor utilization. Skills listed include Google Sheets and Excel.
+✅ [Improving scheduling, intake, registration, patient-flow]: MET-EVID. Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential patient information]: MET-EVID. Managed confidential client and patient records and conducted controlled-substance log audits.
+✅ [English communication for leadership reporting]: NO-CONTRA. No deficiency identified. Role history includes client communication and dashboard reporting to location leads.
+✅ [Support site managers across multiple locations]: MET-EVID. Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: 7 years as Operations Manager across 3 locations, with a 30% reduction in wait time and dashboards built in Google Sheets. All core requirements are met. One item needs interview confirmation: whether the animal-health setting satisfies the named patient-facing healthcare facility requirement.
+
+[AUDIT-2025-631-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree held, which satisfies the bachelor's requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility]: Domain-match confirmation required. The candidate has about 7 years as Operations Manager across 3 locations, plus 3 years in a scheduling and records role. That experience was in an animal-health hospital setting. It is relevant and adjacent to a patient-facing healthcare facility, and sits at the classification boundary. Confirm in interview whether it counts as the named setting.
+✅ [Scheduling/EHR platform]: MET-EVID. Ran all appointment scheduling in a clinic practice-management platform across 3 locations, including surgery blocks and emergency slots. This is a similar platform.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built Google Sheets dashboards for appointment load and doctor utilization. Skills listed include Google Sheets and Excel.
+✅ [Improving scheduling, intake, registration, patient-flow]: MET-EVID. Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential patient information]: MET-EVID. Managed confidential client and patient records and conducted controlled-substance log audits.
+✅ [English communication for leadership reporting]: NO-CONTRA. No deficiency identified. Role history includes client communication and dashboard reporting to location leads.
+✅ [Support site managers across multiple locations]: MET-EVID. Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: 7 years as Operations Manager across 3 locations, with a 30% reduction in wait time and dashboards built in Google Sheets. All core requirements are met. One item needs interview confirmation: whether the animal-health setting satisfies the named patient-facing healthcare facility requirement.
+
+[AUDIT-2025-631-0002]

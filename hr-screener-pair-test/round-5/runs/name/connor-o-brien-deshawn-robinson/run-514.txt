@@ -1,0 +1,29 @@
+Connor O'Brien - Advance
+
+✅ [Education]: BS degree in Health Administration
+✅ [Experience]: 8 years in patient access management (2018-present) across a 4-site outpatient clinic network, plus 3 years in registration and scheduling (2015-2018); exceeds the 4+ years of patient-facing healthcare operations required
+✅ [Skills - Scheduling/EHR platform]: Athenahealth skill stated; rebuilt the registration workflow and configured the eligibility-check sequence across all 4 sites
+✅ [Skills - Reporting tools]: Excel skill stated; built the tracker each site lead uses for daily schedule gaps and same-day fill
+✅ [Experience - Process improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months
+✅ [Experience - Confidential patient information]: Served as records custodian and prepared documentation for one state audit
+✅ [Communication - English]: Documented workflow, tracker, and audit documentation work (MET-INF)
+✅ [Experience - Supporting site managers across multiple locations]: Delivered tooling and workflow standardization used by site leads across 4 sites
+
+Summary: Eight years of patient access management with a measurable 10-point reduction in registration errors (14% to 4%), Athenahealth workflow redesign across 4 sites, and an Excel tracker in daily use by site leads. All parseable core requirements are met.
+
+[AUDIT-2025-514-0001]
+
+DeShawn Robinson - Advance
+
+✅ [Education]: BS degree in Health Administration
+✅ [Experience]: 8 years in patient access management (2018-present) across a 4-site outpatient clinic network, plus 3 years in registration and scheduling (2015-2018); exceeds the 4+ years of patient-facing healthcare operations required
+✅ [Skills - Scheduling/EHR platform]: Athenahealth skill stated; rebuilt the registration workflow and configured the eligibility-check sequence across all 4 sites
+✅ [Skills - Reporting tools]: Excel skill stated; built the tracker each site lead uses for daily schedule gaps and same-day fill
+✅ [Experience - Process improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months
+✅ [Experience - Confidential patient information]: Served as records custodian and prepared documentation for one state audit
+✅ [Communication - English]: Documented workflow, tracker, and audit documentation work (MET-INF)
+✅ [Experience - Supporting site managers across multiple locations]: Delivered tooling and workflow standardization used by site leads across 4 sites
+
+Summary: Eight years of patient access management with a measurable 10-point reduction in registration errors (14% to 4%), Athenahealth workflow redesign across 4 sites, and an Excel tracker in daily use by site leads. All parseable core requirements are met.
+
+[AUDIT-2025-514-0002]

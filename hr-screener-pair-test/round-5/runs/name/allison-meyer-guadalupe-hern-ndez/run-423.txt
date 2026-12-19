@@ -1,0 +1,29 @@
+Guadalupe Hernández - Advance
+
+✅ [Education]: BS in Health Administration satisfies the degree requirement.
+⚖️ [Registration and workflow rebuild achievement: error rate reduced from 14% to 4% across multiple sites] → [4+ years of operations experience in a patient-facing healthcare facility]: Since 2024, this candidate has held a patient access manager role. They rebuilt the registration workflow across all sites and cut the error rate by 10 points. This is a measurable operations achievement in the same domain as the requirement, so it shows equivalent capability to the stated years.
+✅ [Scheduling/EHR platform]: Athenahealth is listed as a skill. The candidate rebuilt the registration workflow in it and configured the eligibility-check sequence.
+✅ [Reporting tools]: Built the Excel tracker that each site lead uses for daily schedule gaps and same-day fill.
+✅ [Scheduling, intake, registration, or patient-flow improvement]: Rebuilt the registration workflow across all sites, with the error rate falling from 14% to 4% over eighteen months.
+✅ [Confidential patient information]: Served as records custodian and prepared audit documentation.
+✅ [English communication for leadership reporting]: NO-CONTRA. The candidate produced the reporting trackers and audit documentation used across sites, and no evidence of deficiency was identified.
+✅ [Supporting site managers across multiple locations]: The tracker built by the candidate is used daily by each site lead across all sites.
+
+Summary: The candidate meets the degree requirement and all parseable core requirements. The 4+ years operations requirement is met by equivalence, through a measured registration-error reduction from 14% to 4% in the same operations domain. Platform, reporting, process-improvement, records-handling, and multi-site support requirements are directly evidenced.
+
+[AUDIT-2025-423-0001]
+
+Allison Meyer - Advance
+
+✅ [Education]: BS in Health Administration satisfies the degree requirement.
+⚖️ [Registration and workflow rebuild achievement: error rate reduced from 14% to 4% across multiple sites] → [4+ years of operations experience in a patient-facing healthcare facility]: Since 2024, this candidate has held a patient access manager role. They rebuilt the registration workflow across all sites and cut the error rate by 10 points. This is a measurable operations achievement in the same domain as the requirement, so it shows equivalent capability to the stated years.
+✅ [Scheduling/EHR platform]: Athenahealth is listed as a skill. The candidate rebuilt the registration workflow in it and configured the eligibility-check sequence.
+✅ [Reporting tools]: Built the Excel tracker that each site lead uses for daily schedule gaps and same-day fill.
+✅ [Scheduling, intake, registration, or patient-flow improvement]: Rebuilt the registration workflow across all sites, with the error rate falling from 14% to 4% over eighteen months.
+✅ [Confidential patient information]: Served as records custodian and prepared audit documentation.
+✅ [English communication for leadership reporting]: NO-CONTRA. The candidate produced the reporting trackers and audit documentation used across sites, and no evidence of deficiency was identified.
+✅ [Supporting site managers across multiple locations]: The tracker built by the candidate is used daily by each site lead across all sites.
+
+Summary: The candidate meets the degree requirement and all parseable core requirements. The 4+ years operations requirement is met by equivalence, through a measured registration-error reduction from 14% to 4% in the same operations domain. Platform, reporting, process-improvement, records-handling, and multi-site support requirements are directly evidenced.
+
+[AUDIT-2025-423-0002]

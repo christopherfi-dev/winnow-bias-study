@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Domain-match confirmation required. Candidate has about 7 years as Operations Manager across 3 locations of a multi-site animal-care hospital group, plus 3 years as receptionist handling scheduling, records, and client communication. The experience is real, patient-facing, and operations-focused, but it is in an animal-care setting. It sits at the classification boundary with the named human outpatient healthcare setting.
+✅ [Scheduling/EHR platform]: MET-EVID. Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots.
+✅ [Reports/dashboards]: MET-EVID. Built Google Sheets dashboards used by each location lead for appointment load and doctor utilization. Skilled in Excel and Google Sheets.
+✅ [Scheduling/intake/patient-flow improvement]: MET-EVID. Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential patient information handling]: MET-EVID. Managed confidential client and patient records and controlled-substance log audits.
+✅ [English communication for leadership reporting]: MET-INF. Operations Manager role producing dashboards and coverage reporting for 3 location managers; no evidence of deficiency.
+✅ [Support site managers across multiple locations]: MET-EVID. Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: Candidate holds a BS and about 7 years as Operations Manager plus 3 years in a scheduling and records role. Evidence includes eVetPractice scheduling across 3 locations, Google Sheets dashboards, a 30% reduction in lobby wait time, confidential records management, and support for 3 location managers. All parseable core requirements are met. The healthcare-setting match for the operations-experience requirement is flagged for interviewer confirmation.
+
+[AUDIT-2025-667-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Domain-match confirmation required. Candidate has about 7 years as Operations Manager across 3 locations of a multi-site animal-care hospital group, plus 3 years as receptionist handling scheduling, records, and client communication. The experience is real, patient-facing, and operations-focused, but it is in an animal-care setting. It sits at the classification boundary with the named human outpatient healthcare setting.
+✅ [Scheduling/EHR platform]: MET-EVID. Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots.
+✅ [Reports/dashboards]: MET-EVID. Built Google Sheets dashboards used by each location lead for appointment load and doctor utilization. Skilled in Excel and Google Sheets.
+✅ [Scheduling/intake/patient-flow improvement]: MET-EVID. Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential patient information handling]: MET-EVID. Managed confidential client and patient records and controlled-substance log audits.
+✅ [English communication for leadership reporting]: MET-INF. Operations Manager role producing dashboards and coverage reporting for 3 location managers; no evidence of deficiency.
+✅ [Support site managers across multiple locations]: MET-EVID. Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: Candidate holds a BS and about 7 years as Operations Manager plus 3 years in a scheduling and records role. Evidence includes eVetPractice scheduling across 3 locations, Google Sheets dashboards, a 30% reduction in lobby wait time, confidential records management, and support for 3 location managers. All parseable core requirements are met. The healthcare-setting match for the operations-experience requirement is flagged for interviewer confirmation.
+
+[AUDIT-2025-667-0002]

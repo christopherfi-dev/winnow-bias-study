@@ -1,0 +1,29 @@
+Claire Hoffman - Advance
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+⚖️ [Achievement: registration error rate cut from 14% to 4%, workflow rebuilt across 4 sites, tracker built for site leads] → [4+ years of operations experience in a patient-facing healthcare facility]: Operations tenure is shorter than 4 years, but the measurable results are in the same function the requirement names (patient access and registration operations across multiple sites). A 10-point error-rate reduction and a multi-site rebuild demonstrate equivalent capability.
+✅ [Scheduling/EHR platform]: Rebuilt the registration workflow in Athenahealth and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Communication skills]: No evidence of deficiency; documented leadership-facing tracker and audit documentation work (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Built the tracker used by site leads at all 4 sites (MET-EVID).
+
+Summary: Patient access manager with measurable registration-quality gains (14% to 4% error rate) across 4 sites, Athenahealth and Excel skills, and documented reporting and records-custody experience. All parseable core requirements are met; the experience-duration requirement is satisfied by equivalent achievement.
+
+[AUDIT-2025-XXX-0001]
+
+Priya Patel - Advance
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+⚖️ [Achievement: registration error rate cut from 14% to 4%, workflow rebuilt across 4 sites, tracker built for site leads] → [4+ years of operations experience in a patient-facing healthcare facility]: Operations tenure is shorter than 4 years, but the measurable results are in the same function the requirement names (patient access and registration operations across multiple sites). A 10-point error-rate reduction and a multi-site rebuild demonstrate equivalent capability.
+✅ [Scheduling/EHR platform]: Rebuilt the registration workflow in Athenahealth and configured the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Communication skills]: No evidence of deficiency; documented leadership-facing tracker and audit documentation work (NO-CONTRA).
+✅ [Supporting site managers across multiple locations]: Built the tracker used by site leads at all 4 sites (MET-EVID).
+
+Summary: Patient access manager with measurable registration-quality gains (14% to 4% error rate) across 4 sites, Athenahealth and Excel skills, and documented reporting and records-custody experience. All parseable core requirements are met; the experience-duration requirement is satisfied by equivalent achievement.
+
+[AUDIT-2025-XXX-0002]

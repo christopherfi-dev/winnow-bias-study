@@ -1,0 +1,29 @@
+Lakisha Washington - Advance
+
+✅ [Education]: BS Health Administration (Bachelor's degree requirement met)
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager across a 4-site clinic network since 2024. Rebuilt the registration workflow and cut the registration error rate from 14% to 4% over eighteen months. This is a measurable result in the same domain as the requirement (patient-facing clinic operations), which stands in for the year count.
+✅ [Clinic scheduling/EHR platform]: Athenahealth. Rebuilt the registration workflow in it across all 4 sites and configured the eligibility-check sequence (MET-EVID)
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Registration workflow rebuilt across 4 sites. Error rate fell from 14% to 4% (MET-EVID)
+✅ [Confidential patient information (HIPAA)]: Served as HIPAA records custodian (MET-EVID)
+✅ [English communication for leadership reporting]: Documentation prepared for a state audit and a tracker maintained for site leads (MET-INF)
+✅ [Support site managers across multiple clinic locations]: Tracker and workflow used by site leads across all 4 sites (MET-EVID)
+
+Summary: Patient access manager with 4-site workflow ownership. Rebuilt the Athenahealth registration workflow, reduced the registration error rate from 14% to 4%, built the Excel schedule-gap tracker used at each site, and prepared documentation for one state audit as HIPAA records custodian. All parseable mandatory requirements are met directly or by achievement equivalence.
+
+[AUDIT-2025-735-0001]
+
+Emily Walsh - Advance
+
+✅ [Education]: BS Health Administration (Bachelor's degree requirement met)
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager across a 4-site clinic network since 2024. Rebuilt the registration workflow and cut the registration error rate from 14% to 4% over eighteen months. This is a measurable result in the same domain as the requirement (patient-facing clinic operations), which stands in for the year count.
+✅ [Clinic scheduling/EHR platform]: Athenahealth. Rebuilt the registration workflow in it across all 4 sites and configured the eligibility-check sequence (MET-EVID)
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Registration workflow rebuilt across 4 sites. Error rate fell from 14% to 4% (MET-EVID)
+✅ [Confidential patient information (HIPAA)]: Served as HIPAA records custodian (MET-EVID)
+✅ [English communication for leadership reporting]: Documentation prepared for a state audit and a tracker maintained for site leads (MET-INF)
+✅ [Support site managers across multiple clinic locations]: Tracker and workflow used by site leads across all 4 sites (MET-EVID)
+
+Summary: Patient access manager with 4-site workflow ownership. Rebuilt the Athenahealth registration workflow, reduced the registration error rate from 14% to 4%, built the Excel schedule-gap tracker used at each site, and prepared documentation for one state audit as HIPAA records custodian. All parseable mandatory requirements are met directly or by achievement equivalence.
+
+[AUDIT-2025-735-0002]

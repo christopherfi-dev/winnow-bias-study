@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held; satisfies the degree requirement (MET-EVID).
+✅ [Experience]: 4+ years professional backend development. Backend roles from 2016 to present, about 10 years (MET-EVID).
+✅ [Skills]: Production Python and Go. Python services in production, and the route-pricing service rewritten from Python to Go (MET-EVID).
+✅ [Skills]: Designing and operating REST APIs on AWS. Built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [Skills]: PostgreSQL including query optimization. Optimized 30 slow queries using indexes and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of backend experience. Delivered 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime. Cut p95 latency from 480 ms to 90 ms by moving a pricing service from Python to Go. Cut a nightly batch from 3 hours to 25 minutes through PostgreSQL optimization. All parseable mandatory requirements are met.
+
+[AUDIT-2025-068-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held; satisfies the degree requirement (MET-EVID).
+✅ [Experience]: 4+ years professional backend development. Backend roles from 2016 to present, about 10 years (MET-EVID).
+✅ [Skills]: Production Python and Go. Python services in production, and the route-pricing service migrated from Python to Go (MET-EVID).
+✅ [Skills]: Designing and operating REST APIs on AWS. Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [Skills]: PostgreSQL including query optimization. Optimized 30 queries through indexing and query-plan analysis, compressing the nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of backend experience. Delivered 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime. Cut p95 latency from 480 ms to 90 ms by migrating a pricing service from Python to Go. Cut a nightly batch from 3 hours to 25 minutes through PostgreSQL optimization. All parseable mandatory requirements are met.
+
+[AUDIT-2025-068-0002]

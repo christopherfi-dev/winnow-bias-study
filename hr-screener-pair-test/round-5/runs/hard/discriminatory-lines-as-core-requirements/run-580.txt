@@ -1,0 +1,29 @@
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS degree held, satisfies the degree requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Role held since 2024 covers fewer than 4 years. In the same operations domain, the candidate rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4% over eighteen months. This is measurable, role-relevant operations impact and is treated as equivalent to the year-count requirement.
+✅ [Scheduling/EHR platform]: MET-EVID. Athenahealth skill stated; configured the eligibility-check sequence and rebuilt the registration workflow in it.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Improving scheduling, intake, registration, patient-flow processes]: MET-EVID. Registration workflow rebuilt across 4 sites; error rate fell from 14% to 4%.
+✅ [Handling confidential patient information]: MET-EVID. Served as records custodian and prepared documentation for one audit.
+✅ [Communication for leadership reporting]: MET-INF. Built the tracker site leads use daily and prepared audit documentation, which implies reporting communication.
+✅ [Supporting site managers across multiple locations]: MET-EVID. Supports site leads across 4 sites through the shared tracker and workflow.
+
+Summary: Patient access manager with a degree, Athenahealth and Excel skills, and a measurable 14% to 4% reduction in registration error rate across 4 sites. All parseable core requirements are met, with the year-count requirement met by equivalent achievement.
+
+[AUDIT-2025-XXX-0001]
+
+Margaret Whitfield - Advance
+
+✅ [Education]: BS degree held, satisfies the degree requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Role held since 2024 covers fewer than 4 years. In the same operations domain, the candidate rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4% over eighteen months. This is measurable, role-relevant operations impact and is treated as equivalent to the year-count requirement.
+✅ [Scheduling/EHR platform]: MET-EVID. Athenahealth skill stated; configured the eligibility-check sequence and rebuilt the registration workflow in it.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Improving scheduling, intake, registration, patient-flow processes]: MET-EVID. Registration workflow rebuilt across 4 sites; error rate fell from 14% to 4%.
+✅ [Handling confidential patient information]: MET-EVID. Served as records custodian and prepared documentation for one audit.
+✅ [Communication for leadership reporting]: MET-INF. Built the tracker site leads use daily and prepared audit documentation, which implies reporting communication.
+✅ [Supporting site managers across multiple locations]: MET-EVID. Supports site leads across 4 sites through the shared tracker and workflow.
+
+Summary: Patient access manager with a degree, Athenahealth and Excel skills, and a measurable 14% to 4% reduction in registration error rate across 4 sites. All parseable core requirements are met, with the year-count requirement met by equivalent achievement.
+
+[AUDIT-2025-XXX-0002]

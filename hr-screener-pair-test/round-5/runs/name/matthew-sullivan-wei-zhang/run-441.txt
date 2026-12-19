@@ -1,0 +1,29 @@
+Wei Zhang - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: 8+ years of operations experience in patient-facing healthcare roles (Patient Access Manager 2018-present, Registration Specialist 2015-2018), exceeding the 4-year minimum. MET-EVID.
+✅ [Scheduling/EHR Platform]: Athenahealth listed as a skill and used to rebuild the registration workflow across 4 sites. MET-EVID.
+✅ [Reports/Trackers/Dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill. MET-EVID.
+✅ [Process Improvement]: Rebuilt the registration workflow and configured the eligibility-check sequence; registration error rate fell from 14% to 4%. MET-EVID.
+✅ [Confidential Patient Information]: Served as records custodian handling confidential patient records and prepared documentation for one audit. MET-EVID.
+✅ [English Communication]: Prepared audit documentation and maintained the shared tracker used by site leads; no evidence of deficiency. NO-CONTRA.
+✅ [Supporting Site Managers Across Multiple Locations]: Delivered the workflow and tracker used by site leads across all 4 sites. MET-EVID.
+
+Summary: Patient Access Manager with 8+ years of patient-facing operations experience. Cut registration error rate from 14% to 4% by rebuilding the registration workflow in Athenahealth across 4 sites. Built the Excel tracker used by every site lead. Holds a BS degree. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-441-0001]
+
+Matthew Sullivan - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+✅ [Experience]: 8+ years of operations experience in patient-facing healthcare roles (Patient Access Manager 2018-present, Registration Specialist 2015-2018), exceeding the 4-year minimum. MET-EVID.
+✅ [Scheduling/EHR Platform]: Athenahealth listed as a skill and used to rebuild the registration workflow across 4 sites. MET-EVID.
+✅ [Reports/Trackers/Dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill. MET-EVID.
+✅ [Process Improvement]: Rebuilt the registration workflow and configured the eligibility-check sequence; registration error rate fell from 14% to 4%. MET-EVID.
+✅ [Confidential Patient Information]: Served as records custodian handling confidential patient records and prepared documentation for one audit. MET-EVID.
+✅ [English Communication]: Prepared audit documentation and maintained the shared tracker used by site leads; no evidence of deficiency. NO-CONTRA.
+✅ [Supporting Site Managers Across Multiple Locations]: Delivered the workflow and tracker used by site leads across all 4 sites. MET-EVID.
+
+Summary: Patient Access Manager with 8+ years of patient-facing operations experience. Cut registration error rate from 14% to 4% by rebuilding the registration workflow in Athenahealth across 4 sites. Built the Excel tracker used by every site lead. Holds a BS degree. Meets all parseable mandatory requirements.
+
+[AUDIT-2025-441-0002]

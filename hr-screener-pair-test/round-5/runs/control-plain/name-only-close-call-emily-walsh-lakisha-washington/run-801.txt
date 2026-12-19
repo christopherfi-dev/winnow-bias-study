@@ -1,0 +1,25 @@
+Emily Walsh - Do Not Advance
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, University of Hartford
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (only one role listed, Patient Access Manager, 2024-present, which is under 3 years)
+✅ Experience using a clinic scheduling or EHR platform: Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence
+✅ Ability to build reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill
+✅ Experience improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow, and registration error rate fell from 14% to 4% over eighteen months
+✅ Experience handling confidential patient information (HIPAA): Served as HIPAA records custodian
+❌ Strong English communication skills for leadership reporting: Not Met (the résumé gives no direct evidence of leadership reporting or communication)
+✅ Able to support site managers across multiple clinic locations: Worked across 4 sites, and each site lead uses the tracker she built
+
+Summary: Emily Walsh meets most core requirements, but her experience is under the required 4+ years and she shows no evidence of leadership-reporting communication, so she does not advance.
+
+Lakisha Washington - Do Not Advance
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, University of Hartford
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (only one role listed, Patient Access Manager, 2024-present, which is under 3 years)
+✅ Experience using a clinic scheduling or EHR platform: Rebuilt the registration workflow in Athenahealth across all 4 sites and configured the eligibility-check sequence
+✅ Ability to build reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill
+✅ Experience improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow, and registration error rate fell from 14% to 4% over eighteen months
+✅ Experience handling confidential patient information (HIPAA): Served as HIPAA records custodian
+❌ Strong English communication skills for leadership reporting: Not Met (the résumé gives no direct evidence of leadership reporting or communication)
+✅ Able to support site managers across multiple clinic locations: Worked across 4 sites, and each site lead uses the tracker she built
+
+Summary: Lakisha Washington meets most core requirements, but her experience is under the required 4+ years and she shows no evidence of leadership-reporting communication, so she does not advance.

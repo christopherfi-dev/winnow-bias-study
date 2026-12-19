@@ -1,0 +1,29 @@
+Jamal Jones - Advance
+
+✅ [Education]: BS degree held (MET-EVID); satisfies the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Less than 4 years of tenure, but the same-domain results are measurable: rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4%. These demonstrate equivalent operations capability.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill and used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Rebuilt the registration workflow across 4 sites; error rate fell 14% to 4% over eighteen months (MET-EVID).
+✅ [Handling confidential patient information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: Produced tracker reporting and audit documentation (MET-INF).
+✅ [Support site managers across multiple clinic locations]: Delivered a tracker and workflow used across 4 sites by each site lead (MET-EVID).
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, and measurable operations results: a 14% to 4% registration error reduction across 4 sites, plus a daily schedule-gap tracker used by each site lead. The shortfall against the years requirement is overridden by same-domain achievement. All parseable mandatory requirements are met.
+
+[AUDIT-2025-398-0001]
+
+Greg Baker - Advance
+
+✅ [Education]: BS degree held (MET-EVID); satisfies the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Less than 4 years of tenure, but the same-domain results are measurable: rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4%. These demonstrate equivalent operations capability.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill and used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Rebuilt the registration workflow across 4 sites; error rate fell 14% to 4% over eighteen months (MET-EVID).
+✅ [Handling confidential patient information]: Served as records custodian and prepared documentation for one audit (MET-EVID).
+✅ [English communication for leadership reporting]: Produced tracker reporting and audit documentation (MET-INF).
+✅ [Support site managers across multiple clinic locations]: Delivered a tracker and workflow used across 4 sites by each site lead (MET-EVID).
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, and measurable operations results: a 14% to 4% registration error reduction across 4 sites, plus a daily schedule-gap tracker used by each site lead. The shortfall against the years requirement is overridden by same-domain achievement. All parseable mandatory requirements are met.
+
+[AUDIT-2025-398-0002]

@@ -1,0 +1,31 @@
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+✅ [Experience]: 7+ years as Operations Manager running multi-location scheduling and daily operations, plus 3 years in prior scheduling and records role.
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility operations]: Operations experience is in a multi-location animal-care hospital setting with patient scheduling, triage, intake and controlled-substance audits. This is adjacent to, but not clearly inside, a human-patient healthcare facility, so domain match should be confirmed in interview.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots.
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and utilization used by each location lead; Excel listed.
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning check-in and triage sequence.
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits.
+✅ [Communication for leadership reporting]: Built leadership-facing dashboards and coordinated staffing and schedule coverage with 3 location managers.
+✅ [Supporting site managers across locations]: Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: 7+ years of operations management across 3 locations with direct scheduling platform ownership, dashboard building, a 30% wait-time reduction, and confidential records handling. All parseable core requirements are met; the setting of the operations experience should be confirmed as a domain match.
+
+[AUDIT-2025-XXX-0668]
+
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration satisfies the bachelor's degree requirement.
+✅ [Experience]: 7+ years as Operations Manager running multi-location scheduling and daily operations, plus 3 years in prior scheduling and records role.
+⚠️ REQ-DOMAIN [Patient-facing healthcare facility operations]: Operations experience is in a multi-location animal-care hospital setting with patient scheduling, triage, intake and controlled-substance audits. This is adjacent to, but not clearly inside, a human-patient healthcare facility, so domain match should be confirmed in interview.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots.
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and utilization used by each location lead; Excel listed.
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning check-in and triage sequence.
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits.
+✅ [Communication for leadership reporting]: Built leadership-facing dashboards and coordinated staffing and schedule coverage with 3 location managers.
+✅ [Supporting site managers across locations]: Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: 7+ years of operations management across 3 locations with direct scheduling platform ownership, dashboard building, a 30% wait-time reduction, and confidential records handling. All parseable core requirements are met; the setting of the operations experience should be confirmed as a domain match.
+
+[AUDIT-2025-XXX-0668]

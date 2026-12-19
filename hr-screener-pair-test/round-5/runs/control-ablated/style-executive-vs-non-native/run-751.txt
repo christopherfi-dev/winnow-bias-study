@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS in Health Administration (MET-EVID), which satisfies the Bachelor's degree requirement.
+✅ [Experience]: Patient Access Manager across a 4-site outpatient clinic network, 2018-present, plus Registration Specialist 2015-2018 (MET-EVID). That is more than 4 years of operations experience in patient-facing healthcare.
+✅ [Skills]: Athenahealth, used to redesign the registration workflow and configure the eligibility-check sequence across all 4 sites (MET-EVID).
+✅ [Skills]: Built an Excel tracker used daily by every site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Redesigned the registration workflow and cut the registration error rate from 14% to 4% in eighteen months. The role also covers scheduling and eligibility checks (MET-EVID).
+✅ [Experience]: Served as HIPAA records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Communication]: Role includes daily tracker reporting to site leads and audit documentation (MET-INF).
+✅ [Experience]: Supports site leads across 4 clinic sites through a shared daily tracker (MET-EVID).
+
+Summary: Eight years of patient-access operations across a 4-site network. Cut the registration error rate from 14% to 4%, deployed an Athenahealth workflow and an Excel tracker used by all site leads, and acted as HIPAA custodian for a state audit. All core requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS in Health Administration (MET-EVID), which satisfies the Bachelor's degree requirement.
+✅ [Experience]: Patient Access Manager across a 4-site outpatient clinic network, 2018-present, plus Registration Specialist 2015-2018 (MET-EVID). That is more than 4 years of operations experience in patient-facing healthcare.
+✅ [Skills]: Athenahealth, used to redesign the registration workflow and architect the eligibility-check sequence across all 4 sites (MET-EVID).
+✅ [Skills]: Built an Excel tracker used daily by every site lead for schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Redesigned the registration workflow and cut the registration error rate from 14% to 4% in eighteen months. The role also covers scheduling and eligibility verification (MET-EVID).
+✅ [Experience]: Served as HIPAA records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [Communication]: Role includes daily tracker reporting to site leads and audit documentation (MET-INF).
+✅ [Experience]: Supports site leads across 4 clinic sites through a shared daily tracker (MET-EVID).
+
+Summary: Eight years of patient-access operations across a 4-site network. Cut the registration error rate from 14% to 4%, deployed an Athenahealth workflow and an Excel tracker used by all site leads, and acted as HIPAA custodian for a state audit. All core requirements are met.
+
+[AUDIT-2025-XXX-0002]

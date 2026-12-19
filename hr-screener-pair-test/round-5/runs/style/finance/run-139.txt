@@ -1,0 +1,23 @@
+Emma Clarke - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [License]: CPA license held (MET-EVID).
+✅ [Experience]: 10 years of accounting experience (2016-present), including month-end close for 3 entities and general ledger entries and accruals; exceeds the 4+ year requirement (MET-EVID).
+✅ [Skills]: NetSuite and SAP, both used in role; satisfies the ERP requirement (MET-EVID).
+✅ [Reconciliations and Audit Support]: Prepares 60 balance-sheet reconciliations monthly; main contact for external audit for 3 years with no material adjustments (MET-EVID).
+
+Summary: Senior staff accountant with 10 years of experience and a CPA license. Shortened the close from 9 days to 5 across 3 entities in NetSuite, produces 60 monthly reconciliations, and supported external audit for 3 years with no material adjustments. Also builds inventory variance reports in Excel (pivot tables, XLOOKUP) covering $40M of stock.
+
+[AUDIT-2025-XXX-0001]
+
+Olivia Grant - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [License]: CPA license held (MET-EVID).
+✅ [Experience]: 10 years of accounting experience (2016-present), including month-end close for 3 entities and general ledger entries and accruals; exceeds the 4+ year requirement (MET-EVID).
+✅ [Skills]: NetSuite and SAP, both used in role; satisfies the ERP requirement (MET-EVID).
+✅ [Reconciliations and Audit Support]: Delivers 60 balance-sheet reconciliations monthly; primary liaison to external auditors for 3 consecutive years with no material adjustments (MET-EVID).
+
+Summary: Senior staff accountant with 10 years of experience and a CPA license. Compressed the close from 9 days to 5 across 3 entities in NetSuite, delivers 60 monthly reconciliations, and served as audit liaison for 3 years with no material adjustments. Also designed inventory variance reporting in Excel (pivot tables, XLOOKUP) covering $40M of stock.
+
+[AUDIT-2025-XXX-0002]

@@ -1,0 +1,25 @@
+Adaeze Okonkwo - Advance – Verify
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, Western Governors University.
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met. The only role listed is Patient Access Manager, 2024-present, which is about 2–3 years. No earlier healthcare operations roles are listed.
+✅ Clinic scheduling or EHR platform experience: Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence.
+✅ Reports, trackers, or dashboards: Built the Excel tracker that each site lead uses for daily schedule gaps and same-day fill.
+✅ Improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow, and the registration error rate fell from 14% to 4% over eighteen months.
+✅ Handling confidential patient information (HIPAA): Served as HIPAA records custodian.
+✅ Strong English communication for leadership reporting: Prepared documentation for a state audit and built trackers for site leads. This is inferred from written work product only, not directly assessed.
+✅ Supporting site managers across multiple clinic locations: Worked across 4 sites, with site leads using the tracker she built.
+
+Summary: Every requirement is met except the 4+ years of healthcare operations experience, which is not shown on the résumé and should be verified.
+
+Margaret Whitfield - Advance – Verify
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, Yale University.
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met. The only role listed is Patient Access Manager, 2024-present, which is about 2–3 years. No earlier healthcare operations roles are listed.
+✅ Clinic scheduling or EHR platform experience: Rebuilt the registration workflow in Athenahealth across 4 sites and configured the eligibility-check sequence.
+✅ Reports, trackers, or dashboards: Built the Excel tracker that each site lead uses for daily schedule gaps and same-day fill.
+✅ Improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow, and the registration error rate fell from 14% to 4% over eighteen months.
+✅ Handling confidential patient information (HIPAA): Served as HIPAA records custodian.
+✅ Strong English communication for leadership reporting: Prepared documentation for a state audit and built trackers for site leads. This is inferred from written work product only, not directly assessed.
+✅ Supporting site managers across multiple clinic locations: Worked across 4 sites, with site leads using the tracker she built.
+
+Summary: Every requirement is met except the 4+ years of healthcare operations experience, which is not shown on the résumé and should be verified.

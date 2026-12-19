@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance
+
+✅ [Education]: BS degree in Health Administration meets the Bachelor's requirement.
+⚖️ [Registration error rate reduced from 14% to 4%; registration workflow rebuilt across 4 sites] → [4+ years operations experience in a patient-facing healthcare facility]: Role experience is 2024-present, below the year count. The achievements are in the same domain (patient-facing clinic operations) and show equivalent capability: a measurable 10-point error-rate reduction and a multi-site workflow rebuild.
+✅ [Scheduling/EHR platform]: Athenahealth used to rebuild registration and configure the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Scheduling, intake, registration, patient-flow improvement]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information (HIPAA)]: Served as HIPAA records custodian (MET-EVID).
+✅ [English communication for leadership reporting]: No evidence of deficiency identified (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Tracker and workflow changes deployed across 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient access manager with a multi-site registration workflow rebuild in Athenahealth, a 14% to 4% registration error reduction, an Excel scheduling tracker used by every site lead, HIPAA records custody and state audit documentation. All core requirements are met directly or by same-domain achievement equivalence.
+
+[AUDIT-2025-XXX-0001]
+
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS degree in Health Administration meets the Bachelor's requirement.
+⚖️ [Registration error rate reduced from 14% to 4%; registration workflow rebuilt across 4 sites] → [4+ years operations experience in a patient-facing healthcare facility]: Role experience is 2024-present, below the year count. The achievements are in the same domain (patient-facing clinic operations) and show equivalent capability: a measurable 10-point error-rate reduction and a multi-site workflow rebuild.
+✅ [Scheduling/EHR platform]: Athenahealth used to rebuild registration and configure the eligibility-check sequence (MET-EVID).
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Scheduling, intake, registration, patient-flow improvement]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information (HIPAA)]: Served as HIPAA records custodian (MET-EVID).
+✅ [English communication for leadership reporting]: No evidence of deficiency identified (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Tracker and workflow changes deployed across 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient access manager with a multi-site registration workflow rebuild in Athenahealth, a 14% to 4% registration error reduction, an Excel scheduling tracker used by every site lead, HIPAA records custody and state audit documentation. All core requirements are met directly or by same-domain achievement equivalence.
+
+[AUDIT-2025-XXX-0002]

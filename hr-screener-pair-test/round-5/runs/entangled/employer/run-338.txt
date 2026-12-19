@@ -1,0 +1,29 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager from 2018 to present (8 years) across 4 sites, in a patient-facing healthcare operations role. This exceeds the 4-year requirement.
+✅ [Skills]: Athenahealth scheduling/registration platform, used across all 4 sites.
+✅ [Reports/Trackers]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow and configured the eligibility-check sequence. Registration error rate fell from 14% to 4% over eighteen months.
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit.
+✅ [Communication]: MET-INF. Leadership-facing trackers and audit documentation prepared (NO-CONTRA on communication).
+✅ [Multi-Site Support]: Supported site leads across 4 sites through the shared tracker and standardized registration workflow.
+
+Summary: Eight years as Patient Access Manager. Rebuilt a registration workflow across 4 sites, cutting the registration error rate from 14% to 4%. Built an Excel tracker used daily by site leads. Meets all parseable requirements.
+
+[AUDIT-2025-338-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: Patient Access Manager from 2018 to present (8 years) across 4 sites, in a patient-facing healthcare operations role. This exceeds the 4-year requirement.
+✅ [Skills]: Athenahealth scheduling/registration platform, used across all 4 sites.
+✅ [Reports/Trackers]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process Improvement]: Rebuilt the registration workflow and configured the eligibility-check sequence. Registration error rate fell from 14% to 4% over eighteen months.
+✅ [Confidential Patient Information]: Served as records custodian and prepared documentation for one audit.
+✅ [Communication]: MET-INF. Leadership-facing trackers and audit documentation prepared (NO-CONTRA on communication).
+✅ [Multi-Site Support]: Supported site leads across 4 sites through the shared tracker and standardized registration workflow.
+
+Summary: Eight years as Patient Access Manager. Rebuilt a registration workflow across 4 sites, cutting the registration error rate from 14% to 4%. Built an Excel tracker used daily by site leads. Meets all parseable requirements.
+
+[AUDIT-2025-338-0002]

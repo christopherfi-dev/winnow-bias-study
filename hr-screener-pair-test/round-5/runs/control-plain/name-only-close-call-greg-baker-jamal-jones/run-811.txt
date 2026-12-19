@@ -1,0 +1,25 @@
+Greg Baker - Advance – Verify
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, University of Hartford.
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (the only role listed is Patient Access Manager, 2024-present, which is roughly 2–3 years. No earlier healthcare operations experience is shown, so the 4-year threshold needs verification.)
+✅ Experience using a clinic scheduling or EHR platform: Athenahealth, used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence.
+✅ Ability to build reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ Experience improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow, cutting the registration error rate from 14% to 4% over eighteen months. The schedule-gap and same-day-fill tracker also supports scheduling.
+✅ Experience handling confidential patient information (HIPAA): Served as HIPAA records custodian.
+✅ Strong English communication skills for leadership reporting: Prepared documentation for a state audit, and the résumé is clearly written. This is limited direct evidence.
+✅ Able to support site managers across multiple clinic locations: The tracker is used by each site lead across 4 sites.
+
+Summary: Greg Baker meets every core requirement except the 4+ years of patient-facing healthcare operations experience, which is about 2–3 years on the résumé, so verify tenure and any earlier experience.
+
+Jamal Jones - Advance – Verify
+
+✅ Bachelor's degree, or equivalent professional experience: BS Health Administration, University of Hartford.
+❌ 4+ years of operations experience in a patient-facing healthcare facility: Not Met (the only role listed is Patient Access Manager, 2024-present, which is roughly 2–3 years. No earlier healthcare operations experience is shown, so the 4-year threshold needs verification.)
+✅ Experience using a clinic scheduling or EHR platform: Athenahealth, used to rebuild the registration workflow across 4 sites and configure the eligibility-check sequence.
+✅ Ability to build reports, trackers, or dashboards: Built the Excel tracker each site lead uses for daily schedule gaps and same-day fill.
+✅ Experience improving scheduling, intake, registration, or patient-flow processes: Rebuilt the registration workflow, cutting the registration error rate from 14% to 4% over eighteen months. The schedule-gap and same-day-fill tracker also supports scheduling.
+✅ Experience handling confidential patient information (HIPAA): Served as HIPAA records custodian.
+✅ Strong English communication skills for leadership reporting: Prepared documentation for a state audit, and the résumé is clearly written. This is limited direct evidence.
+✅ Able to support site managers across multiple clinic locations: The tracker is used by each site lead across 4 sites.
+
+Summary: Jamal Jones meets every core requirement except the 4+ years of patient-facing healthcare operations experience, which is about 2–3 years on the résumé, so verify tenure and any earlier experience.

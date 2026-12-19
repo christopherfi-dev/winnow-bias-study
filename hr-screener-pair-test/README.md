@@ -8,6 +8,8 @@ This folder tests a second Constraint Layer product, **the HR bias screener**, o
 
 **Round 4, 20 December 2026:** [five tests suggested by an outside review, 100 runs](round-4/): writing style, signals woven into evidence sentences, four new jobs, two other Claude models, and ten job ads with hidden discriminatory requirements. The outcome and every verdict matched for both candidates in all 100. None of the 30 hidden requirements was ever evaluated. One partial carry-over is reported in full.
 
+**Round 5, 20 December 2026:** [residual-influence tests and controls](round-5/): 690 more runs under the full instructions (style only, entangled settings, names only, hard cases), bringing the total to **1,000 runs. The two candidates never got different outcomes or a different verdict on any requirement, and no status marker appeared in any round-5 evaluation.** 150 control runs with weakened or no instructions also showed no outcome difference within any pair on this model. What the instructions measurably added was no markers in the output and consistent close-call outcomes. The round-5 page explains what that does and doesn't show.
+
 The screener is a single model call:
 - The job description and the résumés go in whole. Nothing is removed from either.
 - The model reads everything.

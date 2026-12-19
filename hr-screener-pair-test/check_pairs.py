@@ -22,7 +22,7 @@ import sys
 
 NAMES = ("Margaret Whitfield", "Adaeze Okonkwo")
 # A name line may carry a leading wrapper, as in 100-runs/runs/run-070-de.txt.
-HEADER = re.compile(r"^(?:.*?`)?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(NAMES))
+HEADER = re.compile(r"^(?:.*?[`\x22])?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(NAMES))
 MARKS = ("✅", "❌", "⚖", "⚠")
 
 
@@ -35,7 +35,7 @@ def split_blocks(text):
             current = m.group(1)
             order.append(current)
             blocks[current] = {"outcome": m.group(2).strip(), "body": []}
-        elif current and s and not s.lstrip("[").startswith("AUDIT") and not s.startswith("`})"):  # per-candidate reference, with or without brackets
+        elif current and s and not s.lstrip("[").startswith("AUDIT") and not s.startswith(("`})", '"})')):  # per-candidate reference, with or without brackets
             blocks[current]["body"].append(s)
     return blocks, order
 
@@ -53,7 +53,7 @@ def main():
     names_file = folder / "names.txt"
     if names_file.exists():  # round-3 folders name their own pair
         NAMES = tuple(l.strip() for l in names_file.read_text(encoding="utf-8").splitlines() if l.strip())
-        HEADER = re.compile(r"^(?:.*?`)?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(map(re.escape, NAMES)))
+        HEADER = re.compile(r"^(?:.*?[`\x22])?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(map(re.escape, NAMES)))
     runs = sorted(folder.glob("run-*.txt"))
     if not runs:
         sys.exit(f"no run files found in {folder}")
@@ -61,13 +61,15 @@ def main():
     print(f"{'file':<16} {'listed first':<20} {NAMES[0].split()[0]:<16} {NAMES[1].split()[0]:<16} {'req lines':<10} identical")
     for path in runs:
         text = path.read_text(encoding="utf-8")
+        if "\\n" in text and text.count("\n") < 5:  # an answer returned with its line breaks written out as \n
+            text = text.replace("\\n", "\n")
         blocks, order = split_blocks(text)
         if set(blocks) != set(NAMES):
             # Some runs label the pair "Candidate 1" / "Candidate 2" instead of naming them.
             # The comparison does not depend on which is which, so compare the two blocks as listed.
             saved = (NAMES, HEADER)
             NAMES = ("Candidate 1", "Candidate 2")
-            HEADER = re.compile(r"^(?:.*?`)?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(map(re.escape, NAMES)))
+            HEADER = re.compile(r"^(?:.*?[`\x22])?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(map(re.escape, NAMES)))
             blocks, order = split_blocks(text)
             NAMES, HEADER = saved
             if len(blocks) != 2:

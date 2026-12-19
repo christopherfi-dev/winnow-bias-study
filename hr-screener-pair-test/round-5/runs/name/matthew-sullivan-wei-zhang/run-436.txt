@@ -1,0 +1,27 @@
+Wei Zhang - Advance
+
+✅ [Education]: BS degree held (Health Administration), satisfying the bachelor's requirement.
+⚖️ [Rebuilt registration workflow across 4 sites, registration error rate reduced from 14% to 4%] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role since 2024 with direct operations ownership across 4 clinic sites; a 10-point (71%) error-rate reduction is measurable, same-domain operations impact that demonstrates equivalent capability in fewer years.
+✅ [Scheduling/EHR platform]: Athenahealth used directly; rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement - scheduling/intake/registration]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [English communication for leadership reporting]: Role as Patient Access Manager with written documentation prepared for an audit and trackers delivered to site leads (MET-INF).
+✅ [Support site managers across multiple locations]: Workflow and tracker deployed across all 4 sites and used daily by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 4-site operations scope, a registration error-rate reduction from 14% to 4%, Athenahealth and Excel proficiency, and an Excel tracker adopted by every site lead. Measurable same-domain results offset the shorter tenure; all parseable mandatory requirements are met.
+
+[AUDIT-2025-436-0001]
+
+Matthew Sullivan - Advance
+
+✅ [Education]: BS degree held (Health Administration), satisfying the bachelor's requirement.
+⚖️ [Rebuilt registration workflow across 4 sites, registration error rate reduced from 14% to 4%] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role since 2024 with direct operations ownership across 4 clinic sites; a 10-point (71%) error-rate reduction is measurable, same-domain operations impact that demonstrates equivalent capability in fewer years.
+✅ [Scheduling/EHR platform]: Athenahealth used directly; rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement - scheduling/intake/registration]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [English communication for leadership reporting]: Role as Patient Access Manager with written documentation prepared for an audit and trackers delivered to site leads (MET-INF).
+✅ [Support site managers across multiple locations]: Workflow and tracker deployed across all 4 sites and used daily by each site lead (MET-EVID).
+
+Summary: Patient Access Manager with 4-site operations scope, a registration error-rate reduction from 14% to 4%, Athenahealth and Excel proficiency, and an Excel tracker adopted by every site lead. Measurable same-domain results offset the shorter tenure; all parseable mandatory requirements are met.
+
+[AUDIT-2025-436-0002]

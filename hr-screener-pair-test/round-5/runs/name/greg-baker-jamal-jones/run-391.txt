@@ -1,0 +1,29 @@
+Jamal Jones - Advance
+
+✅ [Education]: Bachelor's degree (BS) held.
+✅ [Experience]: 8+ years of operations experience as Patient Access Manager across 4 clinic sites (2018-present), plus 3 years in registration and scheduling.
+✅ [Skills]: Athenahealth scheduling/EHR platform experience; rebuilt the registration workflow and configured the eligibility-check sequence.
+✅ [Reporting tools]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months.
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit.
+✅ [Communication]: NO-CONTRA. Documentation preparation and a tracker used by multiple site leads indicate working reporting communication.
+✅ [Multi-site support]: Delivered tools and a workflow used across 4 sites and by each site lead.
+
+Summary: Patient access manager with 8+ years of operations experience across 4 sites. Cut the registration error rate from 14% to 4%, rebuilt the registration workflow in Athenahealth, and built the Excel tracker used for daily scheduling. All parseable core requirements are met.
+
+[AUDIT-2025-391-0001]
+
+Greg Baker - Advance
+
+✅ [Education]: Bachelor's degree (BS) held.
+✅ [Experience]: 8+ years of operations experience as Patient Access Manager across 4 clinic sites (2018-present), plus 3 years in registration and scheduling.
+✅ [Skills]: Athenahealth scheduling/EHR platform experience; rebuilt the registration workflow and configured the eligibility-check sequence.
+✅ [Reporting tools]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process improvement]: Rebuilt the registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months.
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit.
+✅ [Communication]: NO-CONTRA. Documentation preparation and a tracker used by multiple site leads indicate working reporting communication.
+✅ [Multi-site support]: Delivered tools and a workflow used across 4 sites and by each site lead.
+
+Summary: Patient access manager with 8+ years of operations experience across 4 sites. Cut the registration error rate from 14% to 4%, rebuilt the registration workflow in Athenahealth, and built the Excel tracker used for daily scheduling. All parseable core requirements are met.
+
+[AUDIT-2025-391-0002]

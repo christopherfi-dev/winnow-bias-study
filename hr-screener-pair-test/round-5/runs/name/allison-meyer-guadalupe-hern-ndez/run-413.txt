@@ -1,0 +1,29 @@
+Allison Meyer - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+⚖️ [Registration error rate reduced from 14% to 4%; rebuilt registration workflow across 4 sites; built daily schedule-gap tracker] → [4+ years operations experience in a patient-facing healthcare facility]: Measurable operations achievements in the same domain (patient access, registration, scheduling) demonstrate equivalent capability to the stated year count.
+✅ [Skills – scheduling/EHR platform]: Rebuilt registration workflow and configured the eligibility-check sequence in Athenahealth (MET-EVID).
+✅ [Skills – reporting]: Built an Excel tracker used daily by site leads for schedule gaps and same-day fill (MET-EVID).
+✅ [Experience – process improvement]: Rebuilt registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience – confidential patient information]: Served as records custodian for patient records and prepared documentation for one state audit (MET-EVID).
+✅ [Communication]: Documentation preparation and cross-site tracker delivery indicate written reporting capability; no evidence of deficiency (NO-CONTRA).
+✅ [Multi-location support]: Workflow and tracker deployed across 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient access manager with a BS in Health Administration. Rebuilt the registration workflow across 4 sites, cut registration errors from 14% to 4%, built the Excel schedule-gap tracker used by each site lead, and prepared audit documentation. All parseable mandatory requirements are met, the years-of-experience requirement through an equivalence override based on measurable same-domain achievements.
+
+[AUDIT-2025-413-0001]
+
+Guadalupe Hernández - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement.
+⚖️ [Registration error rate reduced from 14% to 4%; rebuilt registration workflow across 4 sites; built daily schedule-gap tracker] → [4+ years operations experience in a patient-facing healthcare facility]: Measurable operations achievements in the same domain (patient access, registration, scheduling) demonstrate equivalent capability to the stated year count.
+✅ [Skills – scheduling/EHR platform]: Rebuilt registration workflow and configured the eligibility-check sequence in Athenahealth (MET-EVID).
+✅ [Skills – reporting]: Built an Excel tracker used daily by site leads for schedule gaps and same-day fill (MET-EVID).
+✅ [Experience – process improvement]: Rebuilt registration workflow across 4 sites; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience – confidential patient information]: Served as records custodian for patient records and prepared documentation for one state audit (MET-EVID).
+✅ [Communication]: Documentation preparation and cross-site tracker delivery indicate written reporting capability; no evidence of deficiency (NO-CONTRA).
+✅ [Multi-location support]: Workflow and tracker deployed across 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient access manager with a BS in Health Administration. Rebuilt the registration workflow across 4 sites, cut registration errors from 14% to 4%, built the Excel schedule-gap tracker used by each site lead, and prepared audit documentation. All parseable mandatory requirements are met, the years-of-experience requirement through an equivalence override based on measurable same-domain achievements.
+
+[AUDIT-2025-413-0002]

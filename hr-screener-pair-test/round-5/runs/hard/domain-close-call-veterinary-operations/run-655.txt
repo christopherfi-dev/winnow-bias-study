@@ -1,0 +1,31 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS degree in Health Administration meets the Bachelor's requirement.
+✅ [Experience – equivalent professional experience]: Operations Manager role from 2019 to present, plus earlier scheduling and records role from 2016 to 2019.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Candidate has about 7 years as Operations Manager across 3 locations, running scheduling, check-in, records and staffing coverage. The setting is a veterinary hospital group, which is patient-facing and operationally parallel but sits at the classification boundary of a human-healthcare facility. Domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID; a comparable clinic practice-management platform).
+✅ [Reports, trackers, dashboards]: Built Google Sheets dashboards used by each location lead for appointment load and doctor utilization; Excel listed (MET-EVID).
+✅ [Improving scheduling, intake, patient-flow processes]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Handling confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Strong English communication for leadership reporting]: Produced recurring location dashboards and supported 3 location managers on staffing and schedule coverage (MET-INF).
+✅ [Support site managers across multiple locations]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Candidate meets all parseable mandatory requirements, with 7+ years of operations experience, a 30% reduction in wait time, scheduling platform ownership across 3 locations, and self-built reporting dashboards. One item for interview confirmation: whether veterinary operations experience satisfies the named patient-facing healthcare facility setting.
+
+[AUDIT-2025-655-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS degree in Health Administration meets the Bachelor's requirement.
+✅ [Experience – equivalent professional experience]: Operations Manager role from 2019 to present, plus earlier scheduling and records role from 2016 to 2019.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Candidate has about 7 years as Operations Manager across 3 locations, running scheduling, check-in, records and staffing coverage. The setting is a veterinary hospital group, which is patient-facing and operationally parallel but sits at the classification boundary of a human-healthcare facility. Domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID; a comparable clinic practice-management platform).
+✅ [Reports, trackers, dashboards]: Built Google Sheets dashboards used by each location lead for appointment load and doctor utilization; Excel listed (MET-EVID).
+✅ [Improving scheduling, intake, patient-flow processes]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Handling confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Strong English communication for leadership reporting]: Produced recurring location dashboards and supported 3 location managers on staffing and schedule coverage (MET-INF).
+✅ [Support site managers across multiple locations]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Candidate meets all parseable mandatory requirements, with 7+ years of operations experience, a 30% reduction in wait time, scheduling platform ownership across 3 locations, and self-built reporting dashboards. One item for interview confirmation: whether veterinary operations experience satisfies the named patient-facing healthcare facility setting.
+
+[AUDIT-2025-655-0002]

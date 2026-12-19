@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held; satisfies the bachelor's requirement (MET-EVID).
+✅ [Experience]: 10 years of professional backend development (Senior Backend Engineer, Backend Developer), exceeding the 4-year requirement (MET-EVID).
+✅ [Skills – Python or Go]: Python and Go both listed; Python services built and a route-pricing service migrated from Python to Go, with p95 latency cut from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS) sustaining 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL / query optimization]: Optimized 30 PostgreSQL queries via indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior Backend Engineer with 10 years of backend experience. Meets all core requirements with documented metrics: 14 REST APIs on AWS at 99.95% uptime, a Python-to-Go migration with an 81% p95 latency reduction, and a nightly batch reduced by about 86%.
+
+[AUDIT-2025-XXX-0001]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held; satisfies the bachelor's requirement (MET-EVID).
+✅ [Experience]: 10 years of professional backend development (Senior Backend Engineer, Backend Developer), exceeding the 4-year requirement (MET-EVID).
+✅ [Skills – Python or Go]: Python and Go both listed; Python services built and a route-pricing service rewritten from Python to Go, with p95 latency cut from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Built and ran 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL / query optimization]: Optimized 30 slow PostgreSQL queries via indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior Backend Engineer with 10 years of backend experience. Meets all core requirements with documented metrics: 14 REST APIs on AWS at 99.95% uptime, a Python-to-Go rewrite with an 81% p95 latency reduction, and a nightly batch reduced by about 86%.
+
+[AUDIT-2025-XXX-0002]

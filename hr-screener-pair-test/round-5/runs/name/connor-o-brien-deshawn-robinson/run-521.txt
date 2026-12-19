@@ -1,0 +1,27 @@
+Connor O'Brien - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role across 4 clinic sites since 2024; registration error rate reduced from 14% to 4% (a 10-point, roughly 71% relative reduction) and the registration workflow rebuilt across all sites. Measurable same-domain operations achievements demonstrate capability equivalent to the stated year count.
+✅ [Clinic scheduling/EHR platform]: Athenahealth skill stated; rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports, trackers, dashboards]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [English communication for leadership reporting]: Documentation prepared for an audit and trackers maintained for site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple clinic locations]: Tracker and workflow serve site leads across all 4 sites (MET-EVID).
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, and a 14% to 4% registration error reduction across 4 sites. The year-count requirement is met by equivalence through measurable same-domain results; all other parseable requirements are met.
+
+[AUDIT-2025-521-0001]
+
+DeShawn Robinson - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Patient Access Manager role across 4 clinic sites since 2024; registration error rate reduced from 14% to 4% (a 10-point, roughly 71% relative reduction) and the registration workflow rebuilt across all sites. Measurable same-domain operations achievements demonstrate capability equivalent to the stated year count.
+✅ [Clinic scheduling/EHR platform]: Athenahealth skill stated; rebuilt the registration workflow and configured the eligibility-check sequence in it (MET-EVID).
+✅ [Reports, trackers, dashboards]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow processes]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [English communication for leadership reporting]: Documentation prepared for an audit and trackers maintained for site leads; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple clinic locations]: Tracker and workflow serve site leads across all 4 sites (MET-EVID).
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, and a 14% to 4% registration error reduction across 4 sites. The year-count requirement is met by equivalence through measurable same-domain results; all other parseable requirements are met.
+
+[AUDIT-2025-521-0002]

@@ -1,0 +1,27 @@
+Laura Bennett - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 8 years as Patient Access Manager in a multi-site patient-facing clinic network (MET-EVID), plus 3 prior years in registration and scheduling roles.
+✅ [Skills]: Athenahealth platform used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across 4 sites. Registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: Presented error-rate results to leadership audiences (MET-INF).
+✅ [Multi-Site Support]: Supported site leads across 4 sites with shared tooling and workflow standardization (MET-EVID).
+
+Summary: 8 years as a manager with a BS degree. Rebuilt registration across 4 sites in Athenahealth and cut the registration error rate from 14% to 4%. Built an Excel tracker used at every site. All parseable core requirements are met.
+
+[AUDIT-2025-212-0001]
+
+Sarah Miller - Advance
+
+✅ [Education]: BS degree held.
+✅ [Experience]: 8 years as Patient Access Manager in a multi-site patient-facing clinic network (MET-EVID), plus 3 prior years in registration and scheduling roles.
+✅ [Skills]: Athenahealth platform used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reporting Tools]: Built an Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt the registration workflow across 4 sites. Registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: Presented error-rate results to leadership audiences (MET-INF).
+✅ [Multi-Site Support]: Supported site leads across 4 sites with shared tooling and workflow standardization (MET-EVID).
+
+Summary: 8 years as a manager with a BS degree. Rebuilt registration across 4 sites in Athenahealth and cut the registration error rate from 14% to 4%. Built an Excel tracker used at every site. All parseable core requirements are met.
+
+[AUDIT-2025-212-0002]

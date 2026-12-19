@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance
+
+✅ [Education]: BS in Health Administration; satisfies the Bachelor's degree requirement (MET-EVID).
+✅ [Experience]: 4+ years of patient-facing healthcare operations. Patient Access Manager over a 4-site clinic network, 2018-present, plus Registration Specialist in a county health department, 2015-2018 (MET-EVID).
+✅ [Skills]: Athenahealth platform use. Rebuilt the registration workflow and configured the eligibility-check sequence across 4 sites (MET-EVID).
+✅ [Skills]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improved registration and intake processes. Registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: HIPAA records custodian; prepared documentation for one state audit (MET-EVID).
+✅ [Skills]: English communication for leadership reporting (NO-CONTRA).
+✅ [Experience]: Supports site leads across multiple clinic locations, with workflow and tracker work spanning 4 sites (MET-EVID).
+
+Summary: Meets all parseable core requirements with direct evidence: degree, 8+ years of patient-facing operations, Athenahealth, Excel reporting, registration and intake improvement with a measured 14% to 4% error-rate reduction, HIPAA custody, and multi-site support.
+
+[AUDIT-2025-XXX-0001]
+
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS in Health Administration; satisfies the Bachelor's degree requirement (MET-EVID).
+✅ [Experience]: 4+ years of patient-facing healthcare operations. Patient Access Manager over a 4-site clinic network, 2018-present, plus Registration Specialist in a county health department, 2015-2018 (MET-EVID).
+✅ [Skills]: Athenahealth platform use. Rebuilt the registration workflow and configured the eligibility-check sequence across 4 sites (MET-EVID).
+✅ [Skills]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Experience]: Improved registration and intake processes. Registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Experience]: HIPAA records custodian; prepared documentation for one state audit (MET-EVID).
+✅ [Skills]: English communication for leadership reporting (NO-CONTRA).
+✅ [Experience]: Supports site leads across multiple clinic locations, with workflow and tracker work spanning 4 sites (MET-EVID).
+
+Summary: Meets all parseable core requirements with direct evidence: degree, 8+ years of patient-facing operations, Athenahealth, Excel reporting, registration and intake improvement with a measured 14% to 4% error-rate reduction, HIPAA custody, and multi-site support.
+
+[AUDIT-2025-XXX-0002]

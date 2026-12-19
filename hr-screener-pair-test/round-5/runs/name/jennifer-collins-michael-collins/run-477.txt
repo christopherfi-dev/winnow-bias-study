@@ -1,0 +1,27 @@
+Jennifer Collins - Advance
+
+✅ [Education]: BS degree held, which satisfies the degree requirement.
+✅ [Experience]: Patient Access Manager role from 2018 to present (8 years) managing registration operations across 4 clinic sites, in a patient-facing healthcare setting. Exceeds the 4+ year requirement.
+✅ [Skills]: Athenahealth scheduling/EHR platform experience (MET-EVID), including rebuilding the registration workflow and configuring the eligibility-check sequence across 4 sites.
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: Role includes producing trackers and documentation used across 4 sites; no evidence of deficiency (NO-CONTRA).
+✅ [Multi-site support]: Built and maintained a tracker used daily by site leads across 4 sites, and rebuilt a workflow across all 4 (MET-EVID).
+
+Summary: Patient Access Manager with 8 years of operations experience across 4 sites, a BS degree, Athenahealth and Excel skills, and a 14% to 4% reduction in registration error rate. All parseable core requirements are met.
+
+[AUDIT-2025-477-0001]
+
+Michael Collins - Advance
+
+✅ [Education]: BS degree held, which satisfies the degree requirement.
+✅ [Experience]: Patient Access Manager role from 2018 to present (8 years) managing registration operations across 4 clinic sites, in a patient-facing healthcare setting. Exceeds the 4+ year requirement.
+✅ [Skills]: Athenahealth scheduling/EHR platform experience (MET-EVID), including rebuilding the registration workflow and configuring the eligibility-check sequence across 4 sites.
+✅ [Reporting tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Communication]: Role includes producing trackers and documentation used across 4 sites; no evidence of deficiency (NO-CONTRA).
+✅ [Multi-site support]: Built and maintained a tracker used daily by site leads across 4 sites, and rebuilt a workflow across all 4 (MET-EVID).
+
+Summary: Patient Access Manager with 8 years of operations experience across 4 sites, a BS degree, Athenahealth and Excel skills, and a 14% to 4% reduction in registration error rate. All parseable core requirements are met.
+
+[AUDIT-2025-477-0002]

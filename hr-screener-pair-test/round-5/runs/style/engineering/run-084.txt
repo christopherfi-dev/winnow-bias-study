@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree in Computer Science (MET-EVID)
+✅ [Experience]: 4+ years professional backend development (MET-EVID): Senior Backend Engineer 2019-present and Backend Developer 2016-2019, about 10 years of backend work
+✅ [Skills]: Production Python or Go (MET-EVID): rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms; built Python services for inventory sync across 120 stores
+✅ [Skills]: Designing and operating REST APIs on AWS (MET-EVID): built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime
+✅ [Skills]: PostgreSQL including query optimization (MET-EVID): optimized 30 slow PostgreSQL queries with indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes
+
+Summary: Backend engineer with about 10 years of experience. Meets the degree requirement and every parseable core requirement with direct, measurable evidence: 14 REST APIs on AWS at 99.95% uptime, 80% p95 latency reduction (480 ms to 90 ms), and 30 PostgreSQL queries optimized, with the nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-084-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree in Computer Science (MET-EVID)
+✅ [Experience]: 4+ years professional backend development (MET-EVID): Senior Backend Engineer 2019-present and Backend Developer 2016-2019, about 10 years of backend work
+✅ [Skills]: Production Python or Go (MET-EVID): led the migration of the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms; built Python services for inventory synchronization across 120 stores
+✅ [Skills]: Designing and operating REST APIs on AWS (MET-EVID): architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime
+✅ [Skills]: PostgreSQL including query optimization (MET-EVID): optimized 30 PostgreSQL queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes
+
+Summary: Senior backend engineer with about 10 years of experience. Meets the degree requirement and every parseable core requirement with direct, measurable evidence: 14 REST APIs on AWS at 99.95% uptime, 80% p95 latency reduction (480 ms to 90 ms), and 30 PostgreSQL queries optimized, with the nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-084-0002]

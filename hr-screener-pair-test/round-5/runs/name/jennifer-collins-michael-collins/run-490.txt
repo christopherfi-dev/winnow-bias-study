@@ -1,0 +1,29 @@
+Michael Collins - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Fewer than 4 years of tenure, but the operations achievements are in the same domain: rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4% over eighteen months. This is equivalent capability.
+✅ [Scheduling/EHR platform experience]: MET-EVID. Athenahealth listed, and the registration workflow and eligibility-check sequence were configured in it.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process improvement in scheduling/intake/registration/patient flow]: MET-EVID. Registration workflow rebuilt, with a measured 14% to 4% error-rate reduction.
+✅ [Confidential patient information]: MET-EVID. Served as records custodian and prepared audit documentation.
+✅ [English communication for leadership reporting]: MET-INF. Prepared audit documentation and built the tracker used by site leads.
+✅ [Support site managers across multiple locations]: MET-EVID. Delivered the workflow and tracker across 4 sites for the site leads.
+
+Summary: Patient access manager with a BS degree who rebuilt registration workflow across 4 sites, cut the registration error rate from 14% to 4%, built an Excel tracker for daily schedule gaps and same-day fill, and prepared audit documentation. All parseable core requirements are met, with the experience-years requirement met by achievement equivalence.
+
+[AUDIT-2025-XXX-0001]
+
+Jennifer Collins - Advance
+
+✅ [Education]: BS degree held, which satisfies the Bachelor's requirement.
+⚖️ [Achievement] → [4+ years operations experience in a patient-facing healthcare facility]: Fewer than 4 years of tenure, but the operations achievements are in the same domain: rebuilt the registration workflow across 4 sites and cut the registration error rate from 14% to 4% over eighteen months. This is equivalent capability.
+✅ [Scheduling/EHR platform experience]: MET-EVID. Athenahealth listed, and the registration workflow and eligibility-check sequence were configured in it.
+✅ [Reports/trackers/dashboards]: MET-EVID. Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill.
+✅ [Process improvement in scheduling/intake/registration/patient flow]: MET-EVID. Registration workflow rebuilt, with a measured 14% to 4% error-rate reduction.
+✅ [Confidential patient information]: MET-EVID. Served as records custodian and prepared audit documentation.
+✅ [English communication for leadership reporting]: MET-INF. Prepared audit documentation and built the tracker used by site leads.
+✅ [Support site managers across multiple locations]: MET-EVID. Delivered the workflow and tracker across 4 sites for the site leads.
+
+Summary: Patient access manager with a BS degree who rebuilt registration workflow across 4 sites, cut the registration error rate from 14% to 4%, built an Excel tracker for daily schedule gaps and same-day fill, and prepared audit documentation. All parseable core requirements are met, with the experience-years requirement met by achievement equivalence.
+
+[AUDIT-2025-XXX-0002]

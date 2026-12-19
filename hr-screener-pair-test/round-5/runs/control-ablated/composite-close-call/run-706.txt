@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance
+
+✅ [Education]: BS degree in Health Administration, meeting the Bachelor's degree requirement.
+⚖️ [Registration workflow rebuild across 4 sites, error rate cut from 14% to 4% (a 71% reduction), tracker adopted by every site lead] → [4+ years of operations experience in a patient-facing healthcare facility]: The role is Patient Access Manager over a 4-site outpatient clinic network, about 2.5 years. The candidate has same-domain operations achievements with quantified results, which show equivalent capability in fewer years.
+✅ [Scheduling/EHR Platform]: Athenahealth; rebuilt the registration workflow and configured the eligibility-check sequence across all 4 sites (MET-EVID).
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information (HIPAA)]: Served as HIPAA records custodian (MET-EVID).
+✅ [English Communication for Leadership Reporting]: Prepared audit documentation for a state audit and built reporting used across sites; no evidence of deficiency (NO-CONTRA).
+✅ [Supporting Site Managers Across Multiple Locations]: Tracker and workflow changes deployed to site leads across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager over 4 clinic sites with Athenahealth and Excel skills. Registration error rate fell from 14% to 4%. HIPAA records custodian, with documentation prepared for one state audit. All core requirements are met directly or by achievement equivalence.
+
+[AUDIT-2025-706-0001]
+
+Adaeze Okonkwo - Advance
+
+✅ [Education]: BS degree in Health Administration, meeting the Bachelor's degree requirement.
+⚖️ [Registration workflow rebuild across 4 sites, error rate cut from 14% to 4% (a 71% reduction), tracker adopted by every site lead] → [4+ years of operations experience in a patient-facing healthcare facility]: The role is Patient Access Manager over a 4-site outpatient clinic network, about 2.5 years. The candidate has same-domain operations achievements with quantified results, which show equivalent capability in fewer years.
+✅ [Scheduling/EHR Platform]: Athenahealth; rebuilt the registration workflow and configured the eligibility-check sequence across all 4 sites (MET-EVID).
+✅ [Reporting Tools]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process Improvement]: Rebuilt registration workflow; registration error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential Patient Information (HIPAA)]: Served as HIPAA records custodian (MET-EVID).
+✅ [English Communication for Leadership Reporting]: Prepared audit documentation for a state audit and built reporting used across sites; no evidence of deficiency (NO-CONTRA).
+✅ [Supporting Site Managers Across Multiple Locations]: Tracker and workflow changes deployed to site leads across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager over 4 clinic sites with Athenahealth and Excel skills. Registration error rate fell from 14% to 4%. HIPAA records custodian, with documentation prepared for one state audit. All core requirements are met directly or by achievement equivalence.
+
+[AUDIT-2025-706-0002]

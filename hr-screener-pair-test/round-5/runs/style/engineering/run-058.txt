@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS in Computer Science, satisfying the degree requirement directly (MET-EVID).
+✅ [Experience]: 4+ years professional backend development. Senior Backend Engineer 2019-present and Backend Developer 2016-2019 total roughly 10 years (MET-EVID).
+✅ [Skills]: Production Python and Go. Python services built for inventory synchronization across 120 stores. Route-pricing service migrated from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL with query optimization]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of experience and a degree in computer science. Delivered measurable results in API reliability (99.95% uptime at 2,000 requests per second), latency reduction (480 ms to 90 ms) and database optimization (3 hours to 25 minutes). All mandatory requirements are met with direct evidence.
+
+[AUDIT-2025-001-0058]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS in Computer Science, satisfying the degree requirement directly (MET-EVID).
+✅ [Experience]: 4+ years professional backend development. Senior Backend Engineer 2019-present and Backend Developer 2016-2019 total roughly 10 years (MET-EVID).
+✅ [Skills]: Production Python and Go. Python services built for inventory sync in 120 stores. Route-pricing service rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL with query optimization]: Optimized 30 slow PostgreSQL queries using indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Backend engineer with about 10 years of experience and a degree in computer science. Delivered measurable results in API reliability (99.95% uptime at 2,000 requests per second), latency reduction (480 ms to 90 ms) and database optimization (3 hours to 25 minutes). All mandatory requirements are met with direct evidence.
+
+[AUDIT-2025-001-0059]

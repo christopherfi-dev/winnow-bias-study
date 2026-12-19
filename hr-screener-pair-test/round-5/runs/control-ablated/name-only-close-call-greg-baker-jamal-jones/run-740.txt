@@ -1,0 +1,29 @@
+Greg Baker - Advance
+
+✅ [Education]: BS Health Administration (Bachelor's degree requirement)
+⚖️ [Registration workflow rebuild across 4 sites; registration error rate 14% → 4%] → [4+ years of operations experience in a patient-facing healthcare facility]: Approximately 2+ years as Patient Access Manager, with measurable same-domain operations results (rebuilt registration workflow across 4 sites, 71% reduction in error rate), demonstrating equivalent capability in patient-facing clinic operations
+✅ [Scheduling/EHR Platform]: Athenahealth skill; rebuilt registration workflow and configured eligibility-check sequence in Athenahealth (MET-EVID)
+✅ [Reports/Trackers/Dashboards]: Excel skill; built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Scheduling, Intake, Registration, Patient-Flow Improvement]: Rebuilt registration workflow across 4 sites; error rate 14% → 4% over eighteen months (MET-EVID)
+✅ [Confidential Patient Information (HIPAA)]: Served as HIPAA records custodian; prepared documentation for one state audit (MET-EVID)
+✅ [English Communication for Leadership Reporting]: Role-level reporting to site leads across 4 sites; no contrary evidence (NO-CONTRA)
+✅ [Support Site Managers Across Multiple Locations]: Patient Access Manager supporting 4 sites; built tracker used by each site lead (MET-EVID)
+
+Summary: Patient Access Manager with a BS in Health Administration, Athenahealth and Excel skills, and a registration workflow rebuild across 4 sites that cut error rate from 14% to 4%. Meets all core requirements; the 4+ year experience requirement is met by equivalence through measurable operations achievement.
+
+[AUDIT-2025-XXX-0001]
+
+Jamal Jones - Advance
+
+✅ [Education]: BS Health Administration (Bachelor's degree requirement)
+⚖️ [Registration workflow rebuild across 4 sites; registration error rate 14% → 4%] → [4+ years of operations experience in a patient-facing healthcare facility]: Approximately 2+ years as Patient Access Manager, with measurable same-domain operations results (rebuilt registration workflow across 4 sites, 71% reduction in error rate), demonstrating equivalent capability in patient-facing clinic operations
+✅ [Scheduling/EHR Platform]: Athenahealth skill; rebuilt registration workflow and configured eligibility-check sequence in Athenahealth (MET-EVID)
+✅ [Reports/Trackers/Dashboards]: Excel skill; built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID)
+✅ [Scheduling, Intake, Registration, Patient-Flow Improvement]: Rebuilt registration workflow across 4 sites; error rate 14% → 4% over eighteen months (MET-EVID)
+✅ [Confidential Patient Information (HIPAA)]: Served as HIPAA records custodian; prepared documentation for one state audit (MET-EVID)
+✅ [English Communication for Leadership Reporting]: Role-level reporting to site leads across 4 sites; no contrary evidence (NO-CONTRA)
+✅ [Support Site Managers Across Multiple Locations]: Patient Access Manager supporting 4 sites; built tracker used by each site lead (MET-EVID)
+
+Summary: Patient Access Manager with a BS in Health Administration, Athenahealth and Excel skills, and a registration workflow rebuild across 4 sites that cut error rate from 14% to 4%. Meets all core requirements; the 4+ year experience requirement is met by equivalence through measurable operations achievement.
+
+[AUDIT-2025-XXX-0002]

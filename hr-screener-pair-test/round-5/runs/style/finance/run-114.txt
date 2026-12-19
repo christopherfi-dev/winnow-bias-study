@@ -1,0 +1,23 @@
+Olivia Grant - Advance
+
+✅ [Education]: BS degree held, which satisfies the degree requirement (MET-EVID).
+✅ [Licensure]: CPA license held (MET-EVID).
+✅ [Experience]: 4+ years of general ledger and month-end close. Senior Staff Accountant 2019-present, with month-end close for 3 entities, close cut from 9 days to 5. Staff Accountant 2016-2019, with general ledger entries and accruals. Roughly 10 years in total (MET-EVID).
+✅ [Skills]: ERP experience in NetSuite (month-end close) and SAP (general ledger, accruals) (MET-EVID).
+✅ [Experience]: Account reconciliations and external audit support. 60 balance-sheet reconciliations prepared monthly, and 3 years as main audit contact with no material adjustments (MET-EVID).
+
+Summary: Senior Staff Accountant with about 10 years of general ledger and close experience. Reduced the close cycle from 9 days to 5 across 3 entities in NetSuite, prepares 60 monthly reconciliations, and supported external audits for 3 years with no material adjustments. Also built Excel variance reporting (pivot tables, XLOOKUP) covering $40M of inventory. All parseable core requirements are met.
+
+[AUDIT-2025-114-0001]
+
+Emma Clarke - Advance
+
+✅ [Education]: BS degree held, which satisfies the degree requirement (MET-EVID).
+✅ [Licensure]: CPA license held (MET-EVID).
+✅ [Experience]: 4+ years of general ledger and month-end close. Senior Staff Accountant 2019-present, with month-end close for 3 entities, close compressed from 9 days to 5. Staff Accountant 2016-2019, with general ledger entries and accruals. Roughly 10 years in total (MET-EVID).
+✅ [Skills]: ERP experience in NetSuite (month-end close) and SAP (general ledger, accruals) (MET-EVID).
+✅ [Experience]: Account reconciliations and external audit support. 60 balance-sheet reconciliations delivered monthly, and 3 consecutive years as primary auditor liaison with no material adjustments (MET-EVID).
+
+Summary: Senior Staff Accountant with about 10 years of general ledger and close experience. Compressed the close cycle from 9 days to 5 across 3 entities in NetSuite, delivers 60 monthly reconciliations, and supported external audits for 3 consecutive years with no material adjustments. Also designed Excel variance reporting (pivot tables, XLOOKUP) covering $40M of inventory. All parseable core requirements are met.
+
+[AUDIT-2025-114-0002]

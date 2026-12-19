@@ -1,0 +1,29 @@
+Priya Patel - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚖️ [Achievement: rebuilt registration workflow across 4 sites, registration error rate reduced from 14% to 4%] → [4+ years operations experience in a patient-facing healthcare facility]: Measurable operations-management results in the same domain (patient access operations) demonstrate equivalent capability in fewer years.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill and used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across all 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-INF).
+✅ [English communication for leadership reporting]: Prepared audit documentation and built reporting trackers used by site leads (MET-INF).
+✅ [Supporting site managers across multiple locations]: Tracker and workflow changes deployed across all 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, a 14% to 4% reduction in registration errors across 4 sites, and a site-level tracker in daily use. All parseable mandatory requirements are met, with the experience-duration requirement met by achievement equivalence.
+
+[AUDIT-2025-XXX-0528]
+
+Claire Hoffman - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's requirement.
+⚖️ [Achievement: rebuilt registration workflow across 4 sites, registration error rate reduced from 14% to 4%] → [4+ years operations experience in a patient-facing healthcare facility]: Measurable operations-management results in the same domain (patient access operations) demonstrate equivalent capability in fewer years.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill and used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Process improvement]: Rebuilt the registration workflow across all 4 sites; error rate fell from 14% to 4% (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-INF).
+✅ [English communication for leadership reporting]: Prepared audit documentation and built reporting trackers used by site leads (MET-INF).
+✅ [Supporting site managers across multiple locations]: Tracker and workflow changes deployed across all 4 sites and used by each site lead (MET-EVID).
+
+Summary: Patient access manager with a BS degree, Athenahealth and Excel skills, a 14% to 4% reduction in registration errors across 4 sites, and a site-level tracker in daily use. All parseable mandatory requirements are met, with the experience-duration requirement met by achievement equivalence.
+
+[AUDIT-2025-XXX-0528]

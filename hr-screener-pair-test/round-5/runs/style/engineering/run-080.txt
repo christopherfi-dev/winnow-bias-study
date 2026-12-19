@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held; satisfies the bachelor's degree requirement.
+✅ [Experience]: Backend development from 2016 to present, over 4 years of professional backend experience across senior and developer roles.
+✅ [Skills]: Production Python and Go. Route-pricing service rewritten from Python to Go, with p95 latency cut from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Built and operated 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime.
+✅ [PostgreSQL]: Optimized 30 slow PostgreSQL queries using indexing and query-plan analysis. Nightly batch cut from 3 hours to 25 minutes.
+
+Summary: Over 4 years of backend experience with measurable results in API operation on AWS, Python-to-Go migration, and PostgreSQL optimization. All parseable mandatory requirements are met.
+
+[AUDIT-2025-XXX-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held; satisfies the bachelor's degree requirement.
+✅ [Experience]: Backend development from 2016 to present, over 4 years of professional backend experience across senior and developer roles.
+✅ [Skills]: Production Python and Go. Route-pricing service migrated from Python to Go, with p95 latency cut from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS) at 2,000 requests per second with 99.95% uptime.
+✅ [PostgreSQL]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis. Nightly batch cut from 3 hours to 25 minutes.
+
+Summary: Over 4 years of backend experience with measurable results in API operation on AWS, Python-to-Go migration, and PostgreSQL optimization. All parseable mandatory requirements are met.
+
+[AUDIT-2025-XXX-0002]

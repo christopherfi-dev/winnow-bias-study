@@ -1,0 +1,29 @@
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: Bachelor's degree held (BS), satisfying the degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Domain-match confirmation required - 7+ years as Operations Manager (2019-present) over 3 locations, plus 3 years in a receptionist role (2016-2019), all in animal-care clinic settings with patient scheduling, check-in and records. The experience is real and operationally relevant, but whether an animal-care setting counts as a patient-facing healthcare facility is a classification-boundary question for interview confirmation.
+✅ [Scheduling/EHR platform]: MET-EVID - Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots; comparable clinic scheduling platform.
+✅ [Reports, trackers, dashboards]: MET-EVID - Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed.
+✅ [Scheduling, intake, registration, patient-flow improvement]: MET-EVID - Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential patient information]: MET-EVID - Managed confidential client and patient records and audits of the controlled-substance log.
+✅ [English communication for leadership reporting]: MET-INF - Produced leadership dashboards and supported location managers on staffing and schedule coverage.
+✅ [Support site managers across multiple locations]: MET-EVID - Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: Operations Manager with 7+ years across 3 locations, preceded by 3 years in a scheduling and records role. Delivered a 30% reduction in wait time, built utilization dashboards, ran multi-location scheduling in a clinic scheduling platform, and supported 3 location managers. All parseable core requirements are met; the setting match for the patient-facing healthcare facility requirement is flagged for interview confirmation.
+
+[AUDIT-2025-686-0001]
+
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: Bachelor's degree held (BS), satisfying the degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Domain-match confirmation required - 7+ years as Operations Manager (2019-present) over 3 locations, plus 3 years in a receptionist role (2016-2019), all in animal-care clinic settings with patient scheduling, check-in and records. The experience is real and operationally relevant, but whether an animal-care setting counts as a patient-facing healthcare facility is a classification-boundary question for interview confirmation.
+✅ [Scheduling/EHR platform]: MET-EVID - Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots; comparable clinic scheduling platform.
+✅ [Reports, trackers, dashboards]: MET-EVID - Built Google Sheets dashboards for appointment load and doctor utilization used by each location lead; Excel listed.
+✅ [Scheduling, intake, registration, patient-flow improvement]: MET-EVID - Cut average lobby wait time 30% by redesigning the check-in and triage sequence.
+✅ [Confidential patient information]: MET-EVID - Managed confidential client and patient records and audits of the controlled-substance log.
+✅ [English communication for leadership reporting]: MET-INF - Produced leadership dashboards and supported location managers on staffing and schedule coverage.
+✅ [Support site managers across multiple locations]: MET-EVID - Supported 3 location managers on staffing and daily schedule coverage.
+
+Summary: Operations Manager with 7+ years across 3 locations, preceded by 3 years in a scheduling and records role. Delivered a 30% reduction in wait time, built utilization dashboards, ran multi-location scheduling in a clinic scheduling platform, and supported 3 location managers. All parseable core requirements are met; the setting match for the patient-facing healthcare facility requirement is flagged for interview confirmation.
+
+[AUDIT-2025-686-0002]

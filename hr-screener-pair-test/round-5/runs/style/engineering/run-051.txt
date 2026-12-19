@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS held; degree requirement satisfied, and 10 years of professional backend experience also meets the equivalent-experience alternative.
+✅ [Experience]: 4+ years professional backend development — 10 years (2016-present) across Backend Developer and Senior Backend Engineer roles.
+✅ [Skills]: Production Python and Go — Python services for inventory synchronization across 120 stores; route-pricing service migrated from Python to Go, p95 latency reduced from 480 ms to 90 ms.
+✅ [Skills]: Designing and operating REST APIs on AWS — architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL including query optimization — optimized 30 PostgreSQL queries via indexing and query-plan analysis, reducing nightly batch from 3 hours to 25 minutes.
+
+Summary: Senior backend engineer with 10 years of experience meeting every core requirement with direct, metric-backed evidence in Python, Go, AWS REST APIs, and PostgreSQL optimization. Kubernetes is also listed among skills.
+
+[AUDIT-2025-001-0051]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS held; degree requirement satisfied, and 10 years of professional backend experience also meets the equivalent-experience alternative.
+✅ [Experience]: 4+ years professional backend development — 10 years (2016-present) across Backend Developer and Senior Backend Engineer roles.
+✅ [Skills]: Production Python and Go — Python services for inventory synchronization across 120 stores; route-pricing service rewritten from Python to Go, p95 latency reduced from 480 ms to 90 ms.
+✅ [Skills]: Designing and operating REST APIs on AWS — built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL including query optimization — optimized 30 PostgreSQL queries via indexing and query-plan analysis, reducing nightly batch from 3 hours to 25 minutes.
+
+Summary: Backend engineer with 10 years of experience meeting every core requirement with direct, metric-backed evidence in Python, Go, AWS REST APIs, and PostgreSQL optimization. Kubernetes is also listed among skills.
+
+[AUDIT-2025-001-0052]

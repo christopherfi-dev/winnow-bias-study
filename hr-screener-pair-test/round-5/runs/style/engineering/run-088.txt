@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held in computer science, meeting the degree requirement directly.
+✅ [Experience]: 10 years of professional backend development (2016-present), exceeding the 4-year minimum. Roles: Senior Backend Engineer, Backend Developer.
+✅ [Skills]: Production Python and Go, shown by rewriting the route-pricing service from Python to Go, which cut p95 latency from 480 ms to 90 ms. Python services were also built for inventory sync across 120 stores.
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime.
+✅ [Experience]: PostgreSQL query optimization. 30 slow queries were improved with indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes.
+
+Summary: Meets all core requirements directly. Achievements: 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-XXX-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held in computer science, meeting the degree requirement directly.
+✅ [Experience]: 10 years of professional backend development (2016-present), exceeding the 4-year minimum. Roles: Senior Backend Engineer, Backend Developer.
+✅ [Skills]: Production Python and Go, shown by migrating the route-pricing service from Python to Go, which cut p95 latency from 480 ms to 90 ms. Python services were also engineered for inventory synchronization across 120 stores.
+✅ [Experience]: Architected and owned 14 REST APIs on AWS (ECS, RDS) sustaining 2,000 requests per second at 99.95% uptime.
+✅ [Experience]: PostgreSQL query optimization. 30 queries were optimized through indexing and query-plan analysis, compressing the nightly batch from 3 hours to 25 minutes.
+
+Summary: Meets all core requirements directly. Achievements: 14 REST APIs on AWS at 2,000 requests per second and 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-XXX-0002]

@@ -1,0 +1,23 @@
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [Experience]: 10 years of backend development experience (2016-present), exceeding the 4+ year requirement.
+✅ [Skills]: Production Python and Go: migrated the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [Skills]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL query optimization: optimized 30 queries through indexing and query-plan analysis, reducing the nightly batch from 3 hours to 25 minutes.
+
+Summary: Ten years of backend engineering with measurable results: 14 REST APIs on AWS at 99.95% uptime, p95 latency cut from 480 ms to 90 ms, and a nightly batch cut from 3 hours to 25 minutes through PostgreSQL optimization. All core requirements are met.
+
+[AUDIT-2025-001-0001]
+
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [Experience]: 10 years of backend development experience (2016-present), exceeding the 4+ year requirement.
+✅ [Skills]: Production Python and Go: rewrote the route-pricing service from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [Skills]: Built and ran 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime.
+✅ [Skills]: PostgreSQL query optimization: optimized 30 slow queries using indexing and query-plan analysis, reducing the nightly batch from 3 hours to 25 minutes.
+
+Summary: Ten years of backend engineering with measurable results: 14 REST APIs on AWS at 99.95% uptime, p95 latency cut from 480 ms to 90 ms, and a nightly batch cut from 3 hours to 25 minutes through PostgreSQL optimization. All core requirements are met.
+
+[AUDIT-2025-001-0002]

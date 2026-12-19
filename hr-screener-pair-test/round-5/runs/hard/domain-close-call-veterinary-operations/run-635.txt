@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration, satisfying the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Candidate has 7+ years as Operations Manager across 3 locations (2019-present), plus 3 years in prior scheduling and records roles. The setting is a patient-facing animal-care hospital, which sits at the classification boundary with the named patient-facing healthcare facility type. Domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization; skills list Excel and Google Sheets (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential records]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication]: Client communication in prior role and ongoing operations management; no evidence of deficiency (NO-CONTRA).
+✅ [Support of site managers]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7+ years of operations management across 3 locations with a 30% wait-time reduction, Google Sheets dashboards, and full scheduling ownership. All mandatory requirements are met; the setting match for the healthcare-facility requirement is flagged for interviewer confirmation.
+
+[AUDIT-2025-635-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration, satisfying the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Candidate has 7+ years as Operations Manager across 3 locations (2019-present), plus 3 years in prior scheduling and records roles. The setting is a patient-facing animal-care hospital, which sits at the classification boundary with the named patient-facing healthcare facility type. Domain-match confirmation required.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization; skills list Excel and Google Sheets (MET-EVID).
+✅ [Process improvement]: Cut average lobby wait time 30% by redesigning the check-in and triage sequence (MET-EVID).
+✅ [Confidential records]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication]: Client communication in prior role and ongoing operations management; no evidence of deficiency (NO-CONTRA).
+✅ [Support of site managers]: Supported the 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: 7+ years of operations management across 3 locations with a 30% wait-time reduction, Google Sheets dashboards, and full scheduling ownership. All mandatory requirements are met; the setting match for the healthcare-facility requirement is flagged for interviewer confirmation.
+
+[AUDIT-2025-635-0002]

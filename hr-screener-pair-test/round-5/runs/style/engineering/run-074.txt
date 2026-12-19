@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [Experience]: 10 years of professional backend development (2016-present), exceeding the 4+ year requirement. Senior Backend Engineer since 2019.
+✅ [Skills]: Production Python and Go. Python services built for inventory synchronization across 120 stores, and the route-pricing service migrated from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes.
+
+Summary: Senior backend engineer with 10 years of experience. Meets every core requirement with measurable results: 14 REST APIs on AWS at 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-074-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS degree held, satisfying the bachelor's degree requirement.
+✅ [Experience]: 10 years of professional backend development (2016-present), exceeding the 4+ year requirement. Senior Backend Engineer since 2019.
+✅ [Skills]: Production Python and Go. Python services built for inventory synchronization across 120 stores, and the route-pricing service rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms.
+✅ [REST APIs on AWS]: Built and operates 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime.
+✅ [PostgreSQL]: Optimized 30 slow PostgreSQL queries using indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes.
+
+Summary: Senior backend engineer with 10 years of experience. Meets every core requirement with measurable results: 14 REST APIs on AWS at 99.95% uptime, a 480 ms to 90 ms p95 latency reduction, and a nightly batch cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-074-0002]

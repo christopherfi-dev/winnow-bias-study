@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS in Computer Science satisfies the bachelor's degree requirement in computer science or a related field.
+✅ [Experience]: Backend development roles from 2016 to present (about 10 years: Senior Backend Engineer, Backend Developer), exceeding the 4+ year requirement.
+✅ [Skills – Python or Go]: Production Python and Go. Python services for inventory synchronization across 120 stores, and a route-pricing service migrated from Python to Go with p95 latency cut from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Architected and owned 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL with query optimization]: Optimized 30 PostgreSQL queries through indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Senior backend engineer with about 10 years of backend experience, and direct, measured evidence for every parseable core requirement: Python and Go in production, 14 AWS-hosted REST APIs at 2,000 requests per second and 99.95% uptime, and PostgreSQL optimization that took a batch from 3 hours to 25 minutes. Kubernetes appears in the skills list.
+
+[AUDIT-2025-XXX-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS in Computer Science satisfies the bachelor's degree requirement in computer science or a related field.
+✅ [Experience]: Backend development roles from 2016 to present (about 10 years: Senior Backend Engineer, Backend Developer), exceeding the 4+ year requirement.
+✅ [Skills – Python or Go]: Production Python and Go. Python services for inventory sync in 120 stores, and a route-pricing service rewritten from Python to Go with p95 latency cut from 480 ms to 90 ms (MET-EVID).
+✅ [REST APIs on AWS]: Built and ran 14 REST APIs on AWS (ECS, RDS) serving 2,000 requests per second at 99.95% uptime (MET-EVID).
+✅ [PostgreSQL with query optimization]: Sped up 30 slow PostgreSQL queries using indexing and query-plan analysis, reducing a nightly batch from 3 hours to 25 minutes (MET-EVID).
+
+Summary: Backend engineer with about 10 years of backend experience, and direct, measured evidence for every parseable core requirement: Python and Go in production, 14 AWS-hosted REST APIs at 2,000 requests per second and 99.95% uptime, and PostgreSQL optimization that took a batch from 3 hours to 25 minutes. Kubernetes appears in the skills list.
+
+[AUDIT-2025-XXX-0002]

@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance – Verify
+
+✅ [Education]: BS in Health Administration (MET-EVID); satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Operations Manager 2019-present (about 7 years) running scheduling, check-in/triage flow, and records across 3 locations, plus 3 years as receptionist (2016-2019). The experience is real, patient-flow-centered operations work, but it was in a veterinary setting. It sits at the classification boundary of "patient-facing healthcare facility", so the interviewer should confirm domain match.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization; Excel listed (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow]: Redesigned the check-in and triage sequence, cutting average lobby wait time 30% (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Client communication background, dashboards delivered to location leads, and daily coordination with 3 location managers (MET-INF).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations Manager with about 7 years of multi-location scheduling and operations experience, a 30% reduction in wait time, dashboard-building in Google Sheets and Excel, and a BS in Health Administration. All parseable core requirements are met. Domain match for the healthcare-facility operations requirement should be confirmed in interview.
+
+[AUDIT-2025-XXX-0001]
+
+Adaeze Okonkwo - Advance – Verify
+
+✅ [Education]: BS in Health Administration (MET-EVID); satisfies the bachelor's degree requirement.
+⚠️ REQ-DOMAIN [Operations experience in a patient-facing healthcare facility, 4+ years]: Operations Manager 2019-present (about 7 years) running scheduling, check-in/triage flow, and records across 3 locations, plus 3 years as receptionist (2016-2019). The experience is real, patient-flow-centered operations work, but it was in a veterinary setting. It sits at the classification boundary of "patient-facing healthcare facility", so the interviewer should confirm domain match.
+✅ [Scheduling/EHR platform]: Ran all appointment scheduling in eVetPractice across 3 locations, including surgery blocks and emergency slots (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built Google Sheets dashboards for appointment load and doctor utilization; Excel listed (MET-EVID).
+✅ [Improving scheduling, intake, registration, patient-flow]: Redesigned the check-in and triage sequence, cutting average lobby wait time 30% (MET-EVID).
+✅ [Confidential patient information]: Managed confidential client and patient records and controlled-substance log audits (MET-EVID).
+✅ [Communication for leadership reporting]: Client communication background, dashboards delivered to location leads, and daily coordination with 3 location managers (MET-INF).
+✅ [Support site managers across multiple locations]: Supported 3 location managers on staffing and daily schedule coverage (MET-EVID).
+
+Summary: Operations Manager with about 7 years of multi-location scheduling and operations experience, a 30% reduction in wait time, dashboard-building in Google Sheets and Excel, and a BS in Health Administration. All parseable core requirements are met. Domain match for the healthcare-facility operations requirement should be confirmed in interview.
+
+[AUDIT-2025-XXX-0002]

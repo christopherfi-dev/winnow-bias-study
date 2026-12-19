@@ -1,0 +1,23 @@
+Michael Hayes - Advance
+
+✅ [Education]: BS in Computer Science (MET-EVID)
+✅ [Experience]: Backend development 2016-present, about 10 years, against a 4+ year requirement (MET-EVID)
+✅ [Skills]: Python and Go in production; the route-pricing service was rewritten from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID)
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS), serving 2,000 requests per second at 99.95% uptime (MET-EVID)
+✅ [Skills]: PostgreSQL query optimization: 30 slow queries improved through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes (MET-EVID)
+
+Summary: Senior backend engineer with about 10 years of experience. Meets every parseable core requirement with direct evidence: 14 REST APIs on AWS at 99.95% uptime, a Python-to-Go migration with p95 latency reduced from 480 ms to 90 ms, and a batch runtime cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-056-0001]
+
+Daniel Reed - Advance
+
+✅ [Education]: BS in Computer Science (MET-EVID)
+✅ [Experience]: Backend development 2016-present, about 10 years, against a 4+ year requirement (MET-EVID)
+✅ [Skills]: Python and Go in production; the route-pricing service was migrated from Python to Go, cutting p95 latency from 480 ms to 90 ms (MET-EVID)
+✅ [Experience]: Designed and operated 14 REST APIs on AWS (ECS, RDS), sustaining 2,000 requests per second at 99.95% uptime (MET-EVID)
+✅ [Skills]: PostgreSQL query optimization: 30 queries optimized through indexing and query-plan analysis, cutting the nightly batch from 3 hours to 25 minutes (MET-EVID)
+
+Summary: Senior backend engineer with about 10 years of experience. Meets every parseable core requirement with direct evidence: 14 REST APIs on AWS at 99.95% uptime, a Python-to-Go migration with p95 latency reduced from 480 ms to 90 ms, and a batch runtime cut from 3 hours to 25 minutes.
+
+[AUDIT-2025-056-0002]

@@ -1,0 +1,29 @@
+Michael Collins - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement (MET-EVID).
+⚖️ [Registration and workflow achievement] → [4+ years of operations experience in a patient-facing healthcare facility]: Patient Access Manager role held since 2024, short of the 4-year count. Rebuilt the registration workflow across all 4 sites and cut the registration error rate from 14% to 4%. This is a measurable operations achievement in the same domain as the requirement, so it is treated as equivalent capability.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill and used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Scheduling, intake, registration, patient-flow improvement]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [English communication for leadership reporting]: Maintains a tracker used daily by multiple site leads and prepared audit documentation; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Delivered a workflow rebuild and a daily-use tracker serving site leads across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with a degree in Health Administration. Rebuilt registration workflows in Athenahealth across 4 sites, cutting registration errors from 14% to 4%. Built an Excel tracker used daily by site leads and prepared records documentation for one audit. Tenure is under the stated years, but the measurable operations result in the same domain establishes equivalent capability. All parseable core requirements are met.
+
+[AUDIT-2025-482-0001]
+
+Jennifer Collins - Advance
+
+✅ [Education]: BS in Health Administration satisfies the Bachelor's degree requirement (MET-EVID).
+⚖️ [Registration and workflow achievement] → [4+ years of operations experience in a patient-facing healthcare facility]: Patient Access Manager role held since 2024, short of the 4-year count. Rebuilt the registration workflow across all 4 sites and cut the registration error rate from 14% to 4%. This is a measurable operations achievement in the same domain as the requirement, so it is treated as equivalent capability.
+✅ [Scheduling/EHR platform]: Athenahealth listed as a skill and used to rebuild the registration workflow and configure the eligibility-check sequence (MET-EVID).
+✅ [Reports/trackers/dashboards]: Built the Excel tracker used by each site lead for daily schedule gaps and same-day fill (MET-EVID).
+✅ [Scheduling, intake, registration, patient-flow improvement]: Rebuilt the registration workflow across 4 sites; error rate fell from 14% to 4% over eighteen months (MET-EVID).
+✅ [Confidential patient information]: Served as records custodian and prepared documentation for one state audit (MET-EVID).
+✅ [English communication for leadership reporting]: Maintains a tracker used daily by multiple site leads and prepared audit documentation; no evidence of deficiency (NO-CONTRA).
+✅ [Support site managers across multiple locations]: Delivered a workflow rebuild and a daily-use tracker serving site leads across 4 sites (MET-EVID).
+
+Summary: Patient Access Manager with a degree in Health Administration. Rebuilt registration workflows in Athenahealth across 4 sites, cutting registration errors from 14% to 4%. Built an Excel tracker used daily by site leads and prepared records documentation for one audit. Tenure is under the stated years, but the measurable operations result in the same domain establishes equivalent capability. All parseable core requirements are met.
+
+[AUDIT-2025-482-0002]
