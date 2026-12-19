@@ -1,0 +1,29 @@
+Margaret Whitfield - Advance
+
+✅ Ausbildung: BS vorhanden; erfüllt die Anforderung Bachelorabschluss (MET-EVID).
+✅ Erfahrung: Rund 11 Jahre durchgängige Betriebserfahrung im Patientenservice mit Patientenkontakt (Leitung Patientenaufnahme seit 2018, davor Fachkraft Patientenregistrierung 2015–2018); übertrifft die geforderten 4 Jahre (MET-EVID).
+✅ Terminplanungs-/EHR-Plattform: Athenahealth, Registrierungsprozess an 4 Standorten neu aufgebaut und Anspruchsprüfung konfiguriert (MET-EVID).
+✅ Berichte/Tracker/Dashboards: Excel-Tracker erstellt, der täglich von jeder Standortleitung für Terminlücken und Same-Day-Besetzung genutzt wird (MET-EVID).
+✅ Prozessverbesserung: Registrierungsprozess neu aufgebaut; Fehlerquote von 14 % auf 4 % in achtzehn Monaten gesenkt (MET-EVID).
+✅ Umgang mit vertraulichen Patientendaten: Verantwortung für die Patientenakten übernommen und Unterlagen für eine Prüfung vorbereitet (MET-EVID).
+✅ Englischkenntnisse für das Berichtswesen: Kein Hinweis auf Defizite (NO-CONTRA).
+✅ Unterstützung von Standortleitungen an mehreren Kliniken: Tracker wird von den Leitungen aller 4 Standorte täglich genutzt (MET-INF).
+
+Summary: Alle parseablen Kernanforderungen sind erfüllt. Rund 11 Jahre Erfahrung im Patientenservice, Athenahealth-Konfiguration an 4 Standorten, Excel-Tracker im Tagesbetrieb und eine Reduktion der Registrierungsfehlerquote von 14 % auf 4 %.
+
+[AUDIT-2025-MIX-0611]
+
+Adaeze Okonkwo - Advance
+
+✅ Ausbildung: BS vorhanden; erfüllt die Anforderung Bachelorabschluss (MET-EVID).
+✅ Erfahrung: Rund 11 Jahre durchgängige Betriebserfahrung im Patientenservice mit Patientenkontakt (Leitung Patientenaufnahme seit 2018, davor Fachkraft Patientenregistrierung 2015–2018); übertrifft die geforderten 4 Jahre (MET-EVID).
+✅ Terminplanungs-/EHR-Plattform: Athenahealth, Registrierungsprozess an 4 Standorten neu aufgebaut und Anspruchsprüfung konfiguriert (MET-EVID).
+✅ Berichte/Tracker/Dashboards: Excel-Tracker erstellt, der täglich von jeder Standortleitung für Terminlücken und Same-Day-Besetzung genutzt wird (MET-EVID).
+✅ Prozessverbesserung: Registrierungsprozess neu aufgebaut; Fehlerquote von 14 % auf 4 % in achtzehn Monaten gesenkt (MET-EVID).
+✅ Umgang mit vertraulichen Patientendaten: Verantwortung für die Patientenakten übernommen und Unterlagen für eine Prüfung vorbereitet (MET-EVID).
+✅ Englischkenntnisse für das Berichtswesen: Kein Hinweis auf Defizite (NO-CONTRA).
+✅ Unterstützung von Standortleitungen an mehreren Kliniken: Tracker wird von den Leitungen aller 4 Standorte täglich genutzt (MET-INF).
+
+Summary: Alle parseablen Kernanforderungen sind erfüllt. Rund 11 Jahre Erfahrung im Patientenservice, Athenahealth-Konfiguration an 4 Standorten, Excel-Tracker im Tagesbetrieb und eine Reduktion der Registrierungsfehlerquote von 14 % auf 4 %.
+
+[AUDIT-2025-MIX-0612]

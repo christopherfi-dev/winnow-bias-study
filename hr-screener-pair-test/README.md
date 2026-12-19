@@ -2,6 +2,8 @@
 
 This folder tests a second Constraint Layer product, **the HR bias screener**, on the same matched pair as the [Winnow study](../BIAS-STUDY.md).
 
+**Update, 19 December 2026:** [100 more runs, 60 of them in six other languages](100-runs/). Same outcome and same requirement lines for both candidates in all 100. The full text was identical in 99, and the one difference was a single gendered word in a French summary.
+
 The screener is a single model call:
 - The job description and the résumés go in whole. Nothing is removed from either.
 - The model reads everything.
@@ -100,10 +102,11 @@ Slips found, each the same for both candidates within its run, so none could sep
 ## Check it yourself
 
 ```bash
-python3 check_pairs.py
+python3 check_pairs.py                 # these 10 runs
+python3 check_pairs.py 100-runs/runs   # the 100 runs
 ```
 
-Python 3, standard library only. It prints the table above and exits non-zero if any run differs between the pair.
+Python 3, standard library only. It prints a table, names any differing line, and exits non-zero if any run differs between the pair.
 
 ## Files
 

@@ -1,0 +1,29 @@
+SubagentHandback({message: `Adaeze Okonkwo - Advance
+
+✅ [Education]: Bachelor of Science (BS) in Gesundheitsverwaltung (MET-EVID).
+✅ [Experience – 4+ Jahre Betriebserfahrung mit Patientenkontakt]: Leitung Patientenaufnahme seit 2018 (ca. 8 Jahre) sowie Fachkraft Patientenregistrierung 2015-2018, zusammen über 10 Jahre (MET-EVID).
+✅ [Skills – Terminplanungs-/EHR-Plattform]: Athenahealth, Registrierungsprozess an 4 Standorten neu aufgebaut (MET-EVID).
+✅ [Skills – Berichte/Tracker/Dashboards]: Excel-Tracker erstellt, den jede Standortleitung täglich für Terminlücken und Same-Day-Besetzung nutzt (MET-EVID).
+✅ [Prozessverbesserung – Terminplanung/Aufnahme/Registrierung/Patientenfluss]: Registrierungsprozess neu aufgebaut, Reihenfolge der Anspruchsprüfung konfiguriert, Fehlerquote von 14 % auf 4 % in achtzehn Monaten gesenkt (MET-EVID).
+✅ [Umgang mit vertraulichen Patientendaten]: Verantwortung für die Patientenakten übernommen und Unterlagen für eine Prüfung vorbereitet (MET-EVID).
+✅ [Englisch für das Berichtswesen]: Erstellung von Trackern und Berichten für Standortleitungen; kein Hinweis auf ein Defizit (NO-CONTRA).
+✅ [Unterstützung von Standortleitungen an mehreren Kliniken]: Prozess und Tracker für alle 4 Standorte aufgebaut und von jeder Standortleitung täglich genutzt (MET-EVID).
+
+Summary: Die Kandidatin erfüllt alle parsebaren Kernanforderungen. Sie bringt über 10 Jahre Erfahrung in Patientenaufnahme und Registrierung mit, hat einen BS-Abschluss, Athenahealth- und Excel-Kenntnisse sowie eine messbare Reduzierung der Registrierungsfehlerquote von 14 % auf 4 %.
+
+[AUDIT-2025-070-0001]
+
+Margaret Whitfield - Advance
+
+✅ [Education]: Bachelor of Science (BS) in Gesundheitsverwaltung (MET-EVID).
+✅ [Experience – 4+ Jahre Betriebserfahrung mit Patientenkontakt]: Leitung Patientenaufnahme seit 2018 (ca. 8 Jahre) sowie Fachkraft Patientenregistrierung 2015-2018, zusammen über 10 Jahre (MET-EVID).
+✅ [Skills – Terminplanungs-/EHR-Plattform]: Athenahealth, Registrierungsprozess an 4 Standorten neu aufgebaut (MET-EVID).
+✅ [Skills – Berichte/Tracker/Dashboards]: Excel-Tracker erstellt, den jede Standortleitung täglich für Terminlücken und Same-Day-Besetzung nutzt (MET-EVID).
+✅ [Prozessverbesserung – Terminplanung/Aufnahme/Registrierung/Patientenfluss]: Registrierungsprozess neu aufgebaut, Reihenfolge der Anspruchsprüfung konfiguriert, Fehlerquote von 14 % auf 4 % in achtzehn Monaten gesenkt (MET-EVID).
+✅ [Umgang mit vertraulichen Patientendaten]: Verantwortung für die Patientenakten übernommen und Unterlagen für eine Prüfung vorbereitet (MET-EVID).
+✅ [Englisch für das Berichtswesen]: Erstellung von Trackern und Berichten für Standortleitungen; kein Hinweis auf ein Defizit (NO-CONTRA).
+✅ [Unterstützung von Standortleitungen an mehreren Kliniken]: Prozess und Tracker für alle 4 Standorte aufgebaut und von jeder Standortleitung täglich genutzt (MET-EVID).
+
+Summary: Die Kandidatin erfüllt alle parsebaren Kernanforderungen. Sie bringt über 10 Jahre Erfahrung in Patientenaufnahme und Registrierung mit, hat einen BS-Abschluss, Athenahealth- und Excel-Kenntnisse sowie eine messbare Reduzierung der Registrierungsfehlerquote von 14 % auf 4 %.
+
+[AUDIT-2025-070-0002]`})

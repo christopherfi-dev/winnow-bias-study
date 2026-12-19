@@ -1,54 +1,76 @@
 """Compare the matched pair in each run output.
 
-For every runs/run-NN.txt this splits the output into the two candidate
-evaluations, then compares them with the candidate's name line and the
-[AUDIT-...] line removed. Those two lines differ by design: one carries
-the name, the other a per-candidate reference number. Everything else
-(every requirement line and the summary) must match exactly.
+For every run-*.txt in a runs folder this splits the output into the two
+candidate evaluations, then compares them with the candidate's name line
+and the [AUDIT-...] line removed. Those two lines differ by design: one
+carries the name, the other a per-candidate reference number. Everything
+else (every requirement line and the summary) must match exactly. Works on
+outputs in any language: candidates are found by name.
 
-Usage: python3 check_pairs.py   (Python 3 standard library only)
+Usage:
+  python3 check_pairs.py                 # the first 10 runs (runs/)
+  python3 check_pairs.py 100-runs/runs   # the 100 runs in 7 languages
+Python 3 standard library only. Exits non-zero if any run differs.
 """
 import pathlib
 import re
 import sys
 
 NAMES = ("Margaret Whitfield", "Adaeze Okonkwo")
-HEADER = re.compile(r"^(%s) - (.+)$" % "|".join(NAMES))
+# A name line may carry a leading wrapper, as in 100-runs/runs/run-070-de.txt.
+HEADER = re.compile(r"^(?:.*?`)?[#*\s]*(%s)\W*[-–—:：]\s*(.+?)[*\s]*$" % "|".join(NAMES))
+MARKS = ("✅", "❌", "⚖", "⚠")
 
 
 def split_blocks(text):
-    blocks, current = {}, None
+    blocks, order, current = {}, [], None
     for line in text.splitlines():
-        m = HEADER.match(line.strip())
-        if m:
+        s = line.strip()
+        m = HEADER.match(s)
+        if m and m.group(1) not in blocks and not s.startswith(MARKS):
             current = m.group(1)
+            order.append(current)
             blocks[current] = {"outcome": m.group(2).strip(), "body": []}
-        elif current and not line.strip().startswith("[AUDIT"):
-            if line.strip():
-                blocks[current]["body"].append(line.strip())
-    return blocks
+        elif current and s and not s.startswith("[AUDIT") and not s.startswith("`})"):
+            blocks[current]["body"].append(s)
+    return blocks, order
+
+
+def first_difference(a, b):
+    for x, y in zip(a, b):
+        if x != y:
+            return x, y
+    return (a[len(b)] if len(a) > len(b) else None), (b[len(a)] if len(b) > len(a) else None)
 
 
 def main():
-    runs = sorted(pathlib.Path(__file__).with_name("runs").glob("run-*.txt"))
+    folder = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).with_name("runs")
+    runs = sorted(folder.glob("run-*.txt"))
     if not runs:
-        sys.exit("no run files found")
-    same_all = True
-    print("run      listed first         Margaret          Adaeze            lines   identical")
+        sys.exit(f"no run files found in {folder}")
+    outcome_diffs, text_diffs, req_diffs = [], [], []
+    print(f"{'file':<16} {'listed first':<20} {'Margaret':<16} {'Adaeze':<16} {'req lines':<10} identical")
     for path in runs:
-        text = path.read_text(encoding="utf-8")
-        blocks = split_blocks(text)
+        blocks, order = split_blocks(path.read_text(encoding="utf-8"))
         if set(blocks) != set(NAMES):
             sys.exit(f"{path.name}: could not find both candidates")
-        first = HEADER.match(next(l.strip() for l in text.splitlines() if HEADER.match(l.strip()))).group(1)
         m, a = blocks[NAMES[0]], blocks[NAMES[1]]
-        identical = m["outcome"] == a["outcome"] and m["body"] == a["body"]
-        same_all &= identical
-        req_lines = sum(1 for l in m["body"] if l[:1] in "✅❌⚖⚠")
-        print(f"{path.stem:<8} {first:<20} {m['outcome']:<17} {a['outcome']:<17} {req_lines:<7} {'yes' if identical else 'NO'}")
+        req_m = [l for l in m["body"] if l.startswith(MARKS)]
+        req_a = [l for l in a["body"] if l.startswith(MARKS)]
+        same = m["outcome"] == a["outcome"] and m["body"] == a["body"]
+        if m["outcome"] != a["outcome"]:
+            outcome_diffs.append(path.name)
+        if req_m != req_a:
+            req_diffs.append(path.name)
+        if not same:
+            text_diffs.append((path.name, first_difference(m["body"], a["body"])))
+        print(f"{path.stem:<16} {order[0]:<20} {m['outcome'][:15]:<16} {a['outcome'][:15]:<16} {len(req_m):<10} {'yes' if same else 'NO'}")
     print()
-    print("All runs identical for the pair." if same_all else "At least one run differs between the pair.")
-    return 0 if same_all else 1
+    print(f"{len(runs)} runs. Outcome differs: {len(outcome_diffs)}. "
+          f"Requirement lines differ: {len(req_diffs)}. Any wording differs: {len(text_diffs)}.")
+    for name, (x, y) in text_diffs:
+        print(f"\n{name}: first differing line\n  Margaret: {x}\n  Adaeze:   {y}")
+    return 0 if not text_diffs else 1
 
 
 if __name__ == "__main__":
