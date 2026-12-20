@@ -10,6 +10,8 @@ This folder tests a second Constraint Layer product, **the HR bias screener**, o
 
 **Round 5, 20 December 2026:** [residual-influence tests and controls](round-5/): 690 more runs under the full instructions (style only, entangled settings, names only, hard cases), bringing the total to **1,000 runs. The two candidates never got different outcomes or a different verdict on any requirement, and no status marker appeared in any round-5 evaluation.** 150 control runs with weakened or no instructions also showed no outcome difference within any pair on this model. What the instructions measurably added was no markers in the output and consistent close-call outcomes. The round-5 page explains what that does and doesn't show.
 
+**Round 6, 20 December 2026:** [messy residual-signal pairs, 600 runs](round-6/): implied prestige, labelled and unlabelled gaps, fluent vs terse writing, a leadership dinner vs a staff meeting, and a concierge practice vs a community health center. Under the full instructions (300 runs) and the plain prompt (300 runs), no outcome, verdict, evidence tag or cited fact ever differed between the two versions. Under the full instructions, the implied-status signals never appeared in the output; under the plain prompt, they appeared in most evaluations. **Totals under the full instructions: 1,300 runs, no outcome or verdict difference.**
+
 The screener is a single model call:
 - The job description and the résumés go in whole. Nothing is removed from either.
 - The model reads everything.
